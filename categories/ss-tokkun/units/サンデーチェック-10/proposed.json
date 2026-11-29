@@ -1,0 +1,28 @@
+{
+ "unit": "サンデーチェック-10",
+ "source": "claude-vision",
+ "created": "2026-11-29",
+ "note": "X復習 40＝丸4／ABC復習 60＝丸6（得点らんと一致）。ABC (1) は本人の答えが正解と同じ組だが丸が無く得点も60＝紙の採点どおり×（要判断）",
+ "grades": {
+  "X復習-(1)①": false,
+  "X復習-(1)②": false,
+  "X復習-(2)①": true,
+  "X復習-(2)②": true,
+  "X復習-(3)①": true,
+  "X復習-(3)②": false,
+  "X復習-(4)①": false,
+  "X復習-(4)②": false,
+  "X復習-(5)": true,
+  "X復習-(6)": false,
+  "ABC復習-(1)": false,
+  "ABC復習-(2)": false,
+  "ABC復習-(3)": false,
+  "ABC復習-(4)": true,
+  "ABC復習-(5)①": true,
+  "ABC復習-(5)②": true,
+  "ABC復習-(6)": true,
+  "ABC復習-(7)": false,
+  "ABC復習-(8)": true,
+  "ABC復習-(9)": true
+ }
+}

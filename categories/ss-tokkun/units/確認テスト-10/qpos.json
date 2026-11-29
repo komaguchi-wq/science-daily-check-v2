@@ -1,0 +1,110 @@
+{
+ "version": 1,
+ "created": "2026-11-29 19:59",
+ "app": "rika",
+ "category": "ss-tokkun",
+ "unit": "確認テスト-10",
+ "block": "xyz",
+ "method": "vision-ocr+sequence",
+ "pages": [
+  {
+   "i": 0,
+   "file": "st_q_01.jpg",
+   "W": 2004,
+   "H": 2314
+  }
+ ],
+ "daimons": {},
+ "subs": {
+  "M②-(1)": {
+   "page": 0,
+   "x": 0.1849,
+   "y": 0.3202,
+   "kind": "paren"
+  },
+  "M②-(2)": {
+   "page": 0,
+   "x": 0.1851,
+   "y": 0.3675,
+   "kind": "paren"
+  },
+  "M②-(3)": {
+   "page": 0,
+   "x": 0.1844,
+   "y": 0.4363,
+   "kind": "paren"
+  },
+  "M②-(4)": {
+   "page": 0,
+   "x": 0.1849,
+   "y": 0.4823,
+   "kind": "paren"
+  },
+  "M②-(5)": {
+   "page": 0,
+   "x": 0.1854,
+   "y": 0.5281,
+   "kind": "paren"
+  }
+ },
+ "failed": [],
+ "notes": {
+  "M②": "complete 5/5 p0"
+ },
+ "answer": {
+  "pages": [
+   {
+    "i": 0,
+    "file": "st_a_01.jpg",
+    "W": 2004,
+    "H": 2316
+   },
+   {
+    "i": 1,
+    "file": "st_a_02.jpg",
+    "W": 2004,
+    "H": 2316
+   }
+  ],
+  "daimons": {},
+  "subs": {
+   "M②-(1)": {
+    "page": 0,
+    "x": 0.1804,
+    "y": 0.3189,
+    "kind": "paren"
+   },
+   "M②-(2)": {
+    "page": 0,
+    "x": 0.1806,
+    "y": 0.3653,
+    "kind": "paren"
+   },
+   "M②-(3)": {
+    "page": 0,
+    "x": 0.1804,
+    "y": 0.4337,
+    "kind": "paren"
+   },
+   "M②-(4)": {
+    "page": 0,
+    "x": 0.1806,
+    "y": 0.4797,
+    "kind": "paren"
+   },
+   "M②-(5)": {
+    "page": 0,
+    "x": 0.1809,
+    "y": 0.5266,
+    "kind": "paren"
+   }
+  },
+  "failed": [],
+  "notes": {
+   "M②": "complete 5/5 p0-1"
+  }
+ },
+ "answerMap": {
+  "0": 0
+ }
+}

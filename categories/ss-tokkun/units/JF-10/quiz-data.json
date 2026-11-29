@@ -1,0 +1,118 @@
+{
+ "id": "JF-10",
+ "title": "女子学院対策",
+ "category": "ss-tokkun",
+ "pages": [],
+ "imageBase": "https://komaguchi-wq.github.io/science-daily-check-v2-images-03/ss-tokkun/JF-10/",
+ "xyz": {
+  "label": "JF 第10回",
+  "questionPages": [
+   "st_q_01.jpg",
+   "st_q_02.jpg"
+  ],
+  "answerPages": [
+   "st_a_01.jpg",
+   "st_a_02.jpg"
+  ],
+  "daimons": [
+   {
+    "id": "Ⅰ",
+    "qpage": 0,
+    "questions": [
+     {
+      "id": "Ⅰ-1",
+      "label": "1"
+     },
+     {
+      "id": "Ⅰ-2",
+      "label": "2"
+     },
+     {
+      "id": "Ⅰ-3",
+      "label": "3"
+     },
+     {
+      "id": "Ⅰ-4",
+      "label": "4"
+     },
+     {
+      "id": "Ⅰ-5",
+      "label": "5"
+     },
+     {
+      "id": "Ⅰ-6(1)",
+      "label": "6(1)"
+     },
+     {
+      "id": "Ⅰ-6(2)",
+      "label": "6(2)"
+     },
+     {
+      "id": "Ⅰ-6(3)",
+      "label": "6(3)"
+     },
+     {
+      "id": "Ⅰ-7A",
+      "label": "7A"
+     },
+     {
+      "id": "Ⅰ-7B",
+      "label": "7B"
+     }
+    ]
+   },
+   {
+    "id": "Ⅱ",
+    "qpage": 1,
+    "questions": [
+     {
+      "id": "Ⅱ-1問1",
+      "label": "1問1"
+     },
+     {
+      "id": "Ⅱ-1問2",
+      "label": "1問2"
+     },
+     {
+      "id": "Ⅱ-2問3",
+      "label": "2問3"
+     },
+     {
+      "id": "Ⅱ-2問4",
+      "label": "2問4"
+     },
+     {
+      "id": "Ⅱ-2問5",
+      "label": "2問5"
+     }
+    ]
+   },
+   {
+    "id": "Ⅲ",
+    "qpage": 1,
+    "questions": [
+     {
+      "id": "Ⅲ-1問1",
+      "label": "1問1"
+     },
+     {
+      "id": "Ⅲ-1問2①",
+      "label": "1問2①"
+     },
+     {
+      "id": "Ⅲ-1問2②",
+      "label": "1問2②"
+     },
+     {
+      "id": "Ⅲ-2問3",
+      "label": "2問3"
+     },
+     {
+      "id": "Ⅲ-2問4",
+      "label": "2問4"
+     }
+    ]
+   }
+  ]
+ }
+}

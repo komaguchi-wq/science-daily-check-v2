@@ -1,0 +1,28 @@
+{
+ "unit": "JF-10",
+ "source": "claude-vision",
+ "created": "2026-11-29",
+ "note": "小計 Ⅰ50＝丸5／Ⅱ80＝丸4／Ⅲ40＝丸2（一致）",
+ "grades": {
+  "Ⅰ-1": false,
+  "Ⅰ-2": true,
+  "Ⅰ-3": false,
+  "Ⅰ-4": true,
+  "Ⅰ-5": true,
+  "Ⅰ-6(1)": true,
+  "Ⅰ-6(2)": false,
+  "Ⅰ-6(3)": true,
+  "Ⅰ-7A": false,
+  "Ⅰ-7B": false,
+  "Ⅱ-1問1": true,
+  "Ⅱ-1問2": false,
+  "Ⅱ-2問3": true,
+  "Ⅱ-2問4": true,
+  "Ⅱ-2問5": true,
+  "Ⅲ-1問1": true,
+  "Ⅲ-1問2①": true,
+  "Ⅲ-1問2②": false,
+  "Ⅲ-2問3": false,
+  "Ⅲ-2問4": false
+ }
+}
