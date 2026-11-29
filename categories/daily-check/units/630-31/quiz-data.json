@@ -1762,7 +1762,11 @@
    "abook_05.jpg",
    "abook_06.jpg",
    "solved_xyz_01.jpg",
-   "solved_xyz_02.jpg"
+   "solved_xyz_02.jpg",
+   "solved_2026-11-29_01.jpg",
+   "solved_2026-11-29_02.jpg",
+   "solved_2026-11-29_03.jpg",
+   "solved_2026-11-29_04.jpg"
   ],
   "answerCoverPages": [
    "cover_priority.jpg"
@@ -2935,6 +2939,7 @@
   ],
   "answerPages": [
    "kj11_a.jpg",
+   "kj11_home_solved.jpg",
    "kj11_solved.jpg"
   ],
   "daimons": [
@@ -2987,6 +2992,7 @@
    }
   ],
   "solvedPages": [
+   "kj11_home_solved.jpg",
    "kj11_solved.jpg"
   ],
   "generatedBy": "process_kijutsu_fukushu.py",

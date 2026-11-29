@@ -1605,7 +1605,8 @@
    "abook_06.jpg",
    "abook_07.jpg",
    "solved_xyz_01.jpg",
-   "solved_xyz_02.jpg"
+   "solved_xyz_02.jpg",
+   "solved_2026-11-29_01.jpg"
   ],
   "answerCoverPages": [
    "cover_priority.jpg"
@@ -2341,7 +2342,8 @@
   ],
   "answerPages": [
    "dc_a_01.jpg",
-   "solved_01.jpg"
+   "solved_01.jpg",
+   "solved_2026-11-29_04.jpg"
   ],
   "daimons": [
    {
@@ -2427,7 +2429,9 @@
    "cp_a_03.jpg",
    "solved_03.jpg",
    "solved_04.jpg",
-   "solved_05.jpg"
+   "solved_05.jpg",
+   "solved_2026-11-29_02.jpg",
+   "solved_2026-11-29_03.jpg"
   ],
   "daimons": [
    {
@@ -2601,6 +2605,12 @@
     ],
     [
      5
+    ],
+    [
+     6
+    ],
+    [
+     7
     ]
    ]
   },
