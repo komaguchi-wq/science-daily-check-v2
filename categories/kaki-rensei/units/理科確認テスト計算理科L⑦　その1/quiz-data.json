@@ -1,0 +1,98 @@
+{
+ "id": "理科確認テスト計算理科L⑦　その1",
+ "title": "",
+ "category": "kaki-rensei",
+ "pages": [],
+ "xyz": {
+  "label": "確認テスト",
+  "questionPages": [
+   "rs_q_01.jpg"
+  ],
+  "answerPages": [
+   "rs_a_01.jpg",
+   "rs_a_02.jpg"
+  ],
+  "solvedPages": [
+   "rs_a_02.jpg"
+  ],
+  "daimons": [
+   {
+    "id": "1（てこ）",
+    "qpage": 0,
+    "questions": [
+     {
+      "id": "1（てこ）-①",
+      "label": "①"
+     },
+     {
+      "id": "1（てこ）-②",
+      "label": "②"
+     },
+     {
+      "id": "1（てこ）-③",
+      "label": "③"
+     },
+     {
+      "id": "1（てこ）-④",
+      "label": "④"
+     }
+    ]
+   },
+   {
+    "id": "2（浮力）",
+    "qpage": 0,
+    "questions": [
+     {
+      "id": "2（浮力）-①ばねばかり",
+      "label": "①ばねばかり"
+     },
+     {
+      "id": "2（浮力）-①台ばかり",
+      "label": "①台ばかり"
+     },
+     {
+      "id": "2（浮力）-②",
+      "label": "②"
+     }
+    ]
+   },
+   {
+    "id": "3（電気）",
+    "qpage": 0,
+    "questions": [
+     {
+      "id": "3（電気）-ア",
+      "label": "ア"
+     },
+     {
+      "id": "3（電気）-イ",
+      "label": "イ"
+     },
+     {
+      "id": "3（電気）-ウ",
+      "label": "ウ"
+     },
+     {
+      "id": "3（電気）-エ",
+      "label": "エ"
+     }
+    ]
+   },
+   {
+    "id": "4（ばね）",
+    "qpage": 0,
+    "questions": [
+     {
+      "id": "4（ばね）-①",
+      "label": "①"
+     },
+     {
+      "id": "4（ばね）-②",
+      "label": "②"
+     }
+    ]
+   }
+  ]
+ },
+ "imageBase": "https://komaguchi-wq.github.io/science-daily-check-v2-images-03/kaki-rensei/理科確認テスト計算理科L⑦　その1/"
+}
