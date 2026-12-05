@@ -417,7 +417,8 @@
     ],
     "solvedPages": [
       "solved_01.jpg"
-    ]
+    ],
+    "kaisetsu": "kaisetsu.html"
   },
   "wctest": {
     "label": "ウィークリーチェック（WS-32の復習）",
@@ -481,7 +482,8 @@
           }
         ]
       }
-    ]
+    ],
+    "kaisetsu": "kaisetsu_wctest.html"
   },
   "chishiki20": {
     "label": "知識の20題確認テスト WS-33",
@@ -581,7 +583,8 @@
           }
         ]
       }
-    ]
+    ],
+    "kaisetsu": "kaisetsu_chishiki20.html"
   },
   "cptest": {
     "label": "コアプラス確認テスト",
@@ -685,6 +688,7 @@
           }
         ]
       }
-    ]
+    ],
+    "kaisetsu": "kaisetsu_cptest.html"
   }
 }
