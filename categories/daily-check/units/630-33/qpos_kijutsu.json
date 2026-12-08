@@ -1,0 +1,103 @@
+{
+ "version": 1,
+ "created": "2026-12-08 22:05",
+ "app": "rika",
+ "category": "daily-check",
+ "unit": "630-33",
+ "block": "kijutsu",
+ "method": "vision-ocr+sequence",
+ "pages": [
+  {
+   "i": 0,
+   "file": "kj13_q.jpg",
+   "W": 4266,
+   "H": 3006
+  }
+ ],
+ "daimons": {},
+ "subs": {
+  "KJ13-(1)": {
+   "page": 0,
+   "x": 0.0625,
+   "y": 0.1672,
+   "kind": "paren"
+  },
+  "KJ13-(2)": {
+   "page": 0,
+   "x": 0.0626,
+   "y": 0.2826,
+   "kind": "paren"
+  },
+  "KJ13-(3)": {
+   "page": 0,
+   "x": 0.0625,
+   "y": 0.3982,
+   "kind": "paren"
+  },
+  "KJ13-(4)": {
+   "page": 0,
+   "x": 0.0618,
+   "y": 0.514,
+   "kind": "paren"
+  },
+  "KJ13-(5)": {
+   "page": 0,
+   "x": 0.0622,
+   "y": 0.6296,
+   "kind": "paren"
+  },
+  "KJ13-(6)": {
+   "page": 0,
+   "x": 0.0619,
+   "y": 0.7453,
+   "kind": "paren"
+  },
+  "KJ13-(7)": {
+   "page": 0,
+   "x": 0.5365,
+   "y": 0.1668,
+   "kind": "paren"
+  },
+  "KJ13-(8)": {
+   "page": 0,
+   "x": 0.5366,
+   "y": 0.3704,
+   "kind": "paren"
+  },
+  "KJ13-(9)": {
+   "page": 0,
+   "x": 0.5357,
+   "y": 0.6504,
+   "kind": "paren"
+  },
+  "KJ13-(10)": {
+   "page": 0,
+   "x": 0.5366,
+   "y": 0.676,
+   "kind": "paren"
+  }
+ },
+ "failed": [],
+ "notes": {
+  "記述⑬": "complete 10/10 p0"
+ },
+ "answer": {
+  "pages": [
+   {
+    "i": 0,
+    "file": "kj13_a.jpg",
+    "W": 4266,
+    "H": 3006
+   }
+  ],
+  "daimons": {},
+  "subs": {},
+  "failed": [
+   "記述⑬"
+  ],
+  "notes": {
+   "記述⑬": "解答ページが見つからない（別紙面）"
+  }
+ },
+ "answerMap": {}
+}

@@ -2600,5 +2600,64 @@
    "22": 10
   },
   "xyzPrimary": true
+ },
+ {
+  "id": "630-33",
+  "title": "電気総合",
+  "subject": "6年理科 デイリーサピックス",
+  "pageCount": 24,
+  "totalRegions": 219,
+  "sectionRegions": {
+   "kakunin": 80,
+   "hatten": 8,
+   "pointcheck": 63,
+   "dailystep": 68
+  },
+  "sectionPages": {
+   "4": "kakunin",
+   "5": "kakunin",
+   "6": "kakunin",
+   "7": "kakunin",
+   "8": "kakunin",
+   "9": "kakunin",
+   "10": "kakunin",
+   "11": "kakunin",
+   "12": "kakunin",
+   "13": "hatten",
+   "15": "pointcheck",
+   "16": "pointcheck",
+   "17": "pointcheck",
+   "18": "pointcheck",
+   "19": "dailystep",
+   "20": "dailystep",
+   "21": "dailystep",
+   "22": "dailystep",
+   "23": "dailystep",
+   "24": "dailystep"
+  },
+  "xyzCount": 197,
+  "pageRegionCounts": {
+   "4": 5,
+   "5": 12,
+   "6": 8,
+   "7": 12,
+   "8": 8,
+   "9": 10,
+   "10": 8,
+   "11": 9,
+   "12": 8,
+   "13": 8,
+   "15": 24,
+   "16": 17,
+   "17": 12,
+   "18": 10,
+   "19": 10,
+   "20": 10,
+   "21": 14,
+   "22": 10,
+   "23": 14,
+   "24": 10
+  },
+  "xyzPrimary": true
  }
 ]
