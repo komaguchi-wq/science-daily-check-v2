@@ -1576,7 +1576,10 @@ async function loadWsSubRects() {
   //     SS特訓・Weekly など位置データが無かった教材。番号列が読み順でそろった大問だけ入っている。
   //     小問の位置が無く大問見出し（X1 等）だけあるときは見出しに丸＝算数の「大問の番号」と同じ）
   try {
-    const res = await fetch(`${unitPath}/qpos.json`, { cache: "no-cache" });
+    // ★2026-12-12 ブロック別の qpos_{block}.json（知識の確認テスト chishiki20・コアプラス確認テスト cptest・記述の総復習 kijutsu など。
+    //   detect_qpos.py --per-block・社会v2／印刷束と同じ探し方）があればそれを優先
+    let res = wsmBlockKey && wsmBlockKey !== "xyz" ? await fetch(`${unitPath}/qpos_${wsmBlockKey}.json`, { cache: "no-cache" }) : null;
+    if (!res || !res.ok) res = await fetch(`${unitPath}/qpos.json`, { cache: "no-cache" });
     if (res.ok && xyz) {
       const j = await res.json();
       if (j && j.subs && (j.block || "xyz") === wsmBlockKey) {

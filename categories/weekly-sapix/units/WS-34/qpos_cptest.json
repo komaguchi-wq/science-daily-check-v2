@@ -1,0 +1,169 @@
+{
+ "version": 1,
+ "created": "2026-12-12 20:28",
+ "app": "rika",
+ "category": "weekly-sapix",
+ "unit": "WS-34",
+ "block": "cptest",
+ "method": "vision-ocr+sequence",
+ "pages": [
+  {
+   "i": 0,
+   "file": "cp_q_01.jpg",
+   "W": 3006,
+   "H": 4248
+  }
+ ],
+ "daimons": {},
+ "subs": {
+  "CP-(1)": {
+   "page": 0,
+   "x": 0.0645,
+   "y": 0.1395,
+   "kind": "paren"
+  },
+  "CP-(2)": {
+   "page": 0,
+   "x": 0.0634,
+   "y": 0.2444,
+   "kind": "paren"
+  },
+  "CP-(3)": {
+   "page": 0,
+   "x": 0.0635,
+   "y": 0.2572,
+   "kind": "paren"
+  },
+  "CP-(4)": {
+   "page": 0,
+   "x": 0.0635,
+   "y": 0.2704,
+   "kind": "paren"
+  },
+  "CP-(5)": {
+   "page": 0,
+   "x": 0.0634,
+   "y": 0.2968,
+   "kind": "paren"
+  },
+  "CP-(6)": {
+   "page": 0,
+   "x": 0.0629,
+   "y": 0.3233,
+   "kind": "paren"
+  },
+  "CP-(7)": {
+   "page": 0,
+   "x": 0.0629,
+   "y": 0.3871,
+   "kind": "paren"
+  },
+  "CP-(8)": {
+   "page": 0,
+   "x": 0.062,
+   "y": 0.4267,
+   "kind": "paren"
+  },
+  "CP-(9)": {
+   "page": 0,
+   "x": 0.0612,
+   "y": 0.5036,
+   "kind": "paren"
+  },
+  "CP-(10)": {
+   "page": 0,
+   "x": 0.0617,
+   "y": 0.5686,
+   "kind": "paren"
+  },
+  "CP-(11)": {
+   "page": 0,
+   "x": 0.0582,
+   "y": 0.6716,
+   "kind": "paren"
+  },
+  "CP-(12)": {
+   "page": 0,
+   "x": 0.0595,
+   "y": 0.6842,
+   "kind": "paren"
+  },
+  "CP-(13)": {
+   "page": 0,
+   "x": 0.0592,
+   "y": 0.6972,
+   "kind": "paren"
+  },
+  "CP-(14)": {
+   "page": 0,
+   "x": 0.059,
+   "y": 0.7096,
+   "kind": "paren"
+  },
+  "CP-(15)": {
+   "page": 0,
+   "x": 0.0579,
+   "y": 0.7227,
+   "kind": "paren"
+  },
+  "CP-(16)": {
+   "page": 0,
+   "x": 0.0581,
+   "y": 0.7359,
+   "kind": "paren"
+  },
+  "CP-(17)": {
+   "page": 0,
+   "x": 0.0581,
+   "y": 0.7621,
+   "kind": "paren"
+  },
+  "CP-(18)": {
+   "page": 0,
+   "x": 0.0584,
+   "y": 0.775,
+   "kind": "paren"
+  },
+  "CP-(19)": {
+   "page": 0,
+   "x": 0.0572,
+   "y": 0.8138,
+   "kind": "paren"
+  },
+  "CP-(20)": {
+   "page": 0,
+   "x": 0.0542,
+   "y": 0.9176,
+   "kind": "paren"
+  }
+ },
+ "failed": [],
+ "notes": {
+  "CP": "complete 20/20 p0"
+ },
+ "answer": {
+  "pages": [
+   {
+    "i": 0,
+    "file": "cp_a_01.jpg",
+    "W": 2132,
+    "H": 3006
+   },
+   {
+    "i": 1,
+    "file": "cp_a_02.jpg",
+    "W": 3006,
+    "H": 4251
+   }
+  ],
+  "daimons": {},
+  "subs": {},
+  "failed": [
+   "CP"
+  ],
+  "notes": {
+   "CP": "解答ページが見つからない（別紙面）"
+  }
+ },
+ "answerMap": {}
+}
