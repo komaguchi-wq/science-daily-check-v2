@@ -2623,6 +2623,7 @@
   ],
   "answerPages": [
    "kj12_a.jpg",
+   "kj12_home_solved.jpg",
    "kj12_solved.jpg"
   ],
   "daimons": [
@@ -2675,6 +2676,7 @@
    }
   ],
   "solvedPages": [
+   "kj12_home_solved.jpg",
    "kj12_solved.jpg"
   ],
   "generatedBy": "process_kijutsu_fukushu.py",
