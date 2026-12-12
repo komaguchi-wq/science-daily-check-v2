@@ -1,0 +1,164 @@
+{
+ "version": 1,
+ "created": "2026-12-12 20:45",
+ "app": "rika",
+ "category": "daily-check",
+ "unit": "H63-03",
+ "block": "cptest",
+ "method": "vision-ocr+sequence",
+ "pages": [
+  {
+   "i": 0,
+   "file": "cp_q_01.jpg",
+   "W": 2132,
+   "H": 3006
+  }
+ ],
+ "daimons": {},
+ "subs": {
+  "CP-(1)": {
+   "page": 0,
+   "x": 0.0823,
+   "y": 0.1722,
+   "kind": "paren"
+  },
+  "CP-(2)": {
+   "page": 0,
+   "x": 0.0797,
+   "y": 0.2557,
+   "kind": "paren"
+  },
+  "CP-(3)": {
+   "page": 0,
+   "x": 0.0814,
+   "y": 0.2969,
+   "kind": "paren"
+  },
+  "CP-(4)": {
+   "page": 0,
+   "x": 0.0804,
+   "y": 0.3596,
+   "kind": "paren"
+  },
+  "CP-(5)": {
+   "page": 0,
+   "x": 0.0809,
+   "y": 0.4426,
+   "kind": "paren"
+  },
+  "CP-(6)": {
+   "page": 0,
+   "x": 0.0807,
+   "y": 0.5048,
+   "kind": "paren"
+  },
+  "CP-(7)": {
+   "page": 0,
+   "x": 0.08,
+   "y": 0.5882,
+   "kind": "paren"
+  },
+  "CP-(8)": {
+   "page": 0,
+   "x": 0.0814,
+   "y": 0.7121,
+   "kind": "paren"
+  },
+  "CP-(9)": {
+   "page": 0,
+   "x": 0.0828,
+   "y": 0.7743,
+   "kind": "paren"
+  },
+  "CP-(10)": {
+   "page": 0,
+   "x": 0.0826,
+   "y": 0.816,
+   "kind": "paren"
+  }
+ },
+ "failed": [],
+ "notes": {
+  "CP": "complete 10/10 p0"
+ },
+ "answer": {
+  "pages": [
+   {
+    "i": 0,
+    "file": "cp_a_01.jpg",
+    "W": 2132,
+    "H": 3006
+   }
+  ],
+  "daimons": {},
+  "subs": {
+   "CP-(1)": {
+    "page": 0,
+    "x": 0.0823,
+    "y": 0.1722,
+    "kind": "paren"
+   },
+   "CP-(2)": {
+    "page": 0,
+    "x": 0.0811,
+    "y": 0.2555,
+    "kind": "paren"
+   },
+   "CP-(3)": {
+    "page": 0,
+    "x": 0.0816,
+    "y": 0.2974,
+    "kind": "paren"
+   },
+   "CP-(4)": {
+    "page": 0,
+    "x": 0.0811,
+    "y": 0.3593,
+    "kind": "paren"
+   },
+   "CP-(5)": {
+    "page": 0,
+    "x": 0.0809,
+    "y": 0.4424,
+    "kind": "paren"
+   },
+   "CP-(6)": {
+    "page": 0,
+    "x": 0.0807,
+    "y": 0.5048,
+    "kind": "paren"
+   },
+   "CP-(7)": {
+    "page": 0,
+    "x": 0.08,
+    "y": 0.5882,
+    "kind": "paren"
+   },
+   "CP-(8)": {
+    "page": 0,
+    "x": 0.0811,
+    "y": 0.7121,
+    "kind": "paren"
+   },
+   "CP-(9)": {
+    "page": 0,
+    "x": 0.083,
+    "y": 0.7743,
+    "kind": "paren"
+   },
+   "CP-(10)": {
+    "page": 0,
+    "x": 0.0826,
+    "y": 0.8164,
+    "kind": "paren"
+   }
+  },
+  "failed": [],
+  "notes": {
+   "CP": "complete 10/10 p0"
+  }
+ },
+ "answerMap": {
+  "0": 0
+ }
+}

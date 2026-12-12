@@ -1,0 +1,118 @@
+{
+ "version": 1,
+ "created": "2026-12-12 20:44",
+ "app": "rika",
+ "category": "daily-check",
+ "unit": "630-26",
+ "block": "dctest",
+ "method": "vision-ocr+sequence",
+ "pages": [
+  {
+   "i": 0,
+   "file": "dc_q_01.jpg",
+   "W": 4254,
+   "H": 3006
+  }
+ ],
+ "daimons": {},
+ "subs": {
+  "DC1-(1)": {
+   "page": 0,
+   "x": 0.0703,
+   "y": 0.2385,
+   "kind": "paren"
+  },
+  "DC1-(2)": {
+   "page": 0,
+   "x": 0.0698,
+   "y": 0.2854,
+   "kind": "paren"
+  },
+  "DC1-(3)": {
+   "page": 0,
+   "x": 0.0702,
+   "y": 0.332,
+   "kind": "paren"
+  },
+  "DC1-(4)": {
+   "page": 0,
+   "x": 0.0697,
+   "y": 0.4037,
+   "kind": "paren"
+  },
+  "DC1-(5)": {
+   "page": 0,
+   "x": 0.0701,
+   "y": 0.4496,
+   "kind": "paren"
+  },
+  "DC1-(6)": {
+   "page": 0,
+   "x": 0.0698,
+   "y": 0.4975,
+   "kind": "paren"
+  },
+  "DC1-(7)": {
+   "page": 0,
+   "x": 0.0698,
+   "y": 0.5908,
+   "kind": "paren"
+  },
+  "DC1-(8)": {
+   "page": 0,
+   "x": 0.0701,
+   "y": 0.7327,
+   "kind": "paren"
+  },
+  "DC2-(1)①": {
+   "page": 0,
+   "x": 0.5425,
+   "y": 0.079,
+   "kind": "paren"
+  },
+  "DC2-(1)②": {
+   "page": 0,
+   "x": 0.5425,
+   "y": 0.079,
+   "kind": "paren"
+  },
+  "DC2-(1)③": {
+   "page": 0,
+   "x": 0.5425,
+   "y": 0.079,
+   "kind": "paren"
+  },
+  "DC2-(2)": {
+   "page": 0,
+   "x": 0.5408,
+   "y": 0.4862,
+   "kind": "paren"
+  }
+ },
+ "failed": [],
+ "notes": {
+  "DC1": "complete 8/8 p0",
+  "DC2": "complete 2/2 p0"
+ },
+ "answer": {
+  "pages": [
+   {
+    "i": 0,
+    "file": "dc_a_01.jpg",
+    "W": 1503,
+    "H": 2127
+   }
+  ],
+  "daimons": {},
+  "subs": {},
+  "failed": [
+   "DC1",
+   "DC2"
+  ],
+  "notes": {
+   "DC1": "解答ページが見つからない（別紙面）",
+   "DC2": "解答ページが見つからない（別紙面）"
+  }
+ },
+ "answerMap": {}
+}
