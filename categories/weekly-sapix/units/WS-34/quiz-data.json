@@ -170,7 +170,8 @@
           }
         ]
       }
-    ]
+    ],
+    "kaisetsu": "kaisetsu.html"
   },
   "chishiki20": {
     "label": "知識の50題確認テスト WS-34",
@@ -401,7 +402,8 @@
           }
         ]
       }
-    ]
+    ],
+    "kaisetsu": "kaisetsu_chishiki20.html"
   },
   "cptest": {
     "label": "コアプラス確認テスト",
@@ -505,6 +507,7 @@
           }
         ]
       }
-    ]
+    ],
+    "kaisetsu": "kaisetsu_cptest.html"
   }
 }
