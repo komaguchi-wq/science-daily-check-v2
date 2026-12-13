@@ -1,0 +1,73 @@
+{
+ "id": "昼テスト-11",
+ "title": "SS-YomitoRIKA その⑥",
+ "category": "ss-tokkun",
+ "pages": [],
+ "imageBase": "https://komaguchi-wq.github.io/science-daily-check-v2-images-03/ss-tokkun/昼テスト-11/",
+ "xyz": {
+  "label": "昼テスト",
+  "questionPages": [
+   "st_q_01.jpg",
+   "st_q_02.jpg"
+  ],
+  "answerPages": [
+   "st_a_01.jpg",
+   "st_a_02.jpg"
+  ],
+  "daimons": [
+   {
+    "id": "L",
+    "qpage": 0,
+    "questions": [
+     {
+      "id": "L-(1)",
+      "label": "(1)"
+     },
+     {
+      "id": "L-(2)",
+      "label": "(2)"
+     },
+     {
+      "id": "L-(3)",
+      "label": "(3)"
+     },
+     {
+      "id": "L-(4)",
+      "label": "(4)"
+     }
+    ],
+    "label": "L 柱状図から何が分かるか"
+   },
+   {
+    "id": "H立体",
+    "qpage": 1,
+    "questions": [
+     {
+      "id": "H立体-(1)",
+      "label": "(1)"
+     },
+     {
+      "id": "H立体-(2)",
+      "label": "(2)"
+     }
+    ],
+    "label": "H 立体的に地層を考える"
+   },
+   {
+    "id": "H柱状図",
+    "qpage": 1,
+    "questions": [
+     {
+      "id": "H柱状図-(1)",
+      "label": "(1)"
+     },
+     {
+      "id": "H柱状図-(2)",
+      "label": "(2)"
+     }
+    ],
+    "label": "H 柱状図の応用"
+   }
+  ]
+ }
+}
