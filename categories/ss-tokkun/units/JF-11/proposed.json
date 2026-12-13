@@ -1,0 +1,18 @@
+{
+ "unit": "JF-11",
+ "source": "claude-vision",
+ "created": "2026-12-13",
+ "note": "Ⅰ 100＝丸10（得点らんと一致）。Ⅱ・Ⅲ は未記入・印なし＝記録しない",
+ "grades": {
+  "Ⅰ-1": true,
+  "Ⅰ-2": true,
+  "Ⅰ-3X": true,
+  "Ⅰ-3Y": true,
+  "Ⅰ-4": true,
+  "Ⅰ-5あ": true,
+  "Ⅰ-5い": true,
+  "Ⅰ-5う": true,
+  "Ⅰ-5え": true,
+  "Ⅰ-5お": true
+ }
+}
