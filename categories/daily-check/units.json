@@ -2659,5 +2659,66 @@
    "24": 10
   },
   "xyzPrimary": true
+ },
+ {
+  "id": "630-34",
+  "title": "季節と生物",
+  "subject": "6年理科 デイリーサピックス",
+  "pageCount": 32,
+  "totalRegions": 321,
+  "sectionRegions": {
+   "kakunin": 101,
+   "hatten": 20,
+   "pointcheck": 136,
+   "dailystep": 64
+  },
+  "sectionPages": {
+   "8": "kakunin",
+   "10": "kakunin",
+   "11": "kakunin",
+   "12": "kakunin",
+   "13": "kakunin",
+   "14": "kakunin",
+   "15": "kakunin",
+   "16": "hatten",
+   "17": "hatten",
+   "19": "pointcheck",
+   "20": "pointcheck",
+   "21": "pointcheck",
+   "22": "pointcheck",
+   "23": "pointcheck",
+   "24": "pointcheck",
+   "27": "dailystep",
+   "28": "dailystep",
+   "29": "dailystep",
+   "30": "dailystep",
+   "31": "dailystep",
+   "32": "dailystep"
+  },
+  "xyzCount": 231,
+  "pageRegionCounts": {
+   "8": 10,
+   "10": 26,
+   "11": 9,
+   "12": 9,
+   "13": 20,
+   "14": 17,
+   "15": 10,
+   "16": 10,
+   "17": 10,
+   "19": 25,
+   "20": 21,
+   "21": 21,
+   "22": 35,
+   "23": 18,
+   "24": 16,
+   "27": 10,
+   "28": 10,
+   "29": 12,
+   "30": 10,
+   "31": 12,
+   "32": 10
+  },
+  "xyzPrimary": true
  }
 ]
