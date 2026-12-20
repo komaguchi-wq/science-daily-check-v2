@@ -984,8 +984,14 @@ body {
     width: 100% !important;
     visibility: visible !important;
   }
+  /* ★2026-12-20 1画像=1枚を「用紙にぎりぎり収める」（国語アプリ 2026-10-28 と同じ方式）:
+     .pg を印刷可能領域と同じ縦横比の箱にし（高さは印刷幅から決まる＝ダイアログで A4/B4 のどちらを選んでも用紙に追随）、
+     画像はその中に contain で収める。縦横比は app.js _setPrintPageGeometry が向きごとに注入（縦 1000/1425・横 1000/690）。
+     以前の「幅100%＋max-height を物理mm（縦=A4 の 285mm）」は、用紙を B4 にしても縦向きの面が A4 の大きさで止まった
+     （ユーザー指摘 2026-12-20）。vh は使わない（iOS の印刷で狂う）。 */
   #print-overlay-body .pg {
     width: 100% !important;
+    aspect-ratio: 1000 / 690;
     page-break-after: always;
     break-after: page;
     page-break-inside: avoid;
@@ -993,21 +999,19 @@ body {
     background: #fff !important;
     display: block !important;
     height: auto !important;
+    overflow: hidden !important;
     visibility: visible !important;
   }
   #print-overlay-body .pg:last-child { page-break-after: auto; break-after: auto; }
   #print-overlay-body .pg img {
     width: 100% !important;
-    max-width: 100% !important;
-    height: auto !important;
-    /* ★1画像=紙1枚を保証する高さ上限。vh(画面基準)は iOS Safari の印刷で端末ごとに
-       狂うため使わず物理mmで指定。JS(_setPrintPageGeometry)が向きに応じ上書きする。
-       object-fit:contain で max-height 適用時も縦横比を保つ(歪み防止)。 */
-    max-height: 245mm;
-    object-fit: contain;
-    page-break-inside: avoid;
-    break-inside: avoid;
+    height: 100% !important;
+    max-width: none !important;
+    max-height: none !important;
+    object-fit: contain !important;
+    object-position: 50% 0 !important;
     display: block !important;
+    margin: 0 !important;
     visibility: visible !important;
   }
 }

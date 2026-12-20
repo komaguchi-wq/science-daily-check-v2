@@ -2410,13 +2410,16 @@ function _closePrintOverlay() {
 //   画面px→紙mm 換算が端末ごとに狂い、特定iPadで「次ページが前ページに食い込む」
 //   ドリフトが出る(算数アプリで実際に発生→mm化で解消)。
 function _setPrintPageGeometry(img, forced) {
-  const portrait = !!(img && img.naturalHeight > img.naturalWidth);
+  let portrait = !!(img && img.naturalHeight > img.naturalWidth);
   let pageSize = portrait ? "A4 portrait" : "B4 landscape";
-  // 印刷可能高(mm)=用紙高-余白10mm。A4縦=297-10=287→285、B4横=257-10=247→245(安全側)。
-  let maxH = portrait ? 285 : 245;
-  // ★2026-10-30 呼び出し側が用紙を指定できる（コアプラスの1ページ印刷=B4縦・上限 364-10=354→350 安全側）。社会v2 3c66b6e と同じ
-  if (forced === "B4 portrait") { pageSize = forced; maxH = 350; }
-  else if (forced === "A4 portrait" || forced === "B4 landscape") { pageSize = forced; maxH = forced === "A4 portrait" ? 285 : 245; }
+  // 呼び出し側が用紙を指定できる（コアプラスの1ページ印刷・歴史人物まとめ＝B4縦）
+  if (forced === "B4 portrait" || forced === "A4 portrait" || forced === "B4 landscape") { pageSize = forced; portrait = /portrait/.test(forced); }
+  // ★2026-12-20 ユーザー指摘「用紙を B4 にしても A4 の大きさのまま」: 高さ上限の物理mm（縦=A4 の 285mm 固定）をやめ、
+  //   ページ箱 .pg の縦横比（幅/高さ）だけを注入する。印刷可能領域（余白5mm）は 縦: A4 200×287・B4 247×354（高さ/幅 1.435/1.433）
+  //   横: A4 287×200・B4 354×247（0.697/0.698）。箱の幅は用紙の印刷幅に追随するので、A4/B4 どちらを選んでも紙いっぱいになる。
+  //   少し低め（縦 1.425・横 0.690）にして丸めで次ページへ落ちないようにする。画像は箱に contain（style.css .pg img）。
+  //   @page の用紙は iPad では無視される（ダイアログの用紙が優先）＝PC での既定値。
+  const ratio = portrait ? "1000 / 1425" : "1000 / 690";
   let style = document.getElementById("dynamic-print-page");
   if (!style) {
     style = document.createElement("style");
@@ -2425,7 +2428,7 @@ function _setPrintPageGeometry(img, forced) {
   }
   style.textContent =
     `@page { size: ${pageSize}; margin: 5mm; }\n` +
-    `@media print { #print-overlay-body .pg img { max-height: ${maxH}mm !important; } }`;
+    `@media print { #print-overlay-body .pg { aspect-ratio: ${ratio} !important; } }`;
 }
 
 // ===== 印刷の濃度補正（2026-09-15 ユーザー要望: スキャン系プリントの印刷が薄くて読みにくい）=====
