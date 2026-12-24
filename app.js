@@ -2419,7 +2419,9 @@ function _setPrintPageGeometry(img, forced) {
   //   横: A4 287×200・B4 354×247（0.697/0.698）。箱の幅は用紙の印刷幅に追随するので、A4/B4 どちらを選んでも紙いっぱいになる。
   //   少し低め（縦 1.425・横 0.690）にして丸めで次ページへ落ちないようにする。画像は箱に contain（style.css .pg img）。
   //   @page の用紙は iPad では無視される（ダイアログの用紙が優先）＝PC での既定値。
-  const ratio = portrait ? "1000 / 1425" : "1000 / 690";
+  // ★2026-12-24 縦は 1425→1400: 印刷ダイアログの余白を「なし」にすると紙の比は 1.414 で、1.425 の箱は次ページへはみ出した
+  //   （A4 は余白3mm＝このプリンターの「最小」でもはみ出した）。1.400 なら余白 0mm から収まる。横 0.690 は余白 0〜8mm で収まる
+  const ratio = portrait ? "1000 / 1400" : "1000 / 690";
   let style = document.getElementById("dynamic-print-page");
   if (!style) {
     style = document.createElement("style");
