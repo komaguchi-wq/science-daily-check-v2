@@ -1,0 +1,665 @@
+{
+ "id": "物理1",
+ "title": "力学（SS特訓）",
+ "category": "soshiage",
+ "pages": [],
+ "imageBase": "https://komaguchi-wq.github.io/science-daily-check-v2-images-03/soshiage/物理1/",
+ "xyz": {
+  "label": "総仕上げ問題",
+  "questionPages": [
+   "q_01.jpg",
+   "q_02.jpg",
+   "q_03.jpg",
+   "q_04.jpg",
+   "q_05.jpg",
+   "q_06.jpg",
+   "q_07.jpg",
+   "q_08.jpg",
+   "q_09.jpg",
+   "q_10.jpg",
+   "q_11.jpg",
+   "q_12.jpg",
+   "q_13.jpg",
+   "q_14.jpg",
+   "q_15.jpg",
+   "q_16.jpg",
+   "q_17.jpg",
+   "q_18.jpg",
+   "q_19.jpg",
+   "q_20.jpg",
+   "q_21.jpg",
+   "q_22.jpg",
+   "q_23.jpg",
+   "q_24.jpg",
+   "q_25.jpg",
+   "q_26.jpg"
+  ],
+  "answerPages": [
+   "a_01.jpg",
+   "a_02.jpg",
+   "a_03.jpg"
+  ],
+  "daimons": [
+   {
+    "id": "問",
+    "label": "1ページ",
+    "qpage": 0,
+    "questions": [
+     {
+      "id": "1",
+      "label": "1",
+      "src": [
+       "JF-03|xyz-Ⅰ-4(1)"
+      ],
+      "srcName": "JF-03 Ⅰ-4(1)"
+     },
+     {
+      "id": "2",
+      "label": "2",
+      "src": [
+       "JF-03|xyz-Ⅰ-4(2)"
+      ],
+      "srcName": "JF-03 Ⅰ-4(2)"
+     }
+    ]
+   },
+   {
+    "id": "問",
+    "label": "2ページ",
+    "qpage": 1,
+    "questions": [
+     {
+      "id": "3",
+      "label": "3",
+      "src": [
+       "JF-03|xyz-Ⅰ-7"
+      ],
+      "srcName": "JF-03 Ⅰ-7"
+     },
+     {
+      "id": "4",
+      "label": "4",
+      "src": [
+       "JF-03|xyz-Ⅱ-2問4"
+      ],
+      "srcName": "JF-03 Ⅱ-2問4"
+     }
+    ]
+   },
+   {
+    "id": "問",
+    "label": "3ページ",
+    "qpage": 2,
+    "questions": [
+     {
+      "id": "5",
+      "label": "5",
+      "src": [
+       "SS-03|xyz-X1-(1)E"
+      ],
+      "srcName": "SS-03 X1-(1)E"
+     }
+    ]
+   },
+   {
+    "id": "問",
+    "label": "4ページ",
+    "qpage": 3,
+    "questions": [
+     {
+      "id": "6",
+      "label": "6",
+      "src": [
+       "SS-03|xyz-X1-(5)②"
+      ],
+      "srcName": "SS-03 X1-(5)②"
+     },
+     {
+      "id": "7",
+      "label": "7",
+      "src": [
+       "SS-03|xyz-X1-(5)③"
+      ],
+      "srcName": "SS-03 X1-(5)③"
+     },
+     {
+      "id": "8",
+      "label": "8",
+      "src": [
+       "SS-03|xyz-X1-(5)④"
+      ],
+      "srcName": "SS-03 X1-(5)④"
+     }
+    ]
+   },
+   {
+    "id": "問",
+    "label": "5ページ",
+    "qpage": 4,
+    "questions": [
+     {
+      "id": "9",
+      "label": "9",
+      "src": [
+       "SS-03|xyz-X2-(4)"
+      ],
+      "srcName": "SS-03 X2-(4)"
+     }
+    ]
+   },
+   {
+    "id": "問",
+    "label": "6ページ",
+    "qpage": 5,
+    "questions": [
+     {
+      "id": "10",
+      "label": "10",
+      "src": [
+       "SS-03|xyz-X2-(6)"
+      ],
+      "srcName": "SS-03 X2-(6)"
+     }
+    ]
+   },
+   {
+    "id": "問",
+    "label": "7ページ",
+    "qpage": 6,
+    "questions": [
+     {
+      "id": "11",
+      "label": "11",
+      "src": [
+       "SS-03|xyz-X4-(2)う"
+      ],
+      "srcName": "SS-03 X4-(2)う"
+     },
+     {
+      "id": "12",
+      "label": "12",
+      "src": [
+       "SS-03|xyz-X4-(2)え"
+      ],
+      "srcName": "SS-03 X4-(2)え"
+     },
+     {
+      "id": "13",
+      "label": "13",
+      "src": [
+       "SS-03|xyz-X4-(3)C"
+      ],
+      "srcName": "SS-03 X4-(3)C"
+     }
+    ]
+   },
+   {
+    "id": "問",
+    "label": "8ページ",
+    "qpage": 7,
+    "questions": [
+     {
+      "id": "14",
+      "label": "14",
+      "src": [
+       "SS-03|xyz-X5-(2)"
+      ],
+      "srcName": "SS-03 X5-(2)"
+     }
+    ]
+   },
+   {
+    "id": "問",
+    "label": "9ページ",
+    "qpage": 8,
+    "questions": [
+     {
+      "id": "15",
+      "label": "15",
+      "src": [
+       "SS-03|xyz-X1-(1)D"
+      ],
+      "srcName": "SS-03 X1-(1)D"
+     }
+    ]
+   },
+   {
+    "id": "問",
+    "label": "10ページ",
+    "qpage": 9,
+    "questions": [
+     {
+      "id": "16",
+      "label": "16",
+      "src": [
+       "SS-03|xyz-X1-(2)ア"
+      ],
+      "srcName": "SS-03 X1-(2)ア"
+     },
+     {
+      "id": "17",
+      "label": "17",
+      "src": [
+       "SS-03|xyz-X1-(2)イ"
+      ],
+      "srcName": "SS-03 X1-(2)イ"
+     },
+     {
+      "id": "18",
+      "label": "18",
+      "src": [
+       "SS-03|xyz-X1-(2)ウ"
+      ],
+      "srcName": "SS-03 X1-(2)ウ"
+     },
+     {
+      "id": "19",
+      "label": "19",
+      "src": [
+       "SS-03|xyz-X1-(2)エ"
+      ],
+      "srcName": "SS-03 X1-(2)エ"
+     },
+     {
+      "id": "20",
+      "label": "20",
+      "src": [
+       "SS-03|xyz-X1-(2)オ"
+      ],
+      "srcName": "SS-03 X1-(2)オ"
+     },
+     {
+      "id": "21",
+      "label": "21",
+      "src": [
+       "SS-03|xyz-X1-(2)カ"
+      ],
+      "srcName": "SS-03 X1-(2)カ"
+     }
+    ]
+   },
+   {
+    "id": "問",
+    "label": "11ページ",
+    "qpage": 10,
+    "questions": [
+     {
+      "id": "22",
+      "label": "22",
+      "src": [
+       "SS-03|xyz-X1-(3)"
+      ],
+      "srcName": "SS-03 X1-(3)"
+     }
+    ]
+   },
+   {
+    "id": "問",
+    "label": "12ページ",
+    "qpage": 11,
+    "questions": [
+     {
+      "id": "23",
+      "label": "23",
+      "src": [
+       "SS-03|xyz-X3-(1)図1"
+      ],
+      "srcName": "SS-03 X3-(1)図1"
+     },
+     {
+      "id": "24",
+      "label": "24",
+      "src": [
+       "SS-03|xyz-X3-(2)図1"
+      ],
+      "srcName": "SS-03 X3-(2)図1"
+     },
+     {
+      "id": "25",
+      "label": "25",
+      "src": [
+       "SS-03|xyz-X3-(3)図1"
+      ],
+      "srcName": "SS-03 X3-(3)図1"
+     }
+    ]
+   },
+   {
+    "id": "問",
+    "label": "13ページ",
+    "qpage": 12,
+    "questions": [
+     {
+      "id": "26",
+      "label": "26",
+      "src": [
+       "SS-03|xyz-X3-(3)図3"
+      ],
+      "srcName": "SS-03 X3-(3)図3",
+      "leadPage": 11
+     },
+     {
+      "id": "27",
+      "label": "27",
+      "src": [
+       "SS-03|xyz-X3-(4)図1"
+      ],
+      "srcName": "SS-03 X3-(4)図1",
+      "leadPage": 11
+     },
+     {
+      "id": "28",
+      "label": "28",
+      "src": [
+       "SS-03|xyz-X3-(4)図2"
+      ],
+      "srcName": "SS-03 X3-(4)図2",
+      "leadPage": 11
+     },
+     {
+      "id": "29",
+      "label": "29",
+      "src": [
+       "SS-03|xyz-X3-(4)図3"
+      ],
+      "srcName": "SS-03 X3-(4)図3",
+      "leadPage": 11
+     },
+     {
+      "id": "30",
+      "label": "30",
+      "src": [
+       "SS-03|xyz-X3-(4)図4"
+      ],
+      "srcName": "SS-03 X3-(4)図4",
+      "leadPage": 11
+     }
+    ]
+   },
+   {
+    "id": "問",
+    "label": "14ページ",
+    "qpage": 13,
+    "questions": [
+     {
+      "id": "31",
+      "label": "31",
+      "src": [
+       "サンデーチェック-04|xyz-X復習-(3)①"
+      ],
+      "srcName": "サンデーチェック-04 X復習-(3)①"
+     },
+     {
+      "id": "32",
+      "label": "32",
+      "src": [
+       "サンデーチェック-04|xyz-X復習-(3)②"
+      ],
+      "srcName": "サンデーチェック-04 X復習-(3)②"
+     },
+     {
+      "id": "33",
+      "label": "33",
+      "src": [
+       "サンデーチェック-04|xyz-ABC復習-(1)③④"
+      ],
+      "srcName": "サンデーチェック-04 ABC復習-(1)③④"
+     }
+    ]
+   },
+   {
+    "id": "問",
+    "label": "15ページ",
+    "qpage": 14,
+    "questions": [
+     {
+      "id": "34",
+      "label": "34",
+      "src": [
+       "JF-04|xyz-Ⅲ-1問2"
+      ],
+      "srcName": "JF-04 Ⅲ-1問2"
+     }
+    ]
+   },
+   {
+    "id": "問",
+    "label": "16ページ",
+    "qpage": 15,
+    "questions": [
+     {
+      "id": "35",
+      "label": "35",
+      "src": [
+       "JF-04|xyz-Ⅲ-2問3"
+      ],
+      "srcName": "JF-04 Ⅲ-2問3"
+     },
+     {
+      "id": "36",
+      "label": "36",
+      "src": [
+       "JF-04|xyz-Ⅲ-2問4"
+      ],
+      "srcName": "JF-04 Ⅲ-2問4"
+     }
+    ]
+   },
+   {
+    "id": "問",
+    "label": "17ページ",
+    "qpage": 16,
+    "questions": [
+     {
+      "id": "37",
+      "label": "37",
+      "src": [
+       "JF-08|xyz-Ⅱ-1問1"
+      ],
+      "srcName": "JF-08 Ⅱ-1問1"
+     }
+    ]
+   },
+   {
+    "id": "問",
+    "label": "18ページ",
+    "qpage": 17,
+    "questions": [
+     {
+      "id": "38",
+      "label": "38",
+      "src": [
+       "JF-08|xyz-Ⅱ-2問3"
+      ],
+      "srcName": "JF-08 Ⅱ-2問3"
+     },
+     {
+      "id": "39",
+      "label": "39",
+      "src": [
+       "JF-08|xyz-Ⅱ-2問4"
+      ],
+      "srcName": "JF-08 Ⅱ-2問4"
+     }
+    ]
+   },
+   {
+    "id": "問",
+    "label": "19ページ",
+    "qpage": 18,
+    "questions": [
+     {
+      "id": "40",
+      "label": "40",
+      "src": [
+       "SS-08|xyz-X1-(4)"
+      ],
+      "srcName": "SS-08 X1-(4)"
+     }
+    ]
+   },
+   {
+    "id": "問",
+    "label": "20ページ",
+    "qpage": 19,
+    "questions": [
+     {
+      "id": "41",
+      "label": "41",
+      "src": [
+       "SS-08|xyz-X2-(3)"
+      ],
+      "srcName": "SS-08 X2-(3)"
+     },
+     {
+      "id": "42",
+      "label": "42",
+      "src": [
+       "SS-08|xyz-X2-(4)"
+      ],
+      "srcName": "SS-08 X2-(4)"
+     }
+    ]
+   },
+   {
+    "id": "問",
+    "label": "21ページ",
+    "qpage": 20,
+    "questions": [
+     {
+      "id": "43",
+      "label": "43",
+      "src": [
+       "SS-08|xyz-X2-(5)おもり"
+      ],
+      "srcName": "SS-08 X2-(5)おもり"
+     },
+     {
+      "id": "44",
+      "label": "44",
+      "src": [
+       "SS-08|xyz-X8-(1)"
+      ],
+      "srcName": "SS-08 X8-(1)"
+     }
+    ]
+   },
+   {
+    "id": "問",
+    "label": "22ページ",
+    "qpage": 21,
+    "questions": [
+     {
+      "id": "45",
+      "label": "45",
+      "src": [
+       "SS-08|xyz-X8-(4)①"
+      ],
+      "srcName": "SS-08 X8-(4)①"
+     },
+     {
+      "id": "46",
+      "label": "46",
+      "src": [
+       "SS-08|xyz-X8-(4)②"
+      ],
+      "srcName": "SS-08 X8-(4)②"
+     },
+     {
+      "id": "47",
+      "label": "47",
+      "src": [
+       "SS-08|xyz-X8-(5)"
+      ],
+      "srcName": "SS-08 X8-(5)"
+     }
+    ]
+   },
+   {
+    "id": "問",
+    "label": "23ページ",
+    "qpage": 22,
+    "questions": [
+     {
+      "id": "48",
+      "label": "48",
+      "src": [
+       "サンデーチェック-09|xyz-X復習-(1)③角度"
+      ],
+      "srcName": "サンデーチェック-09 X復習-(1)③角度"
+     },
+     {
+      "id": "49",
+      "label": "49",
+      "src": [
+       "サンデーチェック-09|xyz-X復習-(2)①"
+      ],
+      "srcName": "サンデーチェック-09 X復習-(2)①"
+     },
+     {
+      "id": "50",
+      "label": "50",
+      "src": [
+       "サンデーチェック-09|xyz-X復習-(2)③"
+      ],
+      "srcName": "サンデーチェック-09 X復習-(2)③"
+     }
+    ]
+   },
+   {
+    "id": "問",
+    "label": "24ページ",
+    "qpage": 23,
+    "questions": [
+     {
+      "id": "51",
+      "label": "51",
+      "src": [
+       "サンデーチェック-09|xyz-ABC復習-(2)①"
+      ],
+      "srcName": "サンデーチェック-09 ABC復習-(2)①"
+     }
+    ]
+   },
+   {
+    "id": "問",
+    "label": "25ページ",
+    "qpage": 24,
+    "questions": [
+     {
+      "id": "52",
+      "label": "52",
+      "src": [
+       "JF-09|xyz-Ⅲ-1問2"
+      ],
+      "srcName": "JF-09 Ⅲ-1問2"
+     }
+    ]
+   },
+   {
+    "id": "問",
+    "label": "26ページ",
+    "qpage": 25,
+    "questions": [
+     {
+      "id": "53",
+      "label": "53",
+      "src": [
+       "JF-09|xyz-Ⅲ-2問3"
+      ],
+      "srcName": "JF-09 Ⅲ-2問3"
+     },
+     {
+      "id": "54",
+      "label": "54",
+      "src": [
+       "JF-09|xyz-Ⅲ-2問4"
+      ],
+      "srcName": "JF-09 Ⅲ-2問4"
+     }
+    ]
+   }
+  ],
+  "kaisetsu": "kaisetsu.html"
+ }
+}

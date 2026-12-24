@@ -1,0 +1,538 @@
+{
+ "id": "物理3",
+ "title": "光と音",
+ "category": "soshiage",
+ "pages": [],
+ "imageBase": "https://komaguchi-wq.github.io/science-daily-check-v2-images-03/soshiage/物理3/",
+ "xyz": {
+  "label": "総仕上げ問題",
+  "questionPages": [
+   "q_01.jpg",
+   "q_02.jpg",
+   "q_03.jpg",
+   "q_04.jpg",
+   "q_05.jpg",
+   "q_06.jpg",
+   "q_07.jpg",
+   "q_08.jpg",
+   "q_09.jpg",
+   "q_10.jpg",
+   "q_11.jpg",
+   "q_12.jpg",
+   "q_13.jpg",
+   "q_14.jpg",
+   "q_15.jpg",
+   "q_16.jpg",
+   "q_17.jpg",
+   "q_18.jpg",
+   "q_19.jpg",
+   "q_20.jpg",
+   "q_21.jpg",
+   "q_22.jpg",
+   "q_23.jpg",
+   "q_24.jpg",
+   "q_25.jpg",
+   "q_26.jpg",
+   "q_27.jpg",
+   "q_28.jpg"
+  ],
+  "answerPages": [
+   "a_01.jpg",
+   "a_02.jpg"
+  ],
+  "daimons": [
+   {
+    "id": "問",
+    "label": "1ページ",
+    "qpage": 0,
+    "questions": [
+     {
+      "id": "1",
+      "label": "1",
+      "src": [
+       "理科⑥|xyz-4枚目（光・音）-2(1)"
+      ],
+      "srcName": "理科⑥ 4枚目（光・音）-2(1)"
+     },
+     {
+      "id": "2",
+      "label": "2",
+      "src": [
+       "理科⑥|xyz-4枚目（光・音）-2(2)"
+      ],
+      "srcName": "理科⑥ 4枚目（光・音）-2(2)"
+     }
+    ]
+   },
+   {
+    "id": "問",
+    "label": "2ページ",
+    "qpage": 1,
+    "questions": [
+     {
+      "id": "3",
+      "label": "3",
+      "src": [
+       "JF-02|xyz-Ⅱ-2問3"
+      ],
+      "srcName": "JF-02 Ⅱ-2問3"
+     }
+    ]
+   },
+   {
+    "id": "問",
+    "label": "3ページ",
+    "qpage": 2,
+    "questions": [
+     {
+      "id": "4",
+      "label": "4",
+      "src": [
+       "kk|shibumaku:2020-1:rika|1(1)①",
+       "kk|shibumaku:2020-1:rika|1(1)②"
+      ],
+      "srcName": "渋谷幕張 2020 大問1(1)①"
+     }
+    ]
+   },
+   {
+    "id": "問",
+    "label": "4ページ",
+    "qpage": 3,
+    "questions": [
+     {
+      "id": "5",
+      "label": "5",
+      "src": [
+       "kk|shibumaku:2020-1:rika|1(3)"
+      ],
+      "srcName": "渋谷幕張 2020 大問1(3)"
+     }
+    ]
+   },
+   {
+    "id": "問",
+    "label": "5ページ",
+    "qpage": 4,
+    "questions": [
+     {
+      "id": "6",
+      "label": "6",
+      "src": [
+       "kk|shibumaku:2020-1:rika|1(5)②右目",
+       "kk|shibumaku:2020-1:rika|1(5)②左目"
+      ],
+      "srcName": "渋谷幕張 2020 大問1(5)②右目"
+     },
+     {
+      "id": "7",
+      "label": "7",
+      "src": [
+       "JF-05|xyz-Ⅰ-3"
+      ],
+      "srcName": "JF-05 Ⅰ-3"
+     }
+    ]
+   },
+   {
+    "id": "問",
+    "label": "6ページ",
+    "qpage": 5,
+    "questions": [
+     {
+      "id": "8",
+      "label": "8",
+      "src": [
+       "JF-05|xyz-Ⅱ-2問5"
+      ],
+      "srcName": "JF-05 Ⅱ-2問5"
+     }
+    ]
+   },
+   {
+    "id": "問",
+    "label": "7ページ",
+    "qpage": 6,
+    "questions": [
+     {
+      "id": "9",
+      "label": "9",
+      "src": [
+       "WS-27|xyz-Y1-(4)"
+      ],
+      "srcName": "WS-27 Y1-(4)"
+     },
+     {
+      "id": "10",
+      "label": "10",
+      "src": [
+       "WS-27|xyz-Y1-(5)"
+      ],
+      "srcName": "WS-27 Y1-(5)"
+     },
+     {
+      "id": "11",
+      "label": "11",
+      "src": [
+       "WS-27|xyz-Y1-(6)"
+      ],
+      "srcName": "WS-27 Y1-(6)"
+     }
+    ]
+   },
+   {
+    "id": "問",
+    "label": "8ページ",
+    "qpage": 7,
+    "questions": [
+     {
+      "id": "12",
+      "label": "12",
+      "src": [
+       "WS-27|xyz-Z3-(2)"
+      ],
+      "srcName": "WS-27 Z3-(2)"
+     },
+     {
+      "id": "13",
+      "label": "13",
+      "src": [
+       "WS-27|xyz-Z3-(3)"
+      ],
+      "srcName": "WS-27 Z3-(3)"
+     }
+    ]
+   },
+   {
+    "id": "問",
+    "label": "9ページ",
+    "qpage": 8,
+    "questions": [
+     {
+      "id": "14",
+      "label": "14",
+      "src": [
+       "WS-27|xyz-Z3-(5)"
+      ],
+      "srcName": "WS-27 Z3-(5)",
+      "leadPage": 7
+     }
+    ]
+   },
+   {
+    "id": "問",
+    "label": "10ページ",
+    "qpage": 9,
+    "questions": [
+     {
+      "id": "15",
+      "label": "15",
+      "src": [
+       "kk|hiroo:2025-1:rika|1 問3"
+      ],
+      "srcName": "広尾学園 2025 大問1 問3"
+     }
+    ]
+   },
+   {
+    "id": "問",
+    "label": "11ページ",
+    "qpage": 10,
+    "questions": [
+     {
+      "id": "16",
+      "label": "16",
+      "src": [
+       "kk|hiroo:2025-1:rika|1 問5"
+      ],
+      "srcName": "広尾学園 2025 大問1 問5"
+     }
+    ]
+   },
+   {
+    "id": "問",
+    "label": "12ページ",
+    "qpage": 11,
+    "questions": [
+     {
+      "id": "17",
+      "label": "17",
+      "src": [
+       "kk|hiroo:2025-2:rika|1 問1"
+      ],
+      "srcName": "広尾学園 2025 大問1 問1"
+     },
+     {
+      "id": "18",
+      "label": "18",
+      "src": [
+       "kk|hiroo:2025-2:rika|1 問2"
+      ],
+      "srcName": "広尾学園 2025 大問1 問2"
+     }
+    ]
+   },
+   {
+    "id": "問",
+    "label": "13ページ",
+    "qpage": 12,
+    "questions": [
+     {
+      "id": "19",
+      "label": "19",
+      "src": [
+       "WS-27|xyz-X2-(7)"
+      ],
+      "srcName": "WS-27 X2-(7)"
+     }
+    ]
+   },
+   {
+    "id": "問",
+    "label": "14ページ",
+    "qpage": 13,
+    "questions": [
+     {
+      "id": "20",
+      "label": "20",
+      "src": [
+       "WS-27|xyz-X3-(1)"
+      ],
+      "srcName": "WS-27 X3-(1)"
+     }
+    ]
+   },
+   {
+    "id": "問",
+    "label": "15ページ",
+    "qpage": 14,
+    "questions": [
+     {
+      "id": "21",
+      "label": "21",
+      "src": [
+       "WS-27|xyz-X4-(3)"
+      ],
+      "srcName": "WS-27 X4-(3)"
+     }
+    ]
+   },
+   {
+    "id": "問",
+    "label": "17ページ",
+    "qpage": 16,
+    "questions": [
+     {
+      "id": "22",
+      "label": "22",
+      "src": [
+       "WS-27|xyz-X5-(1)"
+      ],
+      "srcName": "WS-27 X5-(1)"
+     },
+     {
+      "id": "23",
+      "label": "23",
+      "src": [
+       "WS-27|xyz-X5-(4)"
+      ],
+      "srcName": "WS-27 X5-(4)"
+     },
+     {
+      "id": "24",
+      "label": "24",
+      "src": [
+       "サンデーチェック-06|xyz-ABC復習-(5)"
+      ],
+      "srcName": "サンデーチェック-06 ABC復習-(5)"
+     }
+    ]
+   },
+   {
+    "id": "問",
+    "label": "18ページ",
+    "qpage": 17,
+    "questions": [
+     {
+      "id": "25",
+      "label": "25",
+      "src": [
+       "サンデーチェック-06|xyz-ABC復習-(7)"
+      ],
+      "srcName": "サンデーチェック-06 ABC復習-(7)"
+     },
+     {
+      "id": "26",
+      "label": "26",
+      "src": [
+       "サンデーチェック-06|xyz-ABC復習-(8)"
+      ],
+      "srcName": "サンデーチェック-06 ABC復習-(8)"
+     }
+    ]
+   },
+   {
+    "id": "問",
+    "label": "19ページ",
+    "qpage": 18,
+    "questions": [
+     {
+      "id": "27",
+      "label": "27",
+      "src": [
+       "JF-06|xyz-Ⅲ-2問4"
+      ],
+      "srcName": "JF-06 Ⅲ-2問4"
+     }
+    ]
+   },
+   {
+    "id": "問",
+    "label": "20ページ",
+    "qpage": 19,
+    "questions": [
+     {
+      "id": "28",
+      "label": "28",
+      "src": [
+       "kk|moshi:2026-11-03_so-shibumaku-1:rika|2(6)①"
+      ],
+      "srcName": "模試 2026-11-03 2(6)①"
+     }
+    ]
+   },
+   {
+    "id": "問",
+    "label": "21ページ",
+    "qpage": 20,
+    "questions": [
+     {
+      "id": "29",
+      "label": "29",
+      "src": [
+       "kk|moshi:2026-11-03_so-shibumaku-1:rika|2(6)②"
+      ],
+      "srcName": "模試 2026-11-03 2(6)②",
+      "leadPage": 19
+     }
+    ]
+   },
+   {
+    "id": "問",
+    "label": "22ページ",
+    "qpage": 21,
+    "questions": [
+     {
+      "id": "30",
+      "label": "30",
+      "src": [
+       "kk|moshi:2026-11-03_so-shibumaku-1:rika|2(7)"
+      ],
+      "srcName": "模試 2026-11-03 2(7)"
+     }
+    ]
+   },
+   {
+    "id": "問",
+    "label": "23ページ",
+    "qpage": 22,
+    "questions": [
+     {
+      "id": "31",
+      "label": "31",
+      "src": [
+       "kk|moshi:2026-11-03_so-shibumaku-1:rika|2(8)"
+      ],
+      "srcName": "模試 2026-11-03 2(8)"
+     }
+    ]
+   },
+   {
+    "id": "問",
+    "label": "24ページ",
+    "qpage": 23,
+    "questions": [
+     {
+      "id": "32",
+      "label": "32",
+      "src": [
+       "kk|moshi:2026-11-03_so-shibumaku-1:rika|2(9)"
+      ],
+      "srcName": "模試 2026-11-03 2(9)"
+     }
+    ]
+   },
+   {
+    "id": "問",
+    "label": "25ページ",
+    "qpage": 24,
+    "questions": [
+     {
+      "id": "33",
+      "label": "33",
+      "src": [
+       "kk|moshi:2026-12-06_gohan-4:rika|6(2)"
+      ],
+      "srcName": "模試 2026-12-06 6(2)"
+     }
+    ]
+   },
+   {
+    "id": "問",
+    "label": "26ページ",
+    "qpage": 25,
+    "questions": [
+     {
+      "id": "34",
+      "label": "34",
+      "src": [
+       "kk|moshi:2026-12-06_gohan-4:rika|6(4)"
+      ],
+      "srcName": "模試 2026-12-06 6(4)"
+     }
+    ]
+   },
+   {
+    "id": "問",
+    "label": "27ページ",
+    "qpage": 26,
+    "questions": [
+     {
+      "id": "35",
+      "label": "35",
+      "src": [
+       "kk|moshi:2026-12-06_gohan-4:rika|6(5)①"
+      ],
+      "srcName": "模試 2026-12-06 6(5)①"
+     }
+    ]
+   },
+   {
+    "id": "問",
+    "label": "28ページ",
+    "qpage": 27,
+    "questions": [
+     {
+      "id": "36",
+      "label": "36",
+      "src": [
+       "kk|moshi:2026-12-06_gohan-4:rika|6(5)②"
+      ],
+      "srcName": "模試 2026-12-06 6(5)②",
+      "leadPage": 26
+     },
+     {
+      "id": "37",
+      "label": "37",
+      "src": [
+       "kk|moshi:2026-12-06_gohan-4:rika|6(5)③"
+      ],
+      "srcName": "模試 2026-12-06 6(5)③",
+      "leadPage": 26
+     }
+    ]
+   }
+  ],
+  "kaisetsu": "kaisetsu.html"
+ }
+}

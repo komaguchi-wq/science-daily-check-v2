@@ -1,0 +1,513 @@
+{
+ "id": "物理2",
+ "title": "力学（過去問・模試・土曜特訓）",
+ "category": "soshiage",
+ "pages": [],
+ "imageBase": "https://komaguchi-wq.github.io/science-daily-check-v2-images-03/soshiage/物理2/",
+ "xyz": {
+  "label": "総仕上げ問題",
+  "questionPages": [
+   "q_01.jpg",
+   "q_02.jpg",
+   "q_03.jpg",
+   "q_04.jpg",
+   "q_05.jpg",
+   "q_06.jpg",
+   "q_07.jpg",
+   "q_08.jpg",
+   "q_09.jpg",
+   "q_10.jpg",
+   "q_11.jpg",
+   "q_12.jpg",
+   "q_13.jpg",
+   "q_14.jpg",
+   "q_15.jpg",
+   "q_16.jpg",
+   "q_17.jpg",
+   "q_18.jpg",
+   "q_19.jpg",
+   "q_20.jpg",
+   "q_21.jpg",
+   "q_22.jpg",
+   "q_23.jpg",
+   "q_24.jpg",
+   "q_25.jpg",
+   "q_26.jpg",
+   "q_27.jpg",
+   "q_28.jpg"
+  ],
+  "answerPages": [
+   "a_01.jpg",
+   "a_02.jpg"
+  ],
+  "daimons": [
+   {
+    "id": "問",
+    "label": "2ページ",
+    "qpage": 1,
+    "questions": [
+     {
+      "id": "1",
+      "label": "1",
+      "src": [
+       "kk|hiroo:2024-1:rika|1 問4"
+      ],
+      "srcName": "広尾学園 2024 大問1 問4"
+     },
+     {
+      "id": "2",
+      "label": "2",
+      "src": [
+       "kk|hiroo:2024-1:rika|1 問5"
+      ],
+      "srcName": "広尾学園 2024 大問1 問5"
+     },
+     {
+      "id": "3",
+      "label": "3",
+      "src": [
+       "kk|hiroo:2024-1:rika|1 問6"
+      ],
+      "srcName": "広尾学園 2024 大問1 問6"
+     }
+    ]
+   },
+   {
+    "id": "問",
+    "label": "4ページ",
+    "qpage": 3,
+    "questions": [
+     {
+      "id": "4",
+      "label": "4",
+      "src": [
+       "kk|shibumaku:2023-1:rika|3(2)"
+      ],
+      "srcName": "渋谷幕張 2023 大問3(2)"
+     },
+     {
+      "id": "5",
+      "label": "5",
+      "src": [
+       "kk|shibumaku:2023-1:rika|3(3)"
+      ],
+      "srcName": "渋谷幕張 2023 大問3(3)"
+     }
+    ]
+   },
+   {
+    "id": "問",
+    "label": "5ページ",
+    "qpage": 4,
+    "questions": [
+     {
+      "id": "6",
+      "label": "6",
+      "src": [
+       "kk|shibumaku:2023-1:rika|3(4)"
+      ],
+      "srcName": "渋谷幕張 2023 大問3(4)",
+      "leadPage": 3
+     }
+    ]
+   },
+   {
+    "id": "問",
+    "label": "6ページ",
+    "qpage": 5,
+    "questions": [
+     {
+      "id": "7",
+      "label": "7",
+      "src": [
+       "kk|sfc:2022-1:rika|3 問4"
+      ],
+      "srcName": "慶應湘南藤沢 2022 大問3 問4"
+     }
+    ]
+   },
+   {
+    "id": "問",
+    "label": "7ページ",
+    "qpage": 6,
+    "questions": [
+     {
+      "id": "8",
+      "label": "8",
+      "src": [
+       "kk|moshi:2026-09-27_so-shibushibu-1:rika|1 問8(2)B"
+      ],
+      "srcName": "模試 2026-09-27 1 問8(2)B"
+     }
+    ]
+   },
+   {
+    "id": "問",
+    "label": "8ページ",
+    "qpage": 7,
+    "questions": [
+     {
+      "id": "9",
+      "label": "9",
+      "src": [
+       "理科確認テスト計算理科L③　その1|xyz-1（てこ）-①"
+      ],
+      "srcName": "理科確認テスト計算理科L③　その1 1（てこ）-①"
+     },
+     {
+      "id": "10",
+      "label": "10",
+      "src": [
+       "理科確認テスト計算理科L③　その1|xyz-1（てこ）-②"
+      ],
+      "srcName": "理科確認テスト計算理科L③　その1 1（てこ）-②"
+     }
+    ]
+   },
+   {
+    "id": "問",
+    "label": "9ページ",
+    "qpage": 8,
+    "questions": [
+     {
+      "id": "11",
+      "label": "11",
+      "src": [
+       "WS-26|xyz-Y1-(5)"
+      ],
+      "srcName": "WS-26 Y1-(5)"
+     }
+    ]
+   },
+   {
+    "id": "問",
+    "label": "10ページ",
+    "qpage": 9,
+    "questions": [
+     {
+      "id": "12",
+      "label": "12",
+      "src": [
+       "kk|moshi:2026-10-12_so-keiosfc-1:rika|3(3)"
+      ],
+      "srcName": "模試 2026-10-12 3(3)"
+     }
+    ]
+   },
+   {
+    "id": "問",
+    "label": "11ページ",
+    "qpage": 10,
+    "questions": [
+     {
+      "id": "13",
+      "label": "13",
+      "src": [
+       "kk|moshi:2026-10-13_monthly-10:rika|4(3)①"
+      ],
+      "srcName": "模試 2026-10-13 4(3)①"
+     },
+     {
+      "id": "14",
+      "label": "14",
+      "src": [
+       "kk|moshi:2026-10-13_monthly-10:rika|4(3)②"
+      ],
+      "srcName": "模試 2026-10-13 4(3)②"
+     }
+    ]
+   },
+   {
+    "id": "問",
+    "label": "12ページ",
+    "qpage": 11,
+    "questions": [
+     {
+      "id": "15",
+      "label": "15",
+      "src": [
+       "kk|moshi:2026-10-13_monthly-10:rika|4(4)②"
+      ],
+      "srcName": "模試 2026-10-13 4(4)②"
+     }
+    ]
+   },
+   {
+    "id": "問",
+    "label": "13ページ",
+    "qpage": 12,
+    "questions": [
+     {
+      "id": "16",
+      "label": "16",
+      "src": [
+       "kk|moshi:2026-10-13_monthly-10:rika|4(5)"
+      ],
+      "srcName": "模試 2026-10-13 4(5)"
+     }
+    ]
+   },
+   {
+    "id": "問",
+    "label": "14ページ",
+    "qpage": 13,
+    "questions": [
+     {
+      "id": "17",
+      "label": "17",
+      "src": [
+       "WS-26|xyz-X4-(2)"
+      ],
+      "srcName": "WS-26 X4-(2)"
+     },
+     {
+      "id": "18",
+      "label": "18",
+      "src": [
+       "WS-26|xyz-X4-(3)"
+      ],
+      "srcName": "WS-26 X4-(3)"
+     }
+    ]
+   },
+   {
+    "id": "問",
+    "label": "15ページ",
+    "qpage": 14,
+    "questions": [
+     {
+      "id": "19",
+      "label": "19",
+      "src": [
+       "理科確認テスト計算理科L④　その1|xyz-1（滑車）-重さ"
+      ],
+      "srcName": "理科確認テスト計算理科L④　その1 1（滑車）-重さ"
+     }
+    ]
+   },
+   {
+    "id": "問",
+    "label": "16ページ",
+    "qpage": 15,
+    "questions": [
+     {
+      "id": "20",
+      "label": "20",
+      "src": [
+       "kk|sfc:2015-1:rika|1 問5"
+      ],
+      "srcName": "慶應湘南藤沢 2015 大問1 問5"
+     }
+    ]
+   },
+   {
+    "id": "問",
+    "label": "17ページ",
+    "qpage": 16,
+    "questions": [
+     {
+      "id": "21",
+      "label": "21",
+      "src": [
+       "理科確認テスト計算理科L⑥　その1|xyz-2（滑車）-①"
+      ],
+      "srcName": "理科確認テスト計算理科L⑥　その1 2（滑車）-①"
+     },
+     {
+      "id": "22",
+      "label": "22",
+      "src": [
+       "理科確認テスト計算理科L⑥　その1|xyz-2（滑車）-②"
+      ],
+      "srcName": "理科確認テスト計算理科L⑥　その1 2（滑車）-②"
+     }
+    ]
+   },
+   {
+    "id": "問",
+    "label": "18ページ",
+    "qpage": 17,
+    "questions": [
+     {
+      "id": "23",
+      "label": "23",
+      "src": [
+       "WS-28|xyz-X1-(2)"
+      ],
+      "srcName": "WS-28 X1-(2)"
+     }
+    ]
+   },
+   {
+    "id": "問",
+    "label": "19ページ",
+    "qpage": 18,
+    "questions": [
+     {
+      "id": "24",
+      "label": "24",
+      "src": [
+       "WS-28|xyz-X1-(5)"
+      ],
+      "srcName": "WS-28 X1-(5)"
+     },
+     {
+      "id": "25",
+      "label": "25",
+      "src": [
+       "WS-28|xyz-X1-(6)"
+      ],
+      "srcName": "WS-28 X1-(6)"
+     }
+    ]
+   },
+   {
+    "id": "問",
+    "label": "20ページ",
+    "qpage": 19,
+    "questions": [
+     {
+      "id": "26",
+      "label": "26",
+      "src": [
+       "WS-28|xyz-X2-(5)"
+      ],
+      "srcName": "WS-28 X2-(5)"
+     }
+    ]
+   },
+   {
+    "id": "問",
+    "label": "21ページ",
+    "qpage": 20,
+    "questions": [
+     {
+      "id": "27",
+      "label": "27",
+      "src": [
+       "kk|moshi:2026-12-06_gohan-4:rika|3(5)①②"
+      ],
+      "srcName": "模試 2026-12-06 3(5)①②"
+     },
+     {
+      "id": "28",
+      "label": "28",
+      "src": [
+       "kk|moshi:2026-12-06_gohan-4:rika|3(5)③④"
+      ],
+      "srcName": "模試 2026-12-06 3(5)③④"
+     }
+    ]
+   },
+   {
+    "id": "問",
+    "label": "22ページ",
+    "qpage": 21,
+    "questions": [
+     {
+      "id": "29",
+      "label": "29",
+      "src": [
+       "WS-32|xyz-X2-(6)"
+      ],
+      "srcName": "WS-32 X2-(6)"
+     }
+    ]
+   },
+   {
+    "id": "問",
+    "label": "23ページ",
+    "qpage": 22,
+    "questions": [
+     {
+      "id": "30",
+      "label": "30",
+      "src": [
+       "WS-32|xyz-X2-(7)①"
+      ],
+      "srcName": "WS-32 X2-(7)①",
+      "leadPage": 21
+     },
+     {
+      "id": "31",
+      "label": "31",
+      "src": [
+       "WS-32|xyz-X2-(7)②"
+      ],
+      "srcName": "WS-32 X2-(7)②",
+      "leadPage": 21
+     }
+    ]
+   },
+   {
+    "id": "問",
+    "label": "24ページ",
+    "qpage": 23,
+    "questions": [
+     {
+      "id": "32",
+      "label": "32",
+      "src": [
+       "WS-32|xyz-X3-(4)"
+      ],
+      "srcName": "WS-32 X3-(4)"
+     }
+    ]
+   },
+   {
+    "id": "問",
+    "label": "25ページ",
+    "qpage": 24,
+    "questions": [
+     {
+      "id": "33",
+      "label": "33",
+      "src": [
+       "WS-32|xyz-X3-(5)②"
+      ],
+      "srcName": "WS-32 X3-(5)②"
+     }
+    ]
+   },
+   {
+    "id": "問",
+    "label": "27ページ",
+    "qpage": 26,
+    "questions": [
+     {
+      "id": "34",
+      "label": "34",
+      "src": [
+       "WS-32|xyz-X3-(7)①"
+      ],
+      "srcName": "WS-32 X3-(7)①"
+     },
+     {
+      "id": "35",
+      "label": "35",
+      "src": [
+       "WS-32|xyz-X3-(7)②"
+      ],
+      "srcName": "WS-32 X3-(7)②"
+     }
+    ]
+   },
+   {
+    "id": "問",
+    "label": "28ページ",
+    "qpage": 27,
+    "questions": [
+     {
+      "id": "36",
+      "label": "36",
+      "src": [
+       "kk|sfc:2018-1:rika|3(6)"
+      ],
+      "srcName": "慶應湘南藤沢 2018 大問3(6)"
+     }
+    ]
+   }
+  ],
+  "kaisetsu": "kaisetsu.html"
+ }
+}

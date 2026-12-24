@@ -195,6 +195,7 @@ function isXyzOnlyUnit(unit) {
 // 正誤表(xyz)のみ単元の単元カード用統計
 // 戻り値: { total, attempted(解いた), good(正答率50%以上), low(解いたが50%未満), unanswered }
 function getXyzUnitStats(unit) {
+  if (unit.srcs) return Soshiage.unitStats(unit);   // 総仕上げ問題: 引用元と共通の記録（soshiage.js）
   const total = unit.xyzCount || 0;
   const unitData = getTracking()[unit.id] || {};
   let attempted = 0, good = 0;
@@ -515,6 +516,7 @@ async function openCategory(cat) {
   unitsList = await res.json();
   renderUnits();
   showScreen("screen-units");
+  if (cat.id === Soshiage.CAT) Soshiage.pull();   // 過去問・模試の○×（過去問アプリの記録）を取りこむ
 }
 
 // ==============================
@@ -986,11 +988,14 @@ const WS_MODE_BASE = {
 };
 
 function getXyzTracking(unitId, subId) {
+  const ss = Soshiage.tracking(wsmBlock(), unitId, subId);
+  if (ss) return ss;   // 総仕上げ問題: 引用元と共通の記録（soshiage.js）
   const t = getTracking()[unitId] || {};
   return t[`xyz-${subId}`] || { attempts: 0, correct: 0 };
 }
 
 function recordXyzAnswer(unitId, subId, isCorrect) {
+  if (Soshiage.record(wsmBlock(), unitId, subId, isCorrect)) return;   // 総仕上げ問題: 引用元と共通の記録（soshiage.js）
   const tracking = getTracking();
   if (!tracking[unitId]) tracking[unitId] = {};
   const key = `xyz-${subId}`;
@@ -1529,7 +1534,7 @@ function wsTargetTextForPage(idx, idsSet) {
     if (dm.qpage !== idx) return;
     const subs = dm.questions.filter(q => idsSet.has(q.id));
     if (!subs.length) return;
-    parts.push(`${dm.id}-${wsTargetLabels(subs)}`);
+    parts.push(dm.id === "問" ? `問${wsTargetLabels(subs)}` : `${dm.id}-${wsTargetLabels(subs)}`);
   });
   return parts.length ? "対象 " + parts.join("　/　") : "";
 }
@@ -1840,6 +1845,7 @@ async function printWsMode(mode) {
   }
   const dataURLs = [];
   for (let i = 0; i < xyz.questionPages.length; i++) {
+    if (!Soshiage.pageNeeded(xyz, i, ids)) continue;   // 総仕上げ問題: 対象の問があるページだけ
     let img;
     try { img = await loadImage(base + xyz.questionPages[i]); } catch (e) { continue; }
     const cc = document.createElement("canvas");

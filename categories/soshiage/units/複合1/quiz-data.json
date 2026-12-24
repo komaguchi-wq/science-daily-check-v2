@@ -1,0 +1,471 @@
+{
+ "id": "複合1",
+ "title": "思考問題（土曜特訓）",
+ "category": "soshiage",
+ "pages": [],
+ "imageBase": "https://komaguchi-wq.github.io/science-daily-check-v2-images-03/soshiage/複合1/",
+ "xyz": {
+  "label": "総仕上げ問題",
+  "questionPages": [
+   "q_01.jpg",
+   "q_02.jpg",
+   "q_03.jpg",
+   "q_04.jpg",
+   "q_05.jpg",
+   "q_06.jpg",
+   "q_07.jpg",
+   "q_08.jpg",
+   "q_09.jpg",
+   "q_10.jpg",
+   "q_11.jpg",
+   "q_12.jpg",
+   "q_13.jpg",
+   "q_14.jpg",
+   "q_15.jpg",
+   "q_16.jpg",
+   "q_17.jpg",
+   "q_18.jpg",
+   "q_19.jpg",
+   "q_20.jpg"
+  ],
+  "answerPages": [
+   "a_01.jpg",
+   "a_02.jpg"
+  ],
+  "daimons": [
+   {
+    "id": "問",
+    "label": "1ページ",
+    "qpage": 0,
+    "questions": [
+     {
+      "id": "1",
+      "label": "1",
+      "src": [
+       "YR-01|xyz-大問1-(2)"
+      ],
+      "srcName": "YR-01 大問1-(2)"
+     }
+    ]
+   },
+   {
+    "id": "問",
+    "label": "2ページ",
+    "qpage": 1,
+    "questions": [
+     {
+      "id": "2",
+      "label": "2",
+      "src": [
+       "YR-01|xyz-大問2-(1)"
+      ],
+      "srcName": "YR-01 大問2-(1)"
+     },
+     {
+      "id": "3",
+      "label": "3",
+      "src": [
+       "YR-01|xyz-大問2-(2)"
+      ],
+      "srcName": "YR-01 大問2-(2)"
+     }
+    ]
+   },
+   {
+    "id": "問",
+    "label": "4ページ",
+    "qpage": 3,
+    "questions": [
+     {
+      "id": "4",
+      "label": "4",
+      "src": [
+       "YR-01|xyz-大問3-(4)"
+      ],
+      "srcName": "YR-01 大問3-(4)"
+     },
+     {
+      "id": "5",
+      "label": "5",
+      "src": [
+       "YR-01|xyz-大問3-(5)"
+      ],
+      "srcName": "YR-01 大問3-(5)"
+     }
+    ]
+   },
+   {
+    "id": "問",
+    "label": "5ページ",
+    "qpage": 4,
+    "questions": [
+     {
+      "id": "6",
+      "label": "6",
+      "src": [
+       "YR-02|xyz-大問1-(1)"
+      ],
+      "srcName": "YR-02 大問1-(1)"
+     },
+     {
+      "id": "7",
+      "label": "7",
+      "src": [
+       "YR-02|xyz-大問2-(1)"
+      ],
+      "srcName": "YR-02 大問2-(1)"
+     }
+    ]
+   },
+   {
+    "id": "問",
+    "label": "6ページ",
+    "qpage": 5,
+    "questions": [
+     {
+      "id": "8",
+      "label": "8",
+      "src": [
+       "YR-02|xyz-大問3-(1)"
+      ],
+      "srcName": "YR-02 大問3-(1)"
+     }
+    ]
+   },
+   {
+    "id": "問",
+    "label": "7ページ",
+    "qpage": 6,
+    "questions": [
+     {
+      "id": "9",
+      "label": "9",
+      "src": [
+       "YR-02|xyz-大問3-(2)"
+      ],
+      "srcName": "YR-02 大問3-(2)",
+      "leadPage": 5
+     }
+    ]
+   },
+   {
+    "id": "問",
+    "label": "8ページ",
+    "qpage": 7,
+    "questions": [
+     {
+      "id": "10",
+      "label": "10",
+      "src": [
+       "YR-03|xyz-大問2-(2)"
+      ],
+      "srcName": "YR-03 大問2-(2)"
+     }
+    ]
+   },
+   {
+    "id": "問",
+    "label": "9ページ",
+    "qpage": 8,
+    "questions": [
+     {
+      "id": "11",
+      "label": "11",
+      "src": [
+       "WS-23|xyz-X6-(6)"
+      ],
+      "srcName": "WS-23 X6-(6)"
+     }
+    ]
+   },
+   {
+    "id": "問",
+    "label": "10ページ",
+    "qpage": 9,
+    "questions": [
+     {
+      "id": "12",
+      "label": "12",
+      "src": [
+       "WS-23|xyz-Z3-(3)"
+      ],
+      "srcName": "WS-23 Z3-(3)"
+     }
+    ]
+   },
+   {
+    "id": "問",
+    "label": "11ページ",
+    "qpage": 10,
+    "questions": [
+     {
+      "id": "13",
+      "label": "13",
+      "src": [
+       "WS-23|xyz-Z3-(4)"
+      ],
+      "srcName": "WS-23 Z3-(4)",
+      "leadPage": 9
+     },
+     {
+      "id": "14",
+      "label": "14",
+      "src": [
+       "WS-23|xyz-Z3-(5)"
+      ],
+      "srcName": "WS-23 Z3-(5)",
+      "leadPage": 9
+     },
+     {
+      "id": "15",
+      "label": "15",
+      "src": [
+       "YR-05|xyz-大問1-(1)"
+      ],
+      "srcName": "YR-05 大問1-(1)"
+     }
+    ]
+   },
+   {
+    "id": "問",
+    "label": "12ページ",
+    "qpage": 11,
+    "questions": [
+     {
+      "id": "16",
+      "label": "16",
+      "src": [
+       "YR-05|xyz-大問2-(2)"
+      ],
+      "srcName": "YR-05 大問2-(2)"
+     },
+     {
+      "id": "17",
+      "label": "17",
+      "src": [
+       "YR-06|xyz-大問1-(3)"
+      ],
+      "srcName": "YR-06 大問1-(3)"
+     }
+    ]
+   },
+   {
+    "id": "問",
+    "label": "13ページ",
+    "qpage": 12,
+    "questions": [
+     {
+      "id": "18",
+      "label": "18",
+      "src": [
+       "YR-06|xyz-大問2-(あ)"
+      ],
+      "srcName": "YR-06 大問2-(あ)"
+     },
+     {
+      "id": "19",
+      "label": "19",
+      "src": [
+       "YR-06|xyz-大問2-(い)"
+      ],
+      "srcName": "YR-06 大問2-(い)"
+     },
+     {
+      "id": "20",
+      "label": "20",
+      "src": [
+       "YR-07|xyz-大問1-(1)"
+      ],
+      "srcName": "YR-07 大問1-(1)"
+     }
+    ]
+   },
+   {
+    "id": "問",
+    "label": "14ページ",
+    "qpage": 13,
+    "questions": [
+     {
+      "id": "21",
+      "label": "21",
+      "src": [
+       "YR-07|xyz-大問1-(2)"
+      ],
+      "srcName": "YR-07 大問1-(2)"
+     },
+     {
+      "id": "22",
+      "label": "22",
+      "src": [
+       "YR-07|xyz-大問2-(1)"
+      ],
+      "srcName": "YR-07 大問2-(1)"
+     },
+     {
+      "id": "23",
+      "label": "23",
+      "src": [
+       "YR-07|xyz-大問2-(2)"
+      ],
+      "srcName": "YR-07 大問2-(2)"
+     },
+     {
+      "id": "24",
+      "label": "24",
+      "src": [
+       "YR-08|xyz-大問1-(3)"
+      ],
+      "srcName": "YR-08 大問1-(3)"
+     }
+    ]
+   },
+   {
+    "id": "問",
+    "label": "15ページ",
+    "qpage": 14,
+    "questions": [
+     {
+      "id": "25",
+      "label": "25",
+      "src": [
+       "YR-09|xyz-大問1-(2)"
+      ],
+      "srcName": "YR-09 大問1-(2)"
+     },
+     {
+      "id": "26",
+      "label": "26",
+      "src": [
+       "YR-09|xyz-大問2-②"
+      ],
+      "srcName": "YR-09 大問2-②"
+     },
+     {
+      "id": "27",
+      "label": "27",
+      "src": [
+       "YR-09|xyz-大問2-④"
+      ],
+      "srcName": "YR-09 大問2-④"
+     }
+    ]
+   },
+   {
+    "id": "問",
+    "label": "16ページ",
+    "qpage": 15,
+    "questions": [
+     {
+      "id": "28",
+      "label": "28",
+      "src": [
+       "YR-10|xyz-大問1-(1)"
+      ],
+      "srcName": "YR-10 大問1-(1)"
+     },
+     {
+      "id": "29",
+      "label": "29",
+      "src": [
+       "YR-10|xyz-大問1-(2)"
+      ],
+      "srcName": "YR-10 大問1-(2)"
+     },
+     {
+      "id": "30",
+      "label": "30",
+      "src": [
+       "YR-10|xyz-大問1-(3)"
+      ],
+      "srcName": "YR-10 大問1-(3)"
+     }
+    ]
+   },
+   {
+    "id": "問",
+    "label": "17ページ",
+    "qpage": 16,
+    "questions": [
+     {
+      "id": "31",
+      "label": "31",
+      "src": [
+       "YR-11|xyz-大問1-(2)"
+      ],
+      "srcName": "YR-11 大問1-(2)"
+     },
+     {
+      "id": "32",
+      "label": "32",
+      "src": [
+       "YR-11|xyz-大問1-(3)"
+      ],
+      "srcName": "YR-11 大問1-(3)"
+     }
+    ]
+   },
+   {
+    "id": "問",
+    "label": "18ページ",
+    "qpage": 17,
+    "questions": [
+     {
+      "id": "33",
+      "label": "33",
+      "src": [
+       "YR-14|xyz-大問1-(2)"
+      ],
+      "srcName": "YR-14 大問1-(2)"
+     },
+     {
+      "id": "34",
+      "label": "34",
+      "src": [
+       "YR-14|xyz-大問1-(3)"
+      ],
+      "srcName": "YR-14 大問1-(3)"
+     }
+    ]
+   },
+   {
+    "id": "問",
+    "label": "19ページ",
+    "qpage": 18,
+    "questions": [
+     {
+      "id": "35",
+      "label": "35",
+      "src": [
+       "YR-14|xyz-大問2-(2)"
+      ],
+      "srcName": "YR-14 大問2-(2)"
+     },
+     {
+      "id": "36",
+      "label": "36",
+      "src": [
+       "YR-15|xyz-大問1-(1)"
+      ],
+      "srcName": "YR-15 大問1-(1)"
+     }
+    ]
+   },
+   {
+    "id": "問",
+    "label": "20ページ",
+    "qpage": 19,
+    "questions": [
+     {
+      "id": "37",
+      "label": "37",
+      "src": [
+       "YR-15|xyz-大問2-(2)"
+      ],
+      "srcName": "YR-15 大問2-(2)"
+     }
+    ]
+   }
+  ],
+  "kaisetsu": "kaisetsu.html"
+ }
+}

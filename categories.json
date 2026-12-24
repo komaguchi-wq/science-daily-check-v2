@@ -40,5 +40,11 @@
     "name": "SS特訓",
     "icon": "🎯",
     "description": "SS特訓（Sunday Sapix志望校別特訓）理科（問題/解答タブ＋正誤表）"
+  },
+  {
+    "id": "soshiage",
+    "name": "総仕上げ問題",
+    "icon": "🏁",
+    "description": "前に×だった問題を分野ごとに集めた問題集（○×は、もとの問題と共通）"
   }
 ]

@@ -1,0 +1,222 @@
+{
+ "id": "物理6",
+ "title": "熱ほか",
+ "category": "soshiage",
+ "pages": [],
+ "imageBase": "https://komaguchi-wq.github.io/science-daily-check-v2-images-03/soshiage/物理6/",
+ "xyz": {
+  "label": "総仕上げ問題",
+  "questionPages": [
+   "q_01.jpg",
+   "q_02.jpg",
+   "q_03.jpg",
+   "q_04.jpg",
+   "q_05.jpg",
+   "q_06.jpg",
+   "q_07.jpg",
+   "q_08.jpg",
+   "q_09.jpg"
+  ],
+  "answerPages": [
+   "a_01.jpg"
+  ],
+  "daimons": [
+   {
+    "id": "問",
+    "label": "1ページ",
+    "qpage": 0,
+    "questions": [
+     {
+      "id": "1",
+      "label": "1",
+      "src": [
+       "kk|sfc:2023-1:rika|3 問3"
+      ],
+      "srcName": "慶應湘南藤沢 2023 大問3 問3"
+     },
+     {
+      "id": "2",
+      "label": "2",
+      "src": [
+       "kk|moshi:2026-09-27_gohan-1:rika|2(3)"
+      ],
+      "srcName": "模試 2026-09-27 2(3)"
+     }
+    ]
+   },
+   {
+    "id": "問",
+    "label": "2ページ",
+    "qpage": 1,
+    "questions": [
+     {
+      "id": "3",
+      "label": "3",
+      "src": [
+       "kk|moshi:2026-09-27_gohan-1:rika|4(4)③"
+      ],
+      "srcName": "模試 2026-09-27 4(4)③"
+     }
+    ]
+   },
+   {
+    "id": "問",
+    "label": "3ページ",
+    "qpage": 2,
+    "questions": [
+     {
+      "id": "4",
+      "label": "4",
+      "src": [
+       "kk|moshi:2026-09-27_gohan-1:rika|4(4)④"
+      ],
+      "srcName": "模試 2026-09-27 4(4)④",
+      "leadPage": 1
+     },
+     {
+      "id": "5",
+      "label": "5",
+      "src": [
+       "kk|moshi:2026-09-27_gohan-1:rika|4(4)⑤"
+      ],
+      "srcName": "模試 2026-09-27 4(4)⑤",
+      "leadPage": 1
+     },
+     {
+      "id": "6",
+      "label": "6",
+      "src": [
+       "理科確認テスト計算理科L③　その2|xyz-4（熱）-③"
+      ],
+      "srcName": "理科確認テスト計算理科L③　その2 4（熱）-③"
+     },
+     {
+      "id": "7",
+      "label": "7",
+      "src": [
+       "JF-05|xyz-Ⅰ-6"
+      ],
+      "srcName": "JF-05 Ⅰ-6"
+     }
+    ]
+   },
+   {
+    "id": "問",
+    "label": "4ページ",
+    "qpage": 3,
+    "questions": [
+     {
+      "id": "8",
+      "label": "8",
+      "src": [
+       "JF-05|xyz-Ⅰ-7(1)"
+      ],
+      "srcName": "JF-05 Ⅰ-7(1)"
+     },
+     {
+      "id": "9",
+      "label": "9",
+      "src": [
+       "JF-05|xyz-Ⅰ-7(2)"
+      ],
+      "srcName": "JF-05 Ⅰ-7(2)"
+     },
+     {
+      "id": "10",
+      "label": "10",
+      "src": [
+       "理科確認テスト計算理科L⑦　その2|xyz-4（熱）-④"
+      ],
+      "srcName": "理科確認テスト計算理科L⑦　その2 4（熱）-④"
+     }
+    ]
+   },
+   {
+    "id": "問",
+    "label": "5ページ",
+    "qpage": 4,
+    "questions": [
+     {
+      "id": "11",
+      "label": "11",
+      "src": [
+       "kk|moshi:2026-09-27_so-shibushibu-1:rika|1 問8(3)"
+      ],
+      "srcName": "模試 2026-09-27 1 問8(3)"
+     }
+    ]
+   },
+   {
+    "id": "問",
+    "label": "6ページ",
+    "qpage": 5,
+    "questions": [
+     {
+      "id": "12",
+      "label": "12",
+      "src": [
+       "WS-26|xyz-Y2-(1)"
+      ],
+      "srcName": "WS-26 Y2-(1)"
+     },
+     {
+      "id": "13",
+      "label": "13",
+      "src": [
+       "WS-26|xyz-Y2-(2)"
+      ],
+      "srcName": "WS-26 Y2-(2)"
+     },
+     {
+      "id": "14",
+      "label": "14",
+      "src": [
+       "WS-26|xyz-Y2-(3)"
+      ],
+      "srcName": "WS-26 Y2-(3)"
+     }
+    ]
+   },
+   {
+    "id": "問",
+    "label": "7ページ",
+    "qpage": 6,
+    "questions": [
+     {
+      "id": "15",
+      "label": "15",
+      "src": [
+       "WS-26|xyz-Y2-(4)"
+      ],
+      "srcName": "WS-26 Y2-(4)",
+      "leadPage": 5
+     }
+    ]
+   },
+   {
+    "id": "問",
+    "label": "9ページ",
+    "qpage": 8,
+    "questions": [
+     {
+      "id": "16",
+      "label": "16",
+      "src": [
+       "kk|sfc:2013-1:rika|3 問5"
+      ],
+      "srcName": "慶應湘南藤沢 2013 大問3 問5"
+     },
+     {
+      "id": "17",
+      "label": "17",
+      "src": [
+       "kk|hiroo:2021-1:rika|5 問1"
+      ],
+      "srcName": "広尾学園 2021 大問5 問1"
+     }
+    ]
+   }
+  ],
+  "kaisetsu": "kaisetsu.html"
+ }
+}
