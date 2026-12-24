@@ -1255,6 +1255,8 @@ body {
   :is(.kaisetsu-print,#sg) .sg :is(.ans,.model) { font-size:10.5pt; padding:1mm 3mm; margin:1mm 0 2mm; }
   :is(.kaisetsu-print,#sg) .sg svg.fig { width:80mm; }
   :is(.kaisetsu-print,#sg) .sg table { font-size:8.8pt; }
+  /* 表の見出しの行だけが段・ページの下に取り残されないように（2026-12-24・pt2.py で 6/116 → 0 を確認） */
+  :is(.kaisetsu-print,#sg) .sg tr:first-child { break-after:avoid; page-break-after:avoid; -webkit-column-break-after:avoid; }
   :is(.kaisetsu-print,#sg) .sg th, :is(.kaisetsu-print,#sg) .sg td { padding:.7mm 1.3mm; }
 }
 
