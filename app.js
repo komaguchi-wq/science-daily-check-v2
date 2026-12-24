@@ -1409,7 +1409,7 @@ function renderWsPages() {
       `<div class="wsm-page wsm-kaisetsu-wrap" data-pt="k" id="wsm-kaisetsu" style="display:none">
          <div class="wsm-page-label">解説</div>
          <div class="kaisetsu-toolbar">
-           <span class="kaisetsu-toolbar-title">解説（👀 まず見るところ → 📚 前提知識 → 🔍 こう読み解く → 答え → 今回）。右上の「🖨 印刷」で解説を印刷（上の問題選択で絞った小問だけ・B4横）</span>
+           <span class="kaisetsu-toolbar-title">解説。右上の「🖨 印刷」で解説を印刷（上の問題選択で絞った小問だけ・B4横）</span>
          </div>
          <div class="kaisetsu-target-note" id="wsm-kaisetsu-note" style="display:none"></div>
          <div class="kaisetsu" id="wsm-kaisetsu-body"><p class="kaisetsu-loading">解説を読み込み中…</p></div>

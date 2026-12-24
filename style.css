@@ -1123,6 +1123,10 @@ body {
 .kaisetsu .card-fact .type { background:#f0f2f5; color:#556; }
 .kaisetsu .era { display:inline-block; background:#fff3e0; color:#8a4b00; border:1px solid #f0c27a; font-size:12.5px; padding:1px 9px; border-radius:999px; font-weight:700; }   /* ★2026-10-19 時代ラベル（社会DS 640-21〜26 から） */
 .kaisetsu .fact { margin: 4px 0 2px; padding: 2px 4px; }
+/* ★2026-11-13 地図の「ここを読む」図（scripts/kaisetsu/mapfig.py・社会 NS-01 から）: 問題の地図の切り出し＋赤い印。キャプションは ❶❷… */
+.kaisetsu figure.mapfig { margin:10px 0 8px; }
+.kaisetsu figure.mapfig img { display:block; width:100%; max-width:760px; height:auto; margin:0 auto; border:1px solid #c9d0d9; border-radius:8px; background:#fff; }
+.kaisetsu figure.mapfig figcaption { max-width:760px; margin:6px auto 0; font-size:14.5px; line-height:1.6; color:#333; background:#fff6f5; border-left:5px solid #de261a; border-radius:0 8px 8px 0; padding:6px 12px; }
 /* 算数の簡易図（文字で描く連除法・数直線・○の並び） */
 .kaisetsu pre.fig { font-family: Menlo, "Osaka-Mono", "MS Gothic", "Noto Sans Mono CJK JP", monospace; font-size:14px; line-height:1.5; background:#fafafa; border:1px dashed #cfd6de; border-radius:8px; padding:8px 12px; margin:6px 0 4px; white-space:pre; overflow-x:auto; }
 /* ★2026-10-05 漢字の要 同音異義語の語カード（.card-dougon）: 決め手の字(em)を赤・字のイメージ・意味＋例文・なぜその字か */
@@ -1196,7 +1200,15 @@ body {
   #print-overlay-body .kaisetsu-print .fact { break-inside: avoid; }
   #print-overlay-body .kaisetsu-print .ok { color: #2e8b57 !important; }
   #print-overlay-body .kaisetsu-print .x, #print-overlay-body .kaisetsu-print .miss b { color: #c0392b !important; }
+  /* ★2026-10-30 並べかえ型（社会 WS-28 知識の総完成）: 表（順・出来事・時代・どんな出来事か）を持つ知識カードは1段に収まらないので段をまたいでよい（行 tr は切らない）。
+     :has() の分の詳細度が extra/shakai-daily-check-v2.css の .card-fact 分割禁止より高いので順序に関係なく効く */
+  #print-overlay-body .kaisetsu-print .card-fact:has(.fact table), #print-overlay-body .kaisetsu-print .fact:has(table) { break-inside: auto; page-break-inside: auto; -webkit-column-break-inside: auto; }
+  #print-overlay-body .kaisetsu-print .fact table { width: 100%; }
+  #print-overlay-body .kaisetsu-print .fact table th { break-after: avoid; }
 }
+#print-overlay-body .kaisetsu-print figure.mapfig { margin: 2mm 0; page-break-inside: avoid; break-inside: avoid; -webkit-column-break-inside: avoid; }
+#print-overlay-body .kaisetsu-print figure.mapfig img { display:block; max-width:100%; max-height:95mm; width:auto; height:auto; margin:0 auto; border:0.2mm solid #999; border-radius:0; }
+#print-overlay-body .kaisetsu-print figure.mapfig figcaption { font-size: 9pt; line-height:1.45; background:#fff; border-left:1mm solid #de261a; padding:1mm 2mm; margin-top:1mm; max-width:none; }
 #print-overlay-body .kaisetsu-print pre.fig { font-size: 9pt; line-height:1.4; page-break-inside: avoid; break-inside: avoid; background:#fff; }
 @media print {
   /* 同音異義語・語彙の語カード（★2026-10-28 画面と同じ配色: 決め手の字=赤・例文=青＋赤い下線・なぜその字か=◆オレンジ） */
@@ -1207,6 +1219,43 @@ body {
   #print-overlay-body .kaisetsu-print .dg-ex { color: #1a4f8a !important; }
   #print-overlay-body .kaisetsu-print .dg-ex u { text-decoration: underline; text-decoration-color: #c0392b; text-decoration-thickness: 1.5pt; text-underline-offset: 2pt; }
   #print-overlay-body .kaisetsu-print .dg-why { font-size: 9.5pt; color: #444 !important; }
+}
+
+/* 理科・社会の解説「総仕上げ型」（.card.sg・2026-12-24〜）。色と形は scripts/machigai_mondai/mm.py の NCSS と同じ。
+   接頭辞の :is(.kaisetsu,#sg) は、印刷CSS（ID指定）より強くするため。書き方の正 = INSTRUCTIONS_rikasha.md */
+:is(.kaisetsu,#sg) .sg { font-size:16px; line-height:1.7; }
+:is(.kaisetsu,#sg) .sg h3 { font-size:1em; margin:14px 0 5px; padding:0 0 0 9px; border-left:6px solid #e8590c; border-radius:0; background:none !important; color:#111; }
+:is(.kaisetsu,#sg) .sg h3.sel { border-left-color:#0b8a3e; }
+:is(.kaisetsu,#sg) .sg b, :is(.kaisetsu,#sg) .sg strong { font-weight:800; color:inherit; background:none; padding:0; }
+:is(.kaisetsu,#sg) .sg .ans { background:#e3f0ff !important; border:1.5px solid #1a6fb5; border-radius:8px; padding:6px 12px; margin:4px 0 8px; font-size:1.06em; font-weight:700; }
+:is(.kaisetsu,#sg) .sg .model { background:#e9f7ee !important; border:1.5px solid #0b8a3e; border-radius:8px; padding:6px 12px; margin:4px 0 8px; font-weight:700; }
+:is(.kaisetsu,#sg) .sg .model b { color:inherit; }
+:is(.kaisetsu,#sg) .sg table { width:100%; border-collapse:collapse; font-size:.93em; margin:4px 0 8px; }
+:is(.kaisetsu,#sg) .sg th { background:#1a6fb5; color:#fff; border:1px solid #1a6fb5; padding:4px 7px; text-align:left; font-weight:700; }
+:is(.kaisetsu,#sg) .sg h3.sel + table th { background:#0b8a3e; border-color:#0b8a3e; }
+:is(.kaisetsu,#sg) .sg td { border:1px solid #555; padding:4px 7px; vertical-align:top; background:#fff; }
+:is(.kaisetsu,#sg) .sg td.c { text-align:center; white-space:nowrap; font-weight:700; }
+:is(.kaisetsu,#sg) .sg td.ok { color:#e60012 !important; font-size:1.2em; }
+:is(.kaisetsu,#sg) .sg td.ng { color:#1a4fb5; }
+:is(.kaisetsu,#sg) .sg tr.hit td, :is(.kaisetsu,#sg) .sg td.hit { background:#fffbe6; }
+:is(.kaisetsu,#sg) .sg tr.hit td b, :is(.kaisetsu,#sg) .sg td.hit b { color:#d40000; }
+:is(.kaisetsu,#sg) .sg .memo { margin-top:8px; background:#ffecec; border:1px solid #e05a5a; border-left:6px solid #e60012; border-radius:8px; padding:5px 12px; font-size:.95em; break-inside:avoid; -webkit-column-break-inside:avoid; }
+:is(.kaisetsu,#sg) .sg .memo b.t { color:#d40000; }
+:is(.kaisetsu,#sg) .sg .memo.know { background:#efeaff; border-color:#6b4fc4; }
+:is(.kaisetsu,#sg) .sg .memo.know b.t { color:#4a2fa8; }
+:is(.kaisetsu,#sg) .sg .def { background:#f3f6fa; border-radius:6px; padding:5px 12px; margin:5px 0; }
+:is(.kaisetsu,#sg) .sg .def b:first-child { color:#d40000; }
+:is(.kaisetsu,#sg) .sg ul.pt, :is(.kaisetsu,#sg) .sg ol.st { margin:4px 0; padding-left:1.7em; }
+:is(.kaisetsu,#sg) .sg ol.st li::marker { color:#0b8a3e; font-weight:700; }
+:is(.kaisetsu,#sg) .sg .eq { display:inline-block; font-weight:700; background:#eef6ff; border-radius:4px; padding:0 6px; margin-left:4px; }
+:is(.kaisetsu,#sg) .sg svg.fig { display:block; margin:6px 0 4px 12px; width:min(95%,420px); height:auto; }
+@media print {
+  :is(.kaisetsu-print,#sg) .sg { font-size:9.5pt; line-height:1.5; }
+  :is(.kaisetsu-print,#sg) .sg h3 { margin:2.5mm 0 1mm; padding:0 0 0 2mm; }
+  :is(.kaisetsu-print,#sg) .sg :is(.ans,.model) { font-size:10.5pt; padding:1mm 3mm; margin:1mm 0 2mm; }
+  :is(.kaisetsu-print,#sg) .sg svg.fig { width:80mm; }
+  :is(.kaisetsu-print,#sg) .sg table { font-size:8.8pt; }
+  :is(.kaisetsu-print,#sg) .sg th, :is(.kaisetsu-print,#sg) .sg td { padding:.7mm 1.3mm; }
 }
 
 /* kaisetsu-css:end */
