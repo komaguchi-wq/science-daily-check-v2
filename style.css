@@ -1156,6 +1156,19 @@ body {
     -webkit-print-color-adjust: exact; print-color-adjust: exact;
   }
   #print-overlay-body .kaisetsu-print .toc { display: none; }
+  /* ★2026-12-26 総仕上げ問題の解説＝縦向きの紙（A4/B4 どちらでも）。1問のカードはページの途中で割らない（1ページに入らない長いカードだけ割れる） */
+  #print-overlay-body .kp-tate .kaisetsu-print .card { break-inside: avoid; page-break-inside: avoid; }
+  #print-overlay-body .kp-tate .kaisetsu-print .kz img { max-width: 100%; }
+  #print-overlay-body .kp-tate .kaisetsu-print { font-size: 9.5pt !important; line-height: 1.5 !important; }
+  #print-overlay-body .kp-tate .kaisetsu-print .card { padding: 3mm 4mm 2mm; margin: 0 0 4mm; }
+  #print-overlay-body .kp-tate .kaisetsu-print .card h2 { font-size: 12pt; margin-bottom: 1mm; }
+  #print-overlay-body .kp-tate .kaisetsu-print .card h3 { font-size: 10pt; margin: 2mm 0 1mm; padding: 0 0 0 2mm; }
+  #print-overlay-body .kp-tate .kaisetsu-print .card table { font-size: 8.8pt; margin: 1mm 0 1.5mm; }
+  #print-overlay-body .kp-tate .kaisetsu-print .card :is(th, td) { padding: .6mm 1.3mm; }
+  #print-overlay-body .kp-tate .kaisetsu-print .card :is(.ans, .model, .memo, .def) { padding: 1mm 3mm; margin: 1mm 0 1.5mm; }
+  #print-overlay-body .kp-tate .kaisetsu-print .card :is(ul, ol) { margin: 1mm 0; }
+  #print-overlay-body .kp-tate .kaisetsu-print .kz { margin: 1.5mm 0 1mm; }
+  #print-overlay-body .kp-tate .kaisetsu-print .kz .cap { font-size: 8pt; margin: .5mm 0 0; }
   /* ★2026-09-16 大問（.daimon）ごとに2段組の箱を分け、区切りは必ず新しいページから始める（ユーザー要望） */
   #print-overlay-body .kaisetsu-print .daimon {
     column-count: 2; column-gap: 12mm; column-fill: auto; column-rule: 1px solid #ccc;

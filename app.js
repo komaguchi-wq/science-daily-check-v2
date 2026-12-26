@@ -1500,10 +1500,12 @@ async function printWsKaisetsu() {
     sub = `${WS_MODE_SHORT[wsmFilter] || wsmFilter}の解説（${r.kept} / ${r.total} 問）`;
   }
   const title = `${currentUnit.id} ${currentUnit.title || ""} 解説`;
-  body.innerHTML = `<div class="kp"><div class="kp-title">${title}</div>${sub ? `<div class="kp-sub">${sub}</div>` : ""}<div class="kaisetsu kaisetsu-print">${printHTML}</div></div>`;
+  // ★2026-12-26 ユーザー指摘「印刷がB4横前提になっている。A4でもB4でも縦を前提にしたい」→ 総仕上げ問題（大問の箱 .daimon が無く1段で流れる図つきカード）は縦向き・カードは途中で割らない
+  const tate = !!(currentCategory && currentCategory.id === "soshiage");
+  body.innerHTML = `<div class="kp${tate ? " kp-tate" : ""}"><div class="kp-title">${title}</div>${sub ? `<div class="kp-sub">${sub}</div>` : ""}<div class="kaisetsu kaisetsu-print">${printHTML}</div></div>`;
   let style = document.getElementById("dynamic-print-page");
   if (!style) { style = document.createElement("style"); style.id = "dynamic-print-page"; document.head.appendChild(style); }
-  style.textContent = `@page { size: B4 landscape; margin: 12mm 12mm 12mm 12mm; }`;
+  style.textContent = tate ? `@page { size: portrait; margin: 10mm; }` : `@page { size: B4 landscape; margin: 12mm 12mm 12mm 12mm; }`;
   requestAnimationFrame(() => { try { window.print(); } catch (e) { console.warn("print err", e); } });
 }
 
