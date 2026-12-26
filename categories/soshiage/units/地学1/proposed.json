@@ -1,0 +1,12 @@
+{
+ "unit": "地学1",
+ "id": "soshiage-地学1-20261226-kari",
+ "source": "20261226182319_001.pdf",
+ "created": "2026-12-26",
+ "retry": true,
+ "grades": {
+  "7": true,
+  "23": true,
+  "26": true
+ }
+}
