@@ -1274,3 +1274,21 @@ body {
 }
 
 /* kaisetsu-css:end */
+/* kaisetsu-kz:begin 単元の図つき解説（2026-12-29・scripts/kaisetsu/css/soshiage.css の kz〜の行と同じ。inject_css.py をかけ直すとこの中身は kaisetsu-css の中にも入る） */
+:is(.kaisetsu,#sg) .sg .kz { margin:8px 0 6px; }
+:is(.kaisetsu,#sg) .sg .kz img { display:block; width:100%; height:auto; border:1px solid #777; }
+:is(.kaisetsu,#sg) .sg .kz.w70 { width:70%; } :is(.kaisetsu,#sg) .sg .kz.w50 { width:50%; } :is(.kaisetsu,#sg) .sg .kz.w40 { width:40%; }
+:is(.kaisetsu,#sg) .sg .kz .cap { font-size:13px; color:#333; margin:2px 0 0; }
+:is(.kaisetsu,#sg) .sg .kzrow { display:flex; gap:14px; align-items:flex-start; }
+:is(.kaisetsu,#sg) .sg .kzrow > .kz { flex:none; margin-top:0; } :is(.kaisetsu,#sg) .sg .kzrow > .kt { flex:1; min-width:0; }
+:is(.kaisetsu,#sg) .sg ol.kn { list-style:none; padding-left:0; counter-reset:kn; margin:4px 0; }
+:is(.kaisetsu,#sg) .sg ol.kn li { counter-increment:kn; position:relative; padding-left:30px; margin:4px 0; }
+:is(.kaisetsu,#sg) .sg ol.kn li::before { content:counter(kn); position:absolute; left:0; top:2px; width:22px; height:22px; border-radius:50%; background:#d0021b; color:#fff; font-weight:700; font-size:14px; display:flex; align-items:center; justify-content:center; -webkit-print-color-adjust:exact; print-color-adjust:exact; }
+@media print {
+  :is(.kaisetsu-print,#sg) .sg .kz { margin:1.5mm 0 1mm; break-inside:avoid; -webkit-column-break-inside:avoid; }
+  :is(.kaisetsu-print,#sg) .sg .kz .cap { font-size:8pt; }
+  :is(.kaisetsu-print,#sg) .sg .kzrow { gap:3mm; break-inside:avoid; -webkit-column-break-inside:avoid; }
+  :is(.kaisetsu-print,#sg) .sg ol.kn li { padding-left:6.5mm; margin:.8mm 0; }
+  :is(.kaisetsu-print,#sg) .sg ol.kn li::before { width:4.6mm; height:4.6mm; font-size:8pt; top:.3mm; }
+}
+/* kaisetsu-kz:end */
