@@ -2429,7 +2429,9 @@ function _setPrintPageGeometry(img, forced) {
   //   @page の用紙は iPad では無視される（ダイアログの用紙が優先）＝PC での既定値。
   // ★2026-12-24 縦は 1425→1400: 印刷ダイアログの余白を「なし」にすると紙の比は 1.414 で、1.425 の箱は次ページへはみ出した
   //   （A4 は余白3mm＝このプリンターの「最小」でもはみ出した）。1.400 なら余白 0mm から収まる。横 0.690 は余白 0〜8mm で収まる
-  const ratio = portrait ? "1000 / 1400" : "1000 / 690";
+  // ★2026-12-29 縦 1400→1370・横 690→660: ダイアログで余白「最小」＋「ヘッダーとフッター」ありだと、Chrome は上下の余白だけ約5mm 足す
+  //   （このプリンターで 左右3mm・上下8mm＝A4 縦の印刷範囲 204×281 比1.377／A4 横 291×194 比0.666）→ 1.400／0.690 の箱は次の紙へはみ出して白紙がはさまった
+  const ratio = portrait ? "1000 / 1370" : "1000 / 660";
   let style = document.getElementById("dynamic-print-page");
   if (!style) {
     style = document.createElement("style");
