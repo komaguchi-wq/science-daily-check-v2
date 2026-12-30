@@ -398,5 +398,29 @@
   "pageCount": 5,
   "totalRegions": 0,
   "xyzCount": 28
+ },
+ {
+  "id": "入試実戦演習-NY01JO",
+  "title": "正月特訓（植物／月／気体／浮力）",
+  "subject": "理科",
+  "pageCount": 5,
+  "totalRegions": 0,
+  "xyzCount": 50
+ },
+ {
+  "id": "入試実戦演習-NY01Z",
+  "title": "正月特訓（地面の動き／酸化）",
+  "subject": "理科",
+  "pageCount": 4,
+  "totalRegions": 0,
+  "xyzCount": 34
+ },
+ {
+  "id": "知識の50題-NY01",
+  "title": "正月特訓・確認テスト-01（昼テスト）",
+  "subject": "理科",
+  "pageCount": 2,
+  "totalRegions": 0,
+  "xyzCount": 50
  }
 ]
