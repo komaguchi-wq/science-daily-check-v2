@@ -1,0 +1,90 @@
+{
+ "id": "理科確認テスト計算理科L⑨　その1",
+ "title": "",
+ "category": "kaki-rensei",
+ "pages": [],
+ "xyz": {
+  "label": "確認テスト",
+  "questionPages": [
+   "rs_q_01.jpg"
+  ],
+  "answerPages": [
+   "rs_a_01.jpg"
+  ],
+  "daimons": [
+   {
+    "id": "1（てこ）",
+    "qpage": 0,
+    "questions": [
+     {
+      "id": "1（てこ）-①",
+      "label": "①"
+     },
+     {
+      "id": "1（てこ）-②",
+      "label": "②"
+     },
+     {
+      "id": "1（てこ）-③",
+      "label": "③"
+     },
+     {
+      "id": "1（てこ）-④",
+      "label": "④"
+     }
+    ]
+   },
+   {
+    "id": "2（輪軸）",
+    "qpage": 0,
+    "questions": [
+     {
+      "id": "2（輪軸）-①",
+      "label": "①"
+     },
+     {
+      "id": "2（輪軸）-②",
+      "label": "②"
+     },
+     {
+      "id": "2（輪軸）-③",
+      "label": "③"
+     }
+    ]
+   },
+   {
+    "id": "3（電気）",
+    "qpage": 0,
+    "questions": [
+     {
+      "id": "3（電気）-①",
+      "label": "①"
+     },
+     {
+      "id": "3（電気）-②",
+      "label": "②"
+     },
+     {
+      "id": "3（電気）-③",
+      "label": "③"
+     }
+    ]
+   },
+   {
+    "id": "4（光）",
+    "qpage": 0,
+    "questions": [
+     {
+      "id": "4（光）-①",
+      "label": "①"
+     },
+     {
+      "id": "4（光）-②",
+      "label": "②"
+     }
+    ]
+   }
+  ]
+ },
+ "imageBase": "https://komaguchi-wq.github.io/science-daily-check-v2-images-04/kaki-rensei/理科確認テスト計算理科L⑨　その1/"
+}

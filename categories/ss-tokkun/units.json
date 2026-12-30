@@ -334,5 +334,69 @@
   "pageCount": 2,
   "totalRegions": 0,
   "xyzCount": 19
+ },
+ {
+  "id": "入試実戦演習-01JO",
+  "title": "冬期講習（骨のつくり／地層／物体の運動／溶解度）",
+  "subject": "理科",
+  "pageCount": 6,
+  "totalRegions": 0,
+  "xyzCount": 50
+ },
+ {
+  "id": "入試実戦演習-01Z",
+  "title": "冬期講習（生物／重心）",
+  "subject": "理科",
+  "pageCount": 4,
+  "totalRegions": 0,
+  "xyzCount": 35
+ },
+ {
+  "id": "入試実戦演習-02JO",
+  "title": "冬期講習（月食／森林／水溶液／とつレンズ）",
+  "subject": "理科",
+  "pageCount": 8,
+  "totalRegions": 0,
+  "xyzCount": 50
+ },
+ {
+  "id": "入試実戦演習-02Z",
+  "title": "冬期講習（水資源／自転車）",
+  "subject": "理科",
+  "pageCount": 5,
+  "totalRegions": 0,
+  "xyzCount": 35
+ },
+ {
+  "id": "入試実戦演習-03JO",
+  "title": "冬期講習（星／昆虫と花／水溶液／電気）",
+  "subject": "理科",
+  "pageCount": 7,
+  "totalRegions": 0,
+  "xyzCount": 50
+ },
+ {
+  "id": "入試実戦演習-03Z",
+  "title": "冬期講習（人体／原子と分子）",
+  "subject": "理科",
+  "pageCount": 4,
+  "totalRegions": 0,
+  "xyzCount": 20
+ },
+ {
+  "id": "入試実戦演習-04JO",
+  "title": "冬期講習（気体発生／月／紅葉／ふりこの運動）",
+  "subject": "理科",
+  "pageCount": 7,
+  "totalRegions": 0,
+  "xyzCount": 58
+ },
+ {
+  "id": "入試実戦演習-04Z",
+  "title": "冬期講習（屋久島／重そうの反応）",
+  "subject": "理科",
+  "pageCount": 5,
+  "totalRegions": 0,
+  "xyzCount": 28
  }
 ]

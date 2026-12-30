@@ -1,0 +1,82 @@
+{
+ "id": "理科確認テスト計算理科L⑧　その1",
+ "title": "",
+ "category": "kaki-rensei",
+ "pages": [],
+ "xyz": {
+  "label": "確認テスト",
+  "questionPages": [
+   "rs_q_01.jpg"
+  ],
+  "answerPages": [
+   "rs_a_01.jpg",
+   "rs_a_02.jpg"
+  ],
+  "solvedPages": [
+   "rs_a_02.jpg"
+  ],
+  "daimons": [
+   {
+    "id": "1（滑車と輪軸）",
+    "qpage": 0,
+    "questions": [
+     {
+      "id": "1（滑車と輪軸）-①",
+      "label": "①"
+     },
+     {
+      "id": "1（滑車と輪軸）-②",
+      "label": "②"
+     }
+    ]
+   },
+   {
+    "id": "2（浮力）",
+    "qpage": 0,
+    "questions": [
+     {
+      "id": "2（浮力）-金属球",
+      "label": "金属球"
+     },
+     {
+      "id": "2（浮力）-木片",
+      "label": "木片"
+     }
+    ]
+   },
+   {
+    "id": "3（光）",
+    "qpage": 0,
+    "questions": [
+     {
+      "id": "3（光）-①",
+      "label": "①"
+     },
+     {
+      "id": "3（光）-②",
+      "label": "②"
+     },
+     {
+      "id": "3（光）-③",
+      "label": "③"
+     }
+    ]
+   },
+   {
+    "id": "4（ばね）",
+    "qpage": 0,
+    "questions": [
+     {
+      "id": "4（ばね）-①",
+      "label": "①"
+     },
+     {
+      "id": "4（ばね）-②",
+      "label": "②"
+     }
+    ]
+   }
+  ]
+ },
+ "imageBase": "https://komaguchi-wq.github.io/science-daily-check-v2-images-04/kaki-rensei/理科確認テスト計算理科L⑧　その1/"
+}
