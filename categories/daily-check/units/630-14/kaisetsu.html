@@ -1,295 +1,1423 @@
 <!-- generated 630-14 kaisetsu (scripts/kaisetsu/assemble.py) -->
-<nav class="toc"><b>目次</b><ul><li><a href="#確認1-2">確認1・確認2（6ページ・回路の電流の大きさ／電流計の使い方と図3〜8の電流）</a></li>
-<li><a href="#確認4">確認4（7ページ・太さと長さのちがう電熱線A〜C・水温上昇が大きい方）</a></li></ul></nav>
-<div class="daimon" id="確認1-2"><h1 class="dtitle">630-14 確認1・確認2（6ページ・回路の電流の大きさ／電流計の使い方と図3〜8の電流）</h1>
-<section class="card card-overview">
-  <h2><span class="qid">確認1</span> 全体像 <span class="type">回路の電流 5問</span></h2>
-  <p>「例」の回路（豆電球1個・乾電池1個）に流れる電流を<b>1</b>として、①〜⑧の回路に流れる電流を数で書きこむ大問。(1)で16か所の数を図に書いてしまえば、(2)(3)(4)はその数を「1と同じ／1より大きい／1より小さい」で選ぶだけになる。</p>
-  <table>
-    <tr><th>つなぎ方</th><th>電流</th></tr>
-    <tr><td>豆電球を直列に2個</td><td>1個あたり 1÷2＝<b>1/2</b>（全体も1/2）</td></tr>
-    <tr><td>豆電球を並列に2個</td><td>1個あたり <b>1</b>、乾電池には 1＋1＝2</td></tr>
-    <tr><td>乾電池を直列に2個</td><td>豆電球の電流が <b>2倍</b></td></tr>
-    <tr><td>乾電池を並列に2個</td><td>豆電球の電流は変わらず、乾電池1個には <b>半分</b></td></tr>
-  </table>
+<nav class="toc"><b>目次</b><ul><li><a href="#確認1-2">確認1・確認2（豆電球と乾電池の回路の電流／電流計の使い方と読み方）</a></li>
+<li><a href="#確認3-5">確認3〜5（電熱線の長さ・太さと電流・発熱量／直列と並列）</a></li>
+<li><a href="#確認6-8">確認6〜8（抵抗と発熱量・ニクロム線の長さや断面積と電流・水の上昇温度）</a></li>
+<li><a href="#確認9-11">確認9〜11（電熱線の長さ・断面積と電流／電流と発熱・水の温度／回路を1本に直す計算）</a></li>
+<li><a href="#確認12-発展2">確認12・発展1・発展2（電池の数と発熱・折ったニクロム線・グラフから長さの比）</a></li>
+<li><a href="#発展3">発展3（直列と並列がまざった回路の発熱・電力とオームの法則）</a></li></ul></nav>
+<div class="daimon" id="確認1-2"><h1 class="dtitle">630-14 確認1・確認2（豆電球と乾電池の回路の電流／電流計の使い方と読み方）</h1>
+<section class="card sg">
+<h2><span class="qid">確認1 (1)</span> ア〜タに流れる電流の大きさ <span class="type">計算</span></h2>
+<div class="ans">答え：ア 2　イ 2　ウ 2　エ 4　オ 1　カ 2　キ 1/2　ク 1/2　ケ 1　コ 2　サ 1　シ 1/2　ス 1　セ 3　ソ 1/2　タ 1/4</div>
+<h3>図でたしかめよう</h3>
+<div class="kz" style="width:78%"><img src="https://komaguchi-wq.github.io/science-daily-check-v2-images-04/kaisetsu/daily-check/630-14/kz_z1_k1_zenbu.jpg" alt="例と①〜⑧の回路に、流れる電流を赤い数字で書きこんだ図。例の豆電球と乾電池は1"></div>
+<h3 class="sel">式と考え方の順</h3>
+<table><tr><th style="width:8%"></th><th style="width:44%">先に、豆電球1個の電流</th><th style="width:48%">次に、乾電池・導線の電流</th></tr>
+<tr><td>①</td><td>ア <span class="eq">1 × 2 ＝ 2</span></td><td>イ 2（1本道なので同じ）</td></tr>
+<tr><td>②</td><td>ウ 2（①と同じ）</td><td>エ <span class="eq">2 ＋ 2 ＝ 4</span></td></tr>
+<tr><td>③</td><td>オ 1（例と同じ）</td><td>カ <span class="eq">1 ＋ 1 ＝ 2</span></td></tr>
+<tr><td>④</td><td>キ <span class="eq">1 ÷ 2 ＝ 1/2</span></td><td>ク 1/2（1本道なので同じ）</td></tr>
+<tr><td>⑤</td><td>ケ 1（例と同じ）</td><td>コ <span class="eq">1 ＋ 1 ＝ 2</span>（乾電池1個は 1）</td></tr>
+<tr><td>⑥</td><td>サ 1（例と同じ）</td><td>シ <span class="eq">1 ÷ 2 ＝ 1/2</span></td></tr>
+<tr><td>⑦</td><td>ス <span class="eq">2 ÷ 2 ＝ 1</span>（下の段は 2）</td><td>セ <span class="eq">1 ＋ 2 ＝ 3</span></td></tr>
+<tr><td>⑧</td><td>ソ <span class="eq">1 ÷ 2 ＝ 1/2</span></td><td>タ <span class="eq">1/2 ÷ 2 ＝ 1/4</span></td></tr></table>
+<h3>いっしょにおさえる知識：つなぎ方と電流のきまり</h3>
+<ul class="pt"><li>乾電池2個：<b>直列</b> → 豆電球の電流は<b>2倍</b>。<b>並列</b> → 1個のときと同じ（乾電池は半分ずつ）。</li>
+<li>豆電球2個：<b>直列</b> → 電流は<b>半分</b>。<b>並列</b> → それぞれ1個のときと同じ（乾電池は2倍）。</li></ul>
+<div class="memo"><b class="t">ここに注意</b>　コは<b>導線の点</b>。2個の豆電球の電流が合わさる所なので 2 だよ。⑦のスは「豆電球2個の直列だから 1/2」としないこと。乾電池も2個の直列なので、2 ÷ 2 ＝ 1。</div>
 </section>
 
-<section class="card">
-  <h2><span class="qid">確認1 (1)</span> ア〜タに流れる電流の大きさ <span class="type">条件文・図に数を書きこむ</span></h2>
-  <h3 class="h-hint">👀 まず見るところ</h3>
-  <div class="hint">【条件文】部品は「<b>例の回路に流れる電流の大きさを1として</b>」と、答えるのは「<b>豆電球や乾電池、導線</b>」の3種類。回路ごとに、まず豆電球の横に数を書き、それを足して乾電池・導線の数を出す（図に置く）→ 16か所がうまる。</div>
-  <h3>📚 前提知識</h3>
-  <ul>
-    <li>豆電球を直列にすると電気の通り道がせまくなり、電流は 1÷個数。並列なら通り道が別々なので1個ずつは<b>1のまま</b>、乾電池にはその合計が流れる。</li>
-    <li>乾電池を直列にすると押す力が2倍で電流も2倍。並列にすると電流は変わらず、1個の乾電池が受け持つのは<b>半分</b>（長持ちする）。</li>
-    <li>豆電球が「直列2個」と「1個」の並列（⑦）は、枝ごとに別々に数えて、乾電池のところで足す。</li>
-  </ul>
-  <h3 class="h-read">🔍 こう読み解く</h3>
-  <ol>
-    <li>①乾電池直列2 → ア2・イ2。②乾電池直列2で豆電球並列 → ウ2、エは 2＋2＝<b>4</b>。③豆電球並列で乾電池1 → オ1、カ2。</li>
-    <li>④豆電球直列2 → キ1/2・ク1/2。⑤豆電球並列2（各1）を乾電池並列2で押す → ケ1、コ（豆電球2個分の合流した導線）は2。</li>
-    <li>⑥豆電球1・乾電池並列2 → サ1、シは1÷2＝1/2。⑦上の枝は直列2個で各1（ス1）、下の枝は1個で2、合計3が乾電池直列を通る → セ<b>3</b>。</li>
-    <li>⑧豆電球直列2 → ソ1/2、それを乾電池並列2で分けて タ1/4。</li>
-  </ol>
-  <div class="ans">答え：ア 2　イ 2　ウ 2　エ 4　オ 1　カ 2　キ 1/2　ク 1/2　ケ 1　コ 2　サ 1　シ 1/2　ス 1　セ 3　ソ 1/2　タ 1/4</div>
-  <div class="miss">今回：○（記録）。</div>
-  <div class="tip">コツ：⑤のコと⑦のセは「枝を足す」場所。豆電球の数を書き終えてから、合流する線に矢印を1本足してその横に合計を書く。</div>
+<section class="card sg">
+<h2><span class="qid">確認1 (2)</span> 例と同じ明るさの豆電球をふくむ回路 <span class="type">記号選択</span></h2>
+<div class="ans">答え：③・⑤・⑥・⑦</div>
+<h3>図でたしかめよう</h3>
+<div class="kz"><img src="https://komaguchi-wq.github.io/science-daily-check-v2-images-04/kaisetsu/daily-check/630-14/kz_z1_k1_akarusa.jpg" alt="豆電球に流れる電流で3つに分けた図。1/2は④と⑧、1は③・⑤・⑥と⑦の上の段、2は①・②と⑦の下の段"><p class="cap">豆電球を、流れる電流の大きさで3つに分けた図。まん中の赤い箱が、例と同じ明るさ。</p></div>
+<h3 class="sel">選択肢をグループごとに見ると</h3>
+<table><tr><th style="width:8%"></th><th style="width:14%">回路</th><th style="width:78%">豆電球に流れる電流</th></tr>
+<tr><td class="c ng">×</td><td>①・②</td><td>どの豆電球も 2。例より明るい。</td></tr>
+<tr class="hit"><td class="c ok">○</td><td><b>③</b></td><td>2個とも <b>1</b>。並列の豆電球は、それぞれ1個のときと同じ。</td></tr>
+<tr class="hit"><td class="c ok">○</td><td><b>⑤</b></td><td>2個とも <b>1</b>。乾電池を並列にしても、豆電球の電流は変わらない。</td></tr>
+<tr class="hit"><td class="c ok">○</td><td><b>⑥</b></td><td>サは <b>1</b>。乾電池の並列は、乾電池1個と同じはたらき。</td></tr>
+<tr class="hit"><td class="c ok">○</td><td><b>⑦</b></td><td>上の段の2個（スとそのとなり）が <b>1</b>。下の段の1個は 2。</td></tr>
+<tr><td class="c ng">×</td><td>④・⑧</td><td>どの豆電球も 1/2。例より暗い。</td></tr></table>
+<h3>いっしょにおさえる知識：豆電球の明るさ</h3>
+<ul class="pt"><li>豆電球の明るさは、<b>その豆電球に流れる電流</b>で決まる。電流が大きいほど明るいよ。</li>
+<li>乾電池を<b>並列</b>に増やしても、豆電球を<b>並列</b>に増やしても、1個1個の明るさは変わらない。</li>
+<li>並列の豆電球は、1個はずしても残りはついたまま。直列は、1個はずすと全部消える。</li></ul>
+<div class="memo"><b class="t">ここに注意</b>　「ふくむもの」を選ぶ問題だよ。⑦は、明るい豆電球（2）もあるけれど、例と同じ明るさの豆電球（1）も入っている。だから⑦も答えになる。</div>
 </section>
 
-<section class="card">
-  <h2><span class="qid">確認1 (2)</span> 例の豆電球と同じ明るさの豆電球を含む回路 <span class="type">条件文・すべて選ぶ</span></h2>
-  <h3 class="h-hint">👀 まず見るところ</h3>
-  <div class="hint">【条件文】部品は「<b>同じ明るさ</b>」と「<b>含むものをすべて</b>」に丸。明るさ＝豆電球に流れる電流なので、(1)で書いた豆電球の数のうち「<b>1</b>」を全部丸で囲む → 丸が1つでもある回路を全部書く。</div>
-  <h3>📚 前提知識</h3>
-  <ul>
-    <li>豆電球の明るさは、その豆電球に流れる電流の大きさで決まる。電流が1なら例と同じ明るさ（解答冊子）。</li>
-    <li>「含む」なので、ほかの豆電球が2でも1/2でも関係ない。1が1個あれば選ぶ。</li>
-  </ul>
-  <h3 class="h-read">🔍 こう読み解く</h3>
-  <ol>
-    <li>豆電球が1の回路：③（オ1）、⑤（ケ1）、⑥（サ1）、⑦（ス1。下の枝は2だが「含む」ので入る）。</li>
-    <li>①②は2、④⑧は1/2 → 外す。残るのは<b>③・⑤・⑥・⑦</b>。</li>
-  </ol>
-  <div class="ans">答え：③・⑤・⑥・⑦</div>
-  <div class="miss">今回：×（記録。答案の控えは無い）。落ちやすいのは部品を拾えなかった＝「含む」を落として、⑦（豆電球が1と2のまざった回路）を外すか、「すべて」なのに1つ足りないか。次は(1)の図で「1」を丸で囲み、丸のある回路番号を全部書く。</div>
+<section class="card sg">
+<h2><span class="qid">確認1 (3)</span> 例より明るい豆電球をふくむ回路 <span class="type">記号選択</span></h2>
+<div class="ans">答え：①・②・⑦</div>
+<h3>図でたしかめよう</h3>
+<div class="kz"><img src="https://komaguchi-wq.github.io/science-daily-check-v2-images-04/kaisetsu/daily-check/630-14/kz_z1_k1_nana.jpg" alt="例の回路と⑦の回路をならべた図。⑦は乾電池から3の電流が出て、上の段に1、下の段に2が流れる"><p class="cap">左＝例。右＝⑦の電流の流れ方。</p></div>
+<ol class="kn"><li>上の段は、豆電球2個の直列に、乾電池2個の直列。<span class="eq">2 ÷ 2 ＝ 1</span> で、例と同じ明るさ。</li>
+<li>下の段は、豆電球1個に、乾電池2個の直列。<span class="eq">1 × 2 ＝ 2</span> で、例より<b>明るい</b>。</li>
+<li>乾電池には、上と下を合わせた <span class="eq">1 ＋ 2 ＝ 3</span> が流れる。</li></ol>
+<h3 class="sel">選択肢をグループごとに見ると</h3>
+<table><tr><th style="width:8%"></th><th style="width:22%">回路</th><th style="width:70%">豆電球に流れる電流</th></tr>
+<tr class="hit"><td class="c ok">○</td><td><b>①・②</b></td><td>乾電池2個の直列。豆電球はどれも <b>2</b>。</td></tr>
+<tr class="hit"><td class="c ok">○</td><td><b>⑦</b></td><td>下の段の豆電球が <b>2</b>（上の段の2個は 1）。</td></tr>
+<tr><td class="c ng">×</td><td>③・⑤・⑥</td><td>どの豆電球も 1。例と同じ明るさ。</td></tr>
+<tr><td class="c ng">×</td><td>④・⑧</td><td>どの豆電球も 1/2。例より暗い。</td></tr></table>
+<h3>いっしょにおさえる知識：乾電池2個の直列と並列</h3>
+<table><tr><th style="width:28%"></th><th style="width:36%">直列つなぎ</th><th style="width:36%">並列つなぎ</th></tr>
+<tr><td>豆電球の明るさ</td><td>1個のときより<b>明るい</b></td><td>1個のときと同じ</td></tr>
+<tr><td>乾電池の持ち</td><td>1個のときより短い</td><td>1個のときより<b>長い</b></td></tr>
+<tr><td>乾電池を1個はずすと</td><td>豆電球は消える</td><td>豆電球はついたまま</td></tr></table>
+<div class="memo"><b class="t">ここに注意</b>　豆電球が明るくなるのは、<b>乾電池を直列に</b>つないだ回路だけだよ。乾電池が2個あっても、並列（⑤・⑥・⑧）では明るくならない。先に「乾電池の直列があるか」を見よう。</div>
 </section>
 
-<section class="card">
-  <h2><span class="qid">確認1 (3)</span> 例より明るい豆電球を含む回路 <span class="type">条件文・すべて選ぶ</span></h2>
-  <h3 class="h-hint">👀 まず見るところ</h3>
-  <div class="hint">【条件文】部品は「<b>例の回路の豆電球よりも明るい</b>」「すべて」に丸 → 明るい＝電流が<b>1より大きい</b>。(1)の図で豆電球の数が2のものを囲む。</div>
-  <h3>📚 前提知識</h3>
-  <ul>
-    <li>豆電球の電流が1より大きいと例より明るく光る（解答冊子）。乾電池を直列にした回路で起こる。</li>
-  </ul>
-  <h3 class="h-read">🔍 こう読み解く</h3>
-  <ol>
-    <li>豆電球が2の回路：①（ア）、②（ウ）、⑦（下の枝の1個が2）。</li>
-    <li>⑤は乾電池が2個でも並列なので豆電球は1 → 外す。答えは<b>①・②・⑦</b>。</li>
-  </ol>
-  <div class="ans">答え：①・②・⑦</div>
-  <div class="miss">今回：○（記録）。</div>
+<section class="card sg">
+<h2><span class="qid">確認1 (4)</span> 例より長持ちする乾電池をふくむ回路 <span class="type">記号選択</span></h2>
+<div class="ans">答え：④・⑥・⑧</div>
+<h3>図でたしかめよう</h3>
+<div class="kz"><img src="https://komaguchi-wq.github.io/science-daily-check-v2-images-04/kaisetsu/daily-check/630-14/kz_z1_k1_mochi.jpg" alt="乾電池1個に流れる電流の棒グラフ。例1、①2、②4、③2、④1/2、⑤1、⑥1/2、⑦3、⑧1/4。1より小さい④・⑥・⑧が長持ち"><p class="cap">乾電池1個に流れる電流。青い点線（例の 1）より低い回路が、長持ちする。</p></div>
+<h3 class="sel">選択肢をグループごとに見ると</h3>
+<table><tr><th style="width:8%"></th><th style="width:22%">回路</th><th style="width:70%">乾電池1個に流れる電流</th></tr>
+<tr class="hit"><td class="c ok">○</td><td><b>④</b></td><td><b>1/2</b>。豆電球2個の直列で、電流が流れにくい。</td></tr>
+<tr class="hit"><td class="c ok">○</td><td><b>⑥</b></td><td><b>1/2</b>。豆電球の 1 を、乾電池2個で半分ずつ受け持つ。</td></tr>
+<tr class="hit"><td class="c ok">○</td><td><b>⑧</b></td><td><b>1/4</b>。豆電球の 1/2 を、乾電池2個で半分ずつ受け持つ。</td></tr>
+<tr><td class="c ng">×</td><td>⑤</td><td>1。例と同じなので、持ちも同じ。</td></tr>
+<tr><td class="c ng">×</td><td>①・②・③・⑦</td><td>2・4・2・3。例より大きいので、早く使えなくなる。</td></tr></table>
+<h3>いっしょにおさえる知識：乾電池の持ち</h3>
+<ul class="pt"><li>乾電池は、<b>流れ出る電流が小さいほど長持ち</b>する。豆電球の明るさではなく、乾電池の電流でくらべるよ。</li>
+<li>乾電池を並列にすると、電流を分け合うので、1個あたりの電流が小さくなる。</li>
+<li>この問題でいちばん長持ちするのは⑧（1/4）。いちばん早く使えなくなるのは②（4）。</li></ul>
+<div class="memo"><b class="t">ここに注意</b>　⑤は乾電池が並列だけれど、答えに入らない。豆電球も並列で、合わせて 2 の電流が流れるからだよ。2個の乾電池で分けると 1 ずつ。例と同じになる。「乾電池の並列＝長持ち」と決めないで、数字でたしかめよう。</div>
 </section>
 
-<section class="card">
-  <h2><span class="qid">確認1 (4)</span> 例より長持ちする乾電池を含む回路 <span class="type">条件文・すべて選ぶ</span></h2>
-  <h3 class="h-hint">👀 まず見るところ</h3>
-  <div class="hint">【条件文】部品は「<b>乾電池よりも長持ち</b>」に丸 → 見るのは豆電球でなく<b>乾電池の数</b>。(1)の図で乾電池の横の数が1より小さいものを囲む。</div>
-  <h3>📚 前提知識</h3>
-  <ul>
-    <li>乾電池に流れる電流が1より小さいと、例の乾電池より長持ちする（解答冊子）。豆電球を直列にする・乾電池を並列にする、のどちらかで小さくなる。</li>
-  </ul>
-  <h3 class="h-read">🔍 こう読み解く</h3>
-  <ol>
-    <li>乾電池が1より小さい回路：④（ク1/2）、⑥（シ1/2）、⑧（タ1/4）。</li>
-    <li>⑤は乾電池並列だが豆電球も並列2個なので乾電池は1 → 長持ちしない。答えは<b>④・⑥・⑧</b>。</li>
-  </ol>
-  <div class="ans">答え：④・⑥・⑧</div>
-  <div class="miss">今回：○（記録）。</div>
+<section class="card sg">
+<h2><span class="qid">確認1 (5)</span> 電流による発熱を利用しているもの <span class="type">記号選択</span></h2>
+<div class="ans">答え：ア・エ・オ</div>
+<h3>図でたしかめよう</h3>
+<div class="kz"><img src="https://komaguchi-wq.github.io/science-daily-check-v2-images-04/kaisetsu/daily-check/630-14/kz_z1_k1_hataraki.jpg" alt="ア豆電球・エドライヤー・オ電気こたつは電流による発熱を利用。ウ電流計は電流による磁力を利用。イ乾電池は電流を流すもと"><p class="cap">5つの道具を、電流の何を使っているかで分けた図。</p></div>
+<h3 class="sel">選択肢を1つずつ見ると</h3>
+<table><tr><th style="width:8%"></th><th style="width:24%">選択肢</th><th style="width:68%">理由</th></tr>
+<tr class="hit"><td class="c ok">○</td><td><b>ア　豆電球</b></td><td>中の細い線（フィラメント）が、電流で<b>熱くなって</b>光る。</td></tr>
+<tr><td class="c ng">×</td><td>イ　乾電池</td><td>電流を流すもと。発熱を利用する道具ではない。</td></tr>
+<tr><td class="c ng">×</td><td>ウ　電流計</td><td>電流による<b>磁力</b>（電磁石のはたらき）で針を動かす。</td></tr>
+<tr class="hit"><td class="c ok">○</td><td><b>エ　ドライヤー</b></td><td>電熱線の熱で、風をあたためる。</td></tr>
+<tr class="hit"><td class="c ok">○</td><td><b>オ　電気こたつ</b></td><td>電流による熱で、こたつの中をあたためる。</td></tr></table>
+<h3>いっしょにおさえる知識：電流による発熱</h3>
+<ul class="pt"><li><b>電熱線</b>＝電流を流すと熱が出る金属の線。ニクロム線がよく使われるよ。</li>
+<li>発熱を利用する道具：電気コンロ・トースター・ホットプレート・はんだごて・アイロンなど。</li>
+<li>豆電球のフィラメントは、熱に強い<b>タングステン</b>という金属。光るときに熱もたくさん出る。<b>発光ダイオード（LED）</b>は、熱をあまり出さずに光るので、少ない電気で光らせることができる。</li></ul>
+<div class="memo"><b class="t">ここに注意</b>　豆電球を「光る道具だから」とはずさないこと。光るのは、フィラメントがとても熱くなるからだよ。電流計は、冊子の解説にも「電磁石を利用したもの」とあるね。</div>
 </section>
 
-<section class="card card-fact">
-  <h2><span class="qid">確認1 (5)</span> 電流による発熱を利用しているもの <span class="type">知識問題</span></h2>
-  <div class="fact">ア豆電球・エドライヤー・オ電気こたつ。電流が流れて熱くなるのは電熱線や豆電球のフィラメント。豆電球は「光る」道具だが、フィラメントが熱で光るので発熱の利用に入る。乾電池は電気を出す側、電流計は電磁石のはたらき（確認2(5)）で、どちらも発熱を使っていない。</div>
-  <div class="ans">答え：ア・エ・オ</div>
-  <div class="miss">今回：○（記録）。</div>
+<section class="card sg">
+<h2><span class="qid">確認2 (1)</span> 電流計のつなぎ方 <span class="type">語句</span></h2>
+<div class="ans">答え：直列</div>
+<h3>図でたしかめよう</h3>
+<div class="kz"><img src="https://komaguchi-wq.github.io/science-daily-check-v2-images-04/kaisetsu/daily-check/630-14/kz_z1_k2_tsunagi.jpg" alt="左は電流計を豆電球と直列につないだ正しい回路。右は並列につないだ回路で、電流計に大きな電流が流れる"><p class="cap">左＝正しいつなぎ方（直列）。右＝してはいけないつなぎ方（並列）。</p></div>
+<h3 class="sel">考え方の順</h3>
+<ol class="st"><li>電流計は、<b>自分の中を通った電流</b>の大きさを示す。</li>
+<li>豆電球に流れる電流をはかるには、その電流がそのまま電流計を通るようにする。だから、豆電球と<b>直列</b>（1本道）につなぐ。</li>
+<li>並列につなぐと、とても大きな電流が電流計に流れる（<b>ショート回路</b>）。針がふり切れて、こわれることがある。</li></ol>
+<h3>いっしょにおさえる知識：電流計の使い方のきまり</h3>
+<ul class="pt"><li><b>電流計は直列</b>につなぐ。電圧をはかる<b>電圧計は並列</b>につなぐ。</li>
+<li>＋端子は乾電池の<b>＋極側</b>、−端子は乾電池の<b>−極側</b>につなぐ。</li>
+<li>電流計を、<b>乾電池だけに直接つながない</b>。大きな電流が流れて、こわれることがある。</li>
+<li>−端子は、いちばん大きい電流まではかれる端子から使う。</li></ul>
+<div class="memo"><b class="t">ここに注意</b>　直列につないだ回路では、どこでも電流の大きさは同じ。だから電流計は、豆電球の前に入れても後ろに入れても、同じ数字を示すよ。</div>
 </section>
 
-<section class="card card-summary">
-  <h2><span class="qid">確認1</span> まとめ <span class="type">4/5 正解（記録）</span></h2>
-  <ul>
-    <li>(1)の16か所が合っているので、直列・並列の電流の数え方はできている。</li>
-    <li>落とした(2)は「<b>含む</b>」「すべて」の部品。図に書いた数のうち条件に合うものを丸で囲み、丸のある回路番号を全部書くと、⑦のようなまざった回路を落とさない。</li>
-  </ul>
+<section class="card sg">
+<h2><span class="qid">確認2 (2)</span> 乾電池の＋極側につなぐ端子 <span class="type">記号選択</span></h2>
+<div class="ans">答え：d</div>
+<h3>図でたしかめよう</h3>
+<div class="kz"><img src="https://komaguchi-wq.github.io/science-daily-check-v2-images-04/kaisetsu/daily-check/630-14/kz_z1_k2_tanshi.jpg" alt="電流計の端子の図。左からa 50mA、b 500mA、c 5A の3つがマイナス端子、右はしのdがプラス端子"><p class="cap">図1と同じならび。色のちがう右はしの d が、＋端子（ふつうは赤い）。</p></div>
+<h3 class="sel">選択肢を1つずつ見ると</h3>
+<table><tr><th style="width:8%"></th><th style="width:22%">端子</th><th style="width:70%">どんな端子か</th></tr>
+<tr><td class="c ng">×</td><td>a（50mA）</td><td>−端子。50mA まではかれる。</td></tr>
+<tr><td class="c ng">×</td><td>b（500mA）</td><td>−端子。500mA まではかれる。</td></tr>
+<tr><td class="c ng">×</td><td>c（5A）</td><td>−端子。5A まではかれる。</td></tr>
+<tr class="hit"><td class="c ok">○</td><td><b>d</b></td><td><b>＋端子</b>。1つしかない。乾電池の＋極側につなぐ。</td></tr></table>
+<h3>いっしょにおさえる知識：＋端子と−端子</h3>
+<ul class="pt"><li>「50mA・500mA・5A」と数字が書いてある3つが、−端子。数字のない1つが、＋端子だよ。</li>
+<li>電流は、乾電池の＋極 → ＋端子 → 電流計の中 → −端子 → 乾電池の−極、の向きに流れる。</li>
+<li>＋と−を<b>逆につなぐ</b>と、針が0より左へふれてしまう。</li></ul>
+<div class="memo know"><b class="t">覚え方</b>　＋端子は1つ、−端子は3つ。「えらぶのは−端子のほう」と覚えよう。＋端子は、どの−端子を使うときも同じ d だよ。</div>
 </section>
 
-<section class="card card-overview">
-  <h2><span class="qid">確認2</span> 全体像 <span class="type">電流計の使い方と回路の電流 6問</span></h2>
-  <p>(1)〜(5)は電流計の「つなぎ方・端子・目盛り・中身」の知識、(6)は確認1と同じ数え方で図4〜図8の電流を求める問題。(6)は図3（豆電球1・乾電池1）の<b>120mA を1</b>と置き、各回路の電流計の数を 120 倍する。</p>
+<section class="card sg">
+<h2><span class="qid">確認2 (3)</span> 電流の大きさがわからないとき最初につなぐ−端子 <span class="type">記号選択</span></h2>
+<div class="ans">答え：c</div>
+<h3>図でたしかめよう</h3>
+<div class="kz"><img src="https://komaguchi-wq.github.io/science-daily-check-v2-images-04/kaisetsu/daily-check/630-14/kz_z1_k2_tanshi3.jpg" alt="電流計の端子の図。最初にcの5A端子、次にbの500mA端子、最後にaの50mA端子の順につなぎかえる"><p class="cap">赤丸の数字＝つなぐ順。c（5A）から始めて、左へうつる。</p></div>
+<h3 class="sel">選択肢を1つずつ見ると</h3>
+<table><tr><th style="width:8%"></th><th style="width:22%">端子</th><th style="width:70%">最初につなぐと</th></tr>
+<tr><td class="c ng">×</td><td>a（50mA）</td><td>50mA より大きい電流が流れると、針がふり切れて、こわれることがある。</td></tr>
+<tr><td class="c ng">×</td><td>b（500mA）</td><td>500mA より大きい電流だと、やはり針がふり切れる。</td></tr>
+<tr class="hit"><td class="c ok">○</td><td><b>c（5A）</b></td><td>いちばん大きい電流まではかれるので、<b>安全</b>。</td></tr>
+<tr><td class="c ng">×</td><td>d</td><td>＋端子。−端子ではない。</td></tr></table>
+<h3>いっしょにおさえる知識：−端子のつなぎかえ</h3>
+<ul class="pt"><li><span class="eq">1A ＝ 1000mA</span>。だから 5A ＝ 5000mA で、3つのうちいちばん大きい。</li>
+<li>5A の端子で読んで、0.5A（500mA）より小さければ 500mA の端子へ。それでも 50mA より小さければ、50mA の端子へつなぎかえる。</li>
+<li>小さい端子ほど、針が大きくふれるので、<b>細かく読める</b>よ。</li></ul>
+<div class="memo"><b class="t">ここに注意</b>　「50mA がいちばん細かく読めるから」と a を選ばないこと。大きさがわからないうちは、こわさないことが先。5A の端子から始めよう。</div>
 </section>
 
-<section class="card card-fact">
-  <h2><span class="qid">確認2 (1)</span> 電流計は豆電球に直列か並列か <span class="type">知識問題</span></h2>
-  <div class="fact">直列。電流計は「流れている電流をそのまま通して」はかる道具なので、はかりたい豆電球と同じ通り道に入れる。並列にすると電流計の中はとても電気が通りやすいので、大きな電流が流れてこわれる。</div>
-  <div class="ans">答え：直列</div>
-  <div class="miss">今回：○（記録）。</div>
+<section class="card sg">
+<h2><span class="qid">確認2 (4)</span> 50mAの端子を使ったときの電流の大きさ <span class="type">計算</span></h2>
+<div class="ans">答え：15mA</div>
+<h3>図でたしかめよう</h3>
+<div class="kz"><img src="https://komaguchi-wq.github.io/science-daily-check-v2-images-04/kaisetsu/daily-check/630-14/kz_z1_k2_meter.jpg" alt="電流計の目盛りの図。50mAの端子のときは、まん中の段のマイナス10から50の数字を読む。針は10と20のまん中の15をさしている"><p class="cap">図2と同じ目盛り。針の位置は、紙面と同じ所にかいてある。</p></div>
+<ol class="kn"><li>50mA の端子なので、右はしが <b>50</b> になっている段（まん中の赤い数字）を読む。</li>
+<li>針は、10 と 20 のちょうどまん中。</li></ol>
+<h3>わかっていること</h3>
+<ul class="pt"><li>使った−端子は 50mA。針がいちばん右までふれたときが 50mA。</li>
+<li>10 と 20 の間は、10 個に分かれている。</li></ul>
+<h3 class="sel">式と考え方の順</h3>
+<ol class="st"><li>1目盛りの大きさ。<span class="eq">（20 − 10）÷ 10 ＝ 1mA</span></li>
+<li>針は 10 から 5目盛りめ。<span class="eq">10 ＋ 1 × 5 ＝ 15mA</span></li></ol>
+<h3>いっしょにおさえる知識：同じ針の位置でも、端子で読みが変わる</h3>
+<table><tr><th style="width:34%">使った−端子</th><th style="width:33%">読む段の右はし</th><th style="width:33%">図2の針の読み</th></tr>
+<tr class="hit"><td>50mA</td><td>50</td><td><b>15mA</b></td></tr>
+<tr><td>500mA</td><td>500</td><td>150mA</td></tr>
+<tr><td>5A</td><td>5</td><td>1.5A</td></tr></table>
+<div class="memo"><b class="t">ここに注意</b>　単位を忘れずに書こう。いちばん外側の段（1 と 2 のまん中）を読んで「1.5mA」としないこと。外側の段は、5A の端子のときに読む段だよ。</div>
 </section>
 
-<section class="card card-fact">
-  <h2><span class="qid">確認2 (2)</span> 乾電池の＋極側につなぐ端子 <span class="type">知識問題</span></h2>
-  <div class="fact">d。図1の端子のうち、50mA・500mA・5A と書いてある3本（a〜c）が−端子で、何も書いていない1本（d）が＋端子。＋極側は1本だけ、−端子は電流の大きさに合わせて3本から選ぶ、と覚える。</div>
-  <div class="ans">答え：d</div>
-  <div class="miss">今回：○（記録）。</div>
+<section class="card sg">
+<h2><span class="qid">確認2 (5)</span> 電流計の中に入っているもの <span class="type">記号選択</span></h2>
+<div class="ans">答え：ア・イ・ウ</div>
+<h3>図でたしかめよう</h3>
+<div class="kz"><img src="https://komaguchi-wq.github.io/science-daily-check-v2-images-04/kaisetsu/daily-check/630-14/kz_z1_k2_nakami.jpg" alt="電流計の中のしくみを表した図。永久磁石のN極とS極の間にコイルがあり、コイルに針とうずまき形のばねがついている"><p class="cap">左＝電流計の中のしくみを、かんたんに表した図。右＝針が動く順。</p></div>
+<h3 class="sel">選択肢を1つずつ見ると</h3>
+<table><tr><th style="width:8%"></th><th style="width:24%">選択肢</th><th style="width:68%">理由</th></tr>
+<tr class="hit"><td class="c ok">○</td><td><b>ア　永久磁石</b></td><td>電磁石になったコイルに、力をおよぼす。</td></tr>
+<tr class="hit"><td class="c ok">○</td><td><b>イ　コイル</b></td><td>電流が流れると<b>電磁石</b>になる。針がついている。</td></tr>
+<tr class="hit"><td class="c ok">○</td><td><b>ウ　ばね</b></td><td>回ったコイルを、もとにもどそうとする。電流を止めると、針は 0 にもどる。</td></tr>
+<tr><td class="c ng">×</td><td>エ　乾電池</td><td>電流計は、回路の乾電池が流す電流で動く。中に乾電池は入っていない。</td></tr>
+<tr><td class="c ng">×</td><td>オ　電熱線</td><td>発熱を使う道具ではないので、入っていない。</td></tr></table>
+<h3>いっしょにおさえる知識：電磁石のはたらきを使う道具</h3>
+<ul class="pt"><li>電流計は、<b>電流が大きいほど電磁石が強くなる</b>ことを使って、電流の大きさを針のふれで表している。</li>
+<li>モーターも、コイル（電磁石）と永久磁石の組み合わせで回るよ。</li>
+<li>電磁石は、電流を止めると磁石のはたらきがなくなる。永久磁石は、いつも磁石のまま。</li></ul>
+<div class="memo"><b class="t">ここに注意</b>　「すべて選びなさい」なので、3つとも書く。コイルだけでは針は動かないよ。永久磁石が相手になり、ばねがつり合いを取るので、決まった所で針が止まる。</div>
 </section>
 
-<section class="card card-fact">
-  <h2><span class="qid">確認2 (3)</span> 電流の大きさがわからないとき最初につなぐ−端子 <span class="type">知識問題</span></h2>
-  <div class="fact">c（5A）。いちばん大きい電流まではかれる端子から試す。小さい端子（50mA）に大きな電流を流すと針がふり切れてこわれるが、大きい端子なら針のふれが小さいだけですむ。ふれが小さすぎたら 500mA → 50mA と順につなぎかえる。図1で「5A」と書いてあるのは c。</div>
-  <div class="ans">答え：c</div>
-  <div class="miss">今回：×（記録。答案の控えは無い）。知識＝「わからないときは<b>いちばん大きい 5A</b> から」。50mA から始めると針がふり切れる、と理由ごとおさえる。</div>
-</section>
-
-<section class="card">
-  <h2><span class="qid">確認2 (4)</span> 50mA の端子を使ったときの針の読み <span class="type">資料問題・目盛りを読む</span></h2>
-  <h3 class="h-hint">👀 まず見るところ</h3>
-  <div class="hint">【資料問題】部品は「<b>50mA の端子</b>」と「<b>単位をつけて</b>」に丸。図2の目盛りは3段あるので、右はしが「<b>50</b>」の段（まん中の段）だけを読む → 針は10と20の間のまん中。</div>
-  <h3>📚 前提知識</h3>
-  <ul>
-    <li>電流計の目盛りは1つでも、つないだ−端子によって読む段が変わる。5A端子なら右はし5の段、500mAなら500の段、50mAなら<b>50の段</b>。</li>
-    <li>50の段は10ごとに数字、小さい目盛り1つが1mA。</li>
-  </ul>
-  <h3 class="h-read">🔍 こう読み解く</h3>
-  <ol>
-    <li>まん中の段で針の位置を見る。10 と 20 のちょうど中間 → <b>15</b>。</li>
-    <li>単位は端子と同じ mA → 15mA。上の段で読むと「1.5」、下の段で読むと「150」になり、どちらも×。</li>
-  </ol>
-  <div class="ans">答え：15mA</div>
-  <div class="miss">今回：×（記録。答案の控えは無い）。落ちやすいのは部品を拾えなかった＝「50mAの端子」を目盛りの段に結びつけず、別の段（1.5 や 150）で読むか、「単位をつけて」を落とすか。次は端子の数字と同じ右はしの段に丸をつけてから読む。</div>
-</section>
-
-<section class="card card-fact">
-  <h2><span class="qid">確認2 (5)</span> 電流計の中に入っているもの <span class="type">知識問題</span></h2>
-  <div class="fact">ア永久磁石・イコイル・ウばね。電流計は電磁石を利用した道具（解答冊子）。コイルに電流が流れると電磁石になり、永久磁石との間の力で針が回る。ばねは針を0にもどす役。乾電池と電熱線は入っていない（電熱線は発熱の道具、確認1(5)とセット）。</div>
-  <div class="ans">答え：ア・イ・ウ</div>
-  <div class="miss">今回：×（記録。答案の控えは無い）。知識＝「電流計＝<b>電磁石</b>（コイル＋永久磁石）＋ばね」の3点セット。「すべて」なので1つ足りないと正解にならない。</div>
-</section>
-
-<section class="card">
-  <h2><span class="qid">確認2 (6)</span> 図4〜図8の電流計 A〜E は何 mA か <span class="type">条件文・計算</span></h2>
-  <h3 class="h-hint">👀 まず見るところ</h3>
-  <div class="hint">【条件文】部品は「<b>図3の電流計が 120mA</b>」と、答え方「<b>何 mA</b>」に丸。図3＝豆電球1・乾電池1なので、確認1と同じく図3を<b>1</b>と置いて各回路の数を出し、最後に ×120 に直して書く。</div>
-  <h3>📚 前提知識</h3>
-  <ul>
-    <li>電流計は直列なので、電流計の数＝その場所を通る電流。乾電池のそばにあれば、回路全体（枝の合計）の電流。</li>
-    <li>図8のように「1個」と「並列2個」が直列にならぶと、並列部分は通りやすさが2倍なので<b>1個の半分</b>の分しか電流をさまたげない。全体は 1÷（1＋1/2）＝<b>2/3</b>。</li>
-  </ul>
-  <h3 class="h-read">🔍 こう読み解く</h3>
-  <ol>
-    <li>図4：豆電球並列2（各2）、乾電池直列2 → 全体 4 → A＝120×4＝<b>480mA</b>。</li>
-    <li>図5：豆電球並列2（各1）、乾電池並列2 → 全体 2 → B＝240mA。</li>
-    <li>図6：豆電球直列2 → 1/2（乾電池並列は変えない）→ C＝60mA。</li>
-    <li>図7：上の枝は直列2個で1/2、下の枝は1個で1 → 合計 1と1/2 → D＝180mA。</li>
-    <li>図8：全体 2/3（並列の2個は 1/3 ずつ）→ E＝120×2/3＝<b>80mA</b>。</li>
-  </ol>
-  <div class="ans">答え：A 480mA　B 240mA　C 60mA　D 180mA　E 80mA</div>
-  <div class="miss">今回：×（記録。答案の控えは無い。紙面には図8の横に 2/3・1/3・1/3 の下書きがある）。5つ全部そろって正解なので、1か所でも落ちると取れない。落ちやすいのは図8の「2/3」（計算）と、図7の「枝を足す」の D。次は確認1と同じく図に数を書き、120倍するのは最後にまとめてやる。</div>
-</section>
-
-<section class="card card-summary">
-  <h2><span class="qid">確認2</span> まとめ <span class="type">2/6 正解（記録）</span></h2>
-  <ul>
-    <li>(1)(2)のつなぎ方・＋端子は取れている。落とした(3)(5)は電流計の知識：<b>わからないときは 5A から</b>／中身は<b>永久磁石・コイル・ばね</b>。</li>
-    <li>(4)は目盛りの段の選び方。「50mA端子 → 右はし50の段」と、端子の数字で段を決めてから読む。</li>
-    <li>(6)は確認1(1)と同じ数え方。図8の 2/3、図7の枝の合計 1と1/2 を図に書いてから ×120。</li>
-  </ul>
+<section class="card sg">
+<h2><span class="qid">確認2 (6)</span> A〜Eの電流計に流れる電流 <span class="type">計算</span></h2>
+<div class="ans">答え：A 480mA　B 240mA　C 60mA　D 180mA　E 80mA</div>
+<h3>図でたしかめよう</h3>
+<div class="kz"><img src="https://komaguchi-wq.github.io/science-daily-check-v2-images-04/kaisetsu/daily-check/630-14/kz_z1_k2_zu38.jpg" alt="図3から図8の回路に電流を書きこんだ図。図3を1として、Aは4で480mA、Bは2で240mA、Cは2分の1で60mA、Dは1と2分の1で180mA、Eは3分の2で80mA"><p class="cap">紙面と同じ形の回路に、電流を書きこんだ図。</p></div>
+<h3 class="sel">式と考え方の順</h3>
+<p>図3の 120mA を <b>1</b> とする。電流計は、<b>その場所を通る電流の合計</b>を示すよ。</p>
+<ol class="st"><li>A：乾電池2個の直列で、豆電球は 2 ずつ。<span class="eq">（2 ＋ 2）× 120 ＝ 480mA</span></li>
+<li>B：乾電池の並列は1個と同じ。豆電球は 1 ずつ。<span class="eq">（1 ＋ 1）× 120 ＝ 240mA</span></li>
+<li>C：乾電池の並列は1個と同じ。豆電球2個の直列。<span class="eq">120 ÷ 2 ＝ 60mA</span></li>
+<li>D：上の段は 1/2、下の段は 1。<span class="eq">（1/2 ＋ 1）× 120 ＝ 180mA</span></li>
+<li>E：流れにくさは、豆電球 1 ＋ 1/2 ＝ 1.5 個分。<span class="eq">120 ÷ 1.5 ＝ 80mA</span></li></ol>
+<h3>いっしょにおさえる知識：直列と並列がまじった回路（図8の形）</h3>
+<ul class="pt"><li>同じ豆電球2個の<b>並列</b>の部分は、<b>豆電球 1/2 個分</b>の流れにくさ（抵抗）と考える。道が2本になると、電流が流れやすくなるからだよ。</li>
+<li>全体の流れにくさが 1.5 倍（3/2 倍）なら、電流は逆の <b>2/3 倍</b>。並列の部分では、2/3 が 1/3 ずつに分かれるよ。</li></ul>
+<div class="memo"><b class="t">ここに注意</b>　図7のDは、上の段と下の段が<b>合わさったあと</b>の導線にあるので、合計を答える。図8は「豆電球3個だから 1/3」としないこと。直列の1個と、並列の2個に分けて考えよう。</div>
 </section>
 </div>
-<div class="daimon" id="確認4"><h1 class="dtitle">630-14 確認4（7ページ・太さと長さのちがう電熱線A〜C・水温上昇が大きい方）</h1>
-<section class="card card-overview">
-  <h2><span class="qid">確認4</span> 全体像 <span class="type">表＋回路図・水温上昇の比較 5問</span></h2>
-  <p>表の電熱線A・B・Cを①〜⑤の回路につなぎ、「水温上昇が大きい方」＝発熱量が多い方を答える。部品は2つ。<b>表</b>からは抵抗の大小（細くて長いBが最大、太くて短いCが最小 → <b>B＞A＞C</b>）、<b>回路図</b>からは「直列か・並列（別々）か」。この2つを余白に書けば、5問とも同じ手順で決まる。</p>
-  <table>
-    <tr><th>つなぎ方</th><th>電流</th><th>発熱が多いのは</th><th>該当</th></tr>
-    <tr><td>直列</td><td>2本とも同じ</td><td>抵抗の<b>大きい</b>方</td><td>③⑤</td></tr>
-    <tr><td>並列・別々の回路</td><td>抵抗の小さい方に大きな電流</td><td>抵抗の<b>小さい</b>方</td><td>①②④</td></tr>
-  </table>
-  <p>紙面の書きこみ「電²抵¹」のとおり、発熱量＝電流×電流×抵抗（1ページ・ジュールの法則）。電流が2回かかるので、電流に差がつく並列では抵抗の小さい方が勝つ。</p>
+<div class="daimon" id="確認3-5"><h1 class="dtitle">630-14 確認3〜5（電熱線の長さ・太さと電流・発熱量／直列と並列）</h1>
+<section class="card sg">
+<h2><span class="qid">確認3 (1)</span> 図1・図2で、AとBに流れる電流 <span class="type">記号選択</span></h2>
+<div class="ans">答え：図1 ウ　図2 イ</div>
+<h3>図でたしかめよう</h3>
+<div class="kz"><img src="https://komaguchi-wq.github.io/science-daily-check-v2-images-04/kaisetsu/daily-check/630-14/kz_z2_k3_denryu12.jpg" alt="図1の直列つなぎと図2の並列つなぎに、電流の大きさを矢印の太さで入れた図"><p class="cap">問題に長さの数字はないので、<b>かりに</b>Aの長さをBの2倍（抵抗をA 2・B 1）として、電流の比を入れた図。長さが何倍でも、どちらが大きいかは同じ。電流の向きも、かりに左から右にしてあるよ。</p></div>
+<p class="def"><b>抵抗</b>＝電流の通しにくさ。電熱線は、<b>長いほど</b>抵抗が大きい。だから、長いAの方が電流を通しにくいよ。</p>
+<h3 class="sel">選択肢を1つずつ見ると（図1＝直列つなぎ）</h3>
+<table><tr><th style="width:8%"></th><th style="width:30%">選択肢</th><th style="width:62%">なぜ○か・どこがちがうか</th></tr>
+<tr><td class="c ng">×</td><td>ア　Aの方が大きい</td><td>直列では、とちゅうで電流がふえたりへったりしない。</td></tr>
+<tr><td class="c ng">×</td><td>イ　Bの方が大きい</td><td>Bは短くて通しやすいけれど、Aを通った電流がそのままBを通る。</td></tr>
+<tr class="hit"><td class="c ok">○</td><td><b>ウ　同じである</b></td><td>電流の通り道が<b>1本</b>だけ。AにもBにも同じ大きさの電流が流れる。</td></tr></table>
+<h3 class="sel">選択肢を1つずつ見ると（図2＝並列つなぎ）</h3>
+<table><tr><th style="width:8%"></th><th style="width:30%">選択肢</th><th style="width:62%">なぜ○か・どこがちがうか</th></tr>
+<tr><td class="c ng">×</td><td>ア　Aの方が大きい</td><td>Aは長くて抵抗が大きい。電流は流れにくい。</td></tr>
+<tr class="hit"><td class="c ok">○</td><td><b>イ　Bの方が大きい</b></td><td>通り道が2本に分かれる。<b>短くて抵抗が小さいB</b>の方に、多くの電流が流れる。</td></tr>
+<tr><td class="c ng">×</td><td>ウ　同じである</td><td>同じになるのは、AとBの抵抗が同じときだけ。</td></tr></table>
+<h3>いっしょにおさえる知識：電熱線の長さ・太さと抵抗</h3>
+<table><tr><th style="width:34%">電熱線を…</th><th style="width:28%">抵抗</th><th style="width:38%">同じ電源に1本だけつなぐと</th></tr>
+<tr><td>長さを2倍にする</td><td><b>2倍</b>（長さに比例）</td><td>電流は 1/2</td></tr>
+<tr><td>太さ（断面積）を2倍にする</td><td><b>1/2</b>（断面積に反比例）</td><td>電流は 2倍</td></tr></table>
+<ul class="pt"><li>抵抗の比は「<b>長さ ÷ 断面積</b>」で出せる。</li>
+<li>並列つなぎの電流の比は、<b>抵抗の逆比</b>。抵抗が 2：1 なら、電流は 1：2 だよ。</li></ul>
+<div class="memo"><b class="t">ここに注意</b>　「短い方が流れやすいから、図1もB」と考えやすいよ。先に<b>直列か並列か</b>を見よう。直列なら、電熱線がちがっても電流は同じ。</div>
 </section>
 
-<section class="card">
-  <h2><span class="qid">確認4 (1)</span> ① AとCを並列につないだ回路 <span class="type">資料問題・記号</span></h2>
-  <h3 class="h-hint">👀 まず見るところ</h3>
-  <div class="hint">【まざり型→資料問題】部品は表の「<b>断面積2・長さ10</b>」（C）と回路図の<b>枝分かれ（並列）</b>に丸 → 抵抗を B＞A＞C と1行で書く。並列なら電源の電圧が2本に同じにかかり、抵抗の小さいCに大きな電流が流れる。</div>
-  <h3>📚 前提知識</h3>
-  <ul>
-    <li>電熱線の抵抗は<b>長いほど大きく、太いほど小さい</b>（表紙の図：10cm＜30cm＜60cm）。Aを1とすると B＝2（長さ2倍）、C＝1/2（断面積2倍）。</li>
-    <li>並列つなぎでは、抵抗の小さい方に大きな電流が流れ、発熱量が多い（表紙「異なる抵抗の並列つなぎ」）。</li>
-  </ul>
-  <h3 class="h-read">🔍 こう読み解く</h3>
-  <ol>
-    <li>①は電源から2本に分かれてAとCへ → 並列。</li>
-    <li>並列＝電流で差がつく。抵抗 A＞C なので、電流は C＞A。発熱量＝電流×電流×抵抗で電流が2回効くので、発熱は<b>C</b>が多い。</li>
-  </ol>
-  <div class="ans">答え：C</div>
-  <div class="miss">今回：記録は○（答えらんは紙面に残っていないので答案の文字は読めない）。</div>
+<section class="card sg">
+<h2><span class="qid">確認3 (2)</span> 図1・図2で、AとBの発熱量 <span class="type">記号選択</span></h2>
+<div class="ans">答え：図1 ア　図2 イ</div>
+<h3>図でたしかめよう</h3>
+<div class="kz"><img src="https://komaguchi-wq.github.io/science-daily-check-v2-images-04/kaisetsu/daily-check/630-14/kz_z2_k3_hatsu12.jpg" alt="図1と図2のAとBの発熱量の比を、電流×電流×抵抗で計算して棒グラフにした図"><p class="cap">(1)と同じく、<b>かりに</b>抵抗をA 2・B 1としたときの発熱量の比。(1)の電流の比を使う。</p></div>
+<p class="def"><b>発熱量</b>＝電熱線が出す熱の量。「<b>電流 × 電流 × 抵抗</b>」に比例する。電流が同じなら抵抗が大きいほど多く、抵抗が同じなら電流が大きいほど多いよ。冊子4ページの「発熱量のまとめ」にある式だよ。</p>
+<h3 class="sel">選択肢を1つずつ見ると（図1＝直列つなぎ）</h3>
+<table><tr><th style="width:8%"></th><th style="width:30%">選択肢</th><th style="width:62%">なぜ○か・どこがちがうか</th></tr>
+<tr class="hit"><td class="c ok">○</td><td><b>ア　Aの方が多い</b></td><td>電流は同じ。だから、<b>抵抗が大きい（長い）A</b>の方が発熱量が多い。</td></tr>
+<tr><td class="c ng">×</td><td>イ　Bの方が多い</td><td>Bは抵抗が小さい。同じ電流では、発熱量は少ない。</td></tr>
+<tr><td class="c ng">×</td><td>ウ　同じである</td><td>電流は同じでも、抵抗がちがうので発熱量はちがう。</td></tr></table>
+<h3 class="sel">選択肢を1つずつ見ると（図2＝並列つなぎ）</h3>
+<table><tr><th style="width:8%"></th><th style="width:30%">選択肢</th><th style="width:62%">なぜ○か・どこがちがうか</th></tr>
+<tr><td class="c ng">×</td><td>ア　Aの方が多い</td><td>Aは抵抗が大きく、電流が小さい。発熱量は少ない。</td></tr>
+<tr class="hit"><td class="c ok">○</td><td><b>イ　Bの方が多い</b></td><td><b>抵抗が小さい（短い）B</b>に大きな電流が流れる。電流は2回かけるので、電流が大きい方が勝つ。</td></tr>
+<tr><td class="c ng">×</td><td>ウ　同じである</td><td>電流も抵抗もちがう。かりの数で計算すると 2 と 4 で、同じにならない。</td></tr></table>
+<h3>いっしょにおさえる知識：直列と並列で、発熱量が多いのは逆</h3>
+<table><tr><th style="width:20%"></th><th style="width:40%">直列つなぎ</th><th style="width:40%">並列つなぎ</th></tr>
+<tr><td>電流</td><td>どれも<b>同じ</b></td><td>抵抗が小さい方が大きい（抵抗の逆比）</td></tr>
+<tr><td>発熱量が多いのは</td><td>抵抗が<b>大きい</b>方（長い方・細い方）</td><td>抵抗が<b>小さい</b>方（短い方・太い方）</td></tr>
+<tr><td>発熱量の比</td><td>抵抗の比と同じ</td><td>抵抗の逆比（電流の比と同じ）</td></tr></table>
+<ul class="pt"><li>発熱量は、電流を流した<b>時間</b>にも比例する。2倍の時間流すと、2倍になるよ。</li></ul>
+<div class="memo know"><b class="t">覚え方</b>　「<b>直列は抵抗が大きい方、並列は抵抗が小さい方</b>」。まよったら、電流の比を書いて「電流×電流×抵抗」で計算しよう。</div>
 </section>
 
-<section class="card">
-  <h2><span class="qid">確認4 (2)</span> ② AとCを別々の電源につないだ回路 <span class="type">資料問題・記号</span></h2>
-  <h3 class="h-hint">👀 まず見るところ</h3>
-  <div class="hint">【まざり型→資料問題】部品は回路図の「<b>電源が2つ・回路が別々</b>」に丸 → それぞれの電熱線に同じ電源が1つずつつく形。並列と同じで、抵抗の小さい方（<b>C</b>）に大きな電流が流れる。</div>
-  <h3>📚 前提知識</h3>
-  <ul>
-    <li>別々の回路に同じ電源をつなぐのは、並列つなぎと同じ条件（どちらの電熱線にも<b>同じ電圧</b>がかかる）。</li>
-    <li>同じ電圧なら、電流は抵抗の小さい方が大きい。</li>
-  </ul>
-  <h3 class="h-read">🔍 こう読み解く</h3>
-  <ol>
-    <li>電源がそれぞれ1つ → ①の並列と同じ扱い。</li>
-    <li>抵抗 C＜A → 電流 C＞A → 発熱量は<b>C</b>が多い（解答冊子「それぞれ別の回路のため…C」）。</li>
-  </ol>
-  <div class="ans">答え：C</div>
-  <div class="miss">今回：記録は○（答案の文字は紙面に残っていない）。</div>
+<section class="card sg">
+<h2><span class="qid">確認3 (3)</span> 図3・図4で、CとDに流れる電流 <span class="type">記号選択</span></h2>
+<div class="ans">答え：図3 ウ　図4 ア</div>
+<h3>図でたしかめよう</h3>
+<div class="kz"><img src="https://komaguchi-wq.github.io/science-daily-check-v2-images-04/kaisetsu/daily-check/630-14/kz_z2_k3_denryu34.jpg" alt="図3の直列つなぎと図4の並列つなぎに、電流の大きさを矢印の太さで入れた図"><p class="cap">問題に太さの数字はないので、<b>かりに</b>Cの太さ（断面積）をDの2倍（抵抗をC 1・D 2）として、電流の比を入れた図。電流の向きも、かりに左から右にしてあるよ。</p></div>
+<p>電熱線は、<b>太いほど</b>抵抗が小さい。道はばが広いと、たくさん通れるのと同じだよ。だから、太いCの方が電流を通しやすい。</p>
+<h3 class="sel">選択肢を1つずつ見ると（図3＝直列つなぎ）</h3>
+<table><tr><th style="width:8%"></th><th style="width:30%">選択肢</th><th style="width:62%">なぜ○か・どこがちがうか</th></tr>
+<tr><td class="c ng">×</td><td>ア　Cの方が大きい</td><td>Cは太くて通しやすいけれど、通り道は1本。Cだけ多く流れることはない。</td></tr>
+<tr><td class="c ng">×</td><td>イ　Dの方が大きい</td><td>細いDは通しにくい。それでも、Cと同じ電流が流れる。</td></tr>
+<tr class="hit"><td class="c ok">○</td><td><b>ウ　同じである</b></td><td>直列つなぎ。<b>通り道が1本</b>なので、CにもDにも同じ電流が流れる。</td></tr></table>
+<h3 class="sel">選択肢を1つずつ見ると（図4＝並列つなぎ）</h3>
+<table><tr><th style="width:8%"></th><th style="width:30%">選択肢</th><th style="width:62%">なぜ○か・どこがちがうか</th></tr>
+<tr class="hit"><td class="c ok">○</td><td><b>ア　Cの方が大きい</b></td><td>通り道が2本に分かれる。<b>太くて抵抗が小さいC</b>の方に、多くの電流が流れる。</td></tr>
+<tr><td class="c ng">×</td><td>イ　Dの方が大きい</td><td>Dは細くて抵抗が大きい。電流は流れにくい。</td></tr>
+<tr><td class="c ng">×</td><td>ウ　同じである</td><td>同じになるのは、CとDの抵抗が同じときだけ。</td></tr></table>
+<h3>いっしょにおさえる知識：電熱線（ニクロム線）</h3>
+<ul class="pt"><li>電熱線には、<b>ニクロム線</b>がよく使われる。ニッケルとクロムをまぜた金属で、銅より抵抗がずっと大きく、熱に強いよ。</li>
+<li>電熱線は、電気を<b>熱</b>に変える。電気ストーブ・トースター・ドライヤー・アイロンなどに使われている。</li>
+<li>同じ長さ・同じ太さでも、<b>材質</b>がちがうと抵抗はちがう。くらべるときは、材質をそろえる。</li></ul>
+<div class="memo"><b class="t">ここに注意</b>　(1)の「長い・短い」が、ここでは「太い・細い」に変わっただけだよ。抵抗が大きいのは<b>長い方</b>と<b>細い方</b>。図に「大」「小」と書きこんでから考えよう。</div>
 </section>
 
-<section class="card">
-  <h2><span class="qid">確認4 (3)</span> ③ AとCを直列につないだ回路 <span class="type">資料問題・記号</span></h2>
-  <h3 class="h-hint">👀 まず見るところ</h3>
-  <div class="hint">【まざり型→資料問題】部品は回路図の「<b>1本道（直列）</b>」に丸 → 直列は2本に<b>同じ電流</b>が流れるので、電流では差がつかない。差がつくのは抵抗だけ。抵抗の大きいA（B＞A＞C の1行）が発熱多。</div>
-  <h3>📚 前提知識</h3>
-  <ul>
-    <li>直列つなぎでは、どの電熱線にも同じ電流が流れる。だから発熱量＝電流×電流×抵抗のうち、<b>抵抗の大きい方</b>が多い（表紙「異なる抵抗の直列つなぎ」）。</li>
-  </ul>
-  <h3 class="h-read">🔍 こう読み解く</h3>
-  <ol>
-    <li>③は枝分かれがなく、電源→A→C→電源の1本道 → 直列。</li>
-    <li>電流は同じ → 抵抗 A（1）＞C（1/2）→ 発熱量は<b>A</b>が多い。</li>
-  </ol>
-  <div class="ans">答え：A</div>
-  <div class="miss">今回：記録は○（答案の文字は紙面に残っていない）。</div>
+<section class="card sg">
+<h2><span class="qid">確認3 (4)</span> 図3・図4で、CとDの発熱量 <span class="type">記号選択</span></h2>
+<div class="ans">答え：図3 イ　図4 ア</div>
+<h3>図でたしかめよう</h3>
+<div class="kz"><img src="https://komaguchi-wq.github.io/science-daily-check-v2-images-04/kaisetsu/daily-check/630-14/kz_z2_k3_hatsu34.jpg" alt="図3と図4のCとDの発熱量の比を、電流×電流×抵抗で計算して棒グラフにした図"><p class="cap">(3)と同じく、<b>かりに</b>抵抗をC 1・D 2としたときの発熱量の比。(3)の電流の比を使う。</p></div>
+<h3 class="sel">選択肢を1つずつ見ると（図3＝直列つなぎ）</h3>
+<table><tr><th style="width:8%"></th><th style="width:30%">選択肢</th><th style="width:62%">なぜ○か・どこがちがうか</th></tr>
+<tr><td class="c ng">×</td><td>ア　Cの方が多い</td><td>Cは太くて抵抗が小さい。同じ電流では、発熱量は少ない。</td></tr>
+<tr class="hit"><td class="c ok">○</td><td><b>イ　Dの方が多い</b></td><td>電流は同じ。だから、<b>抵抗が大きい（細い）D</b>の方が発熱量が多い。</td></tr>
+<tr><td class="c ng">×</td><td>ウ　同じである</td><td>電流は同じでも、抵抗がちがうので発熱量はちがう。</td></tr></table>
+<h3 class="sel">選択肢を1つずつ見ると（図4＝並列つなぎ）</h3>
+<table><tr><th style="width:8%"></th><th style="width:30%">選択肢</th><th style="width:62%">なぜ○か・どこがちがうか</th></tr>
+<tr class="hit"><td class="c ok">○</td><td><b>ア　Cの方が多い</b></td><td><b>抵抗が小さい（太い）C</b>に大きな電流が流れるので、発熱量が多い。</td></tr>
+<tr><td class="c ng">×</td><td>イ　Dの方が多い</td><td>Dは抵抗が大きく、電流が小さい。発熱量は少ない。</td></tr>
+<tr><td class="c ng">×</td><td>ウ　同じである</td><td>かりの数で計算すると 4 と 2 で、同じにならない。</td></tr></table>
+<h3>いっしょにおさえる知識：電熱線を2本つなぐと、電池から流れ出る電流は</h3>
+<table><tr><th style="width:30%">同じ電熱線を</th><th style="width:35%">電池から流れ出る電流</th><th style="width:35%">1本あたりの発熱量</th></tr>
+<tr><td>1本だけつなぐ</td><td>1（もとにする）</td><td>1（もとにする）</td></tr>
+<tr><td>2本を<b>直列</b>につなぐ</td><td>1/2（全体の抵抗が2倍）</td><td>1本のときより<b>少ない</b></td></tr>
+<tr><td>2本を<b>並列</b>につなぐ</td><td>2（1本ずつに1が流れる）</td><td>1本のときと<b>同じ</b></td></tr></table>
+<ul class="pt"><li>直列につなぐと、全体の抵抗は<b>たし算</b>になる。全体の電流は小さくなるよ。</li>
+<li>並列につなぐと、電池から多くの電流が流れ出る。電池は早くへる。</li></ul>
+<div class="memo"><b class="t">ここに注意</b>　(3)で「電流が大きい方」を選んだあと、(4)も同じ記号にしやすいよ。図3は電流が同じなので、発熱量は<b>抵抗でくらべる</b>。答えはDだね。</div>
 </section>
 
-<section class="card">
-  <h2><span class="qid">確認4 (4)</span> ④ AとBを並列につないだ回路 <span class="type">資料問題・記号</span></h2>
-  <h3 class="h-hint">👀 まず見るところ</h3>
-  <div class="hint">【まざり型→資料問題】部品は表の「<b>長さ20</b>」（B＝Aの2倍の抵抗）と回路図の<b>枝分かれ（並列）</b>に丸 → 並列は抵抗の小さい方に大きな電流。③で「抵抗の大きい方」を選んだ直後なので、つなぎ方が変わったことに丸をつけてから決める。</div>
-  <h3>📚 前提知識</h3>
-  <ul>
-    <li>B は A と同じ太さで長さが2倍 → 抵抗は<b>2倍</b>。</li>
-    <li>並列では、抵抗の小さい方に大きな電流が流れ発熱量が多い。直列と<b>逆</b>になるので、「直列＝抵抗大が多い／並列＝抵抗小が多い」をセットで持つ。</li>
-  </ul>
-  <h3 class="h-read">🔍 こう読み解く</h3>
-  <ol>
-    <li>④は電源から出た線が2本に分かれてAとBへ → 並列（枝分かれの点が2つある）。</li>
-    <li>並列＝電圧が同じ → 電流は抵抗の小さい<b>A</b>が2倍 → 発熱量＝電流×電流×抵抗で A が多い。</li>
-  </ol>
-  <div class="ans">答え：A</div>
-  <div class="miss">今回：記録は×（答えらんは紙面に残っていないので、答案の文字は読めない）。並列なのにBを選んだのなら知識＝直列の「抵抗の大きい方」を並列にも使った取りちがえ。紙面には④の回路に電流の道をなぞった書きこみと「電²抵¹」のメモがあるので、次は枝分かれに丸→「並列は抵抗小」の順で決める。</div>
+<section class="card sg">
+<h2><span class="qid">確認4 (1)</span> ①で、水温上昇が大きいのはAかCか <span class="type">記号選択</span></h2>
+<div class="ans">答え：C</div>
+<h3>図でたしかめよう</h3>
+<div class="kzrow"><div class="kz w50"><img src="https://komaguchi-wq.github.io/science-daily-check-v2-images-04/kaisetsu/daily-check/630-14/kz_z2_k4_teikou.jpg" alt="表の電熱線A・B・Cを長さと太さの比のとおりにかき、抵抗の比を2・4・1と出した図"></div>
+<div class="kz w50"><img src="https://komaguchi-wq.github.io/science-daily-check-v2-images-04/kaisetsu/daily-check/630-14/kz_z2_k4_1.jpg" alt="①の回路。AとCが並列につながり、Cに大きな電流が流れることを矢印の太さで表した図"></div></div>
+<p class="cap">左＝表から出した抵抗の比（確認4の全部の問で使う）。右＝①の回路に、電流と発熱量の比を入れたもの。電池は、長い線の方が＋極だよ。</p>
+<h3 class="sel">考え方の順</h3>
+<ol class="st"><li>抵抗の比を出す。<span class="eq">A 10÷1＝10　B 20÷1＝20　C 10÷2＝5　→　A：B：C ＝ 2：4：1</span></li>
+<li>つなぎ方を見る。左の黒い点で道が2本に分かれ、右の黒い点でまた1本になる。AとCは<b>並列</b>。</li>
+<li>並列の電流は抵抗の逆比。<span class="eq">A：C ＝ 1：2</span></li>
+<li>発熱量（電流×電流×抵抗）の比を出す。<span class="eq">A 1×1×2＝2　C 2×2×1＝4</span>　発熱量が多いのは<b>C</b>。</li>
+<li>水の量は同じなので、発熱量が多いCの方が、水温上昇が大きい。</li></ol>
+<h3>いっしょにおさえる知識：水温上昇を決めるもの</h3>
+<ul class="pt"><li>水温上昇は、電熱線の<b>発熱量に比例</b>する。発熱量が2倍なら、上がる温度も2倍。</li>
+<li>水温上昇は、電流を流した<b>時間に比例</b>する。</li>
+<li>水温上昇は、<b>水の量に反比例</b>する。水が2倍あると、上がる温度は半分になるよ。</li></ul>
+<div class="memo"><b class="t">ここに注意</b>　抵抗は「長さ÷断面積」。Cは断面積が2mm²で太いから、Aの半分だよ。断面積を<b>かけて</b>しまうと、大小が逆になる。</div>
 </section>
 
-<section class="card">
-  <h2><span class="qid">確認4 (5)</span> ⑤ AとBを直列につないだ回路 <span class="type">資料問題・記号</span></h2>
-  <h3 class="h-hint">👀 まず見るところ</h3>
-  <div class="hint">【まざり型→資料問題】部品は回路図の「<b>1本道（直列）</b>」と表の「<b>長さ20</b>」（B）に丸 → 直列は同じ電流なので、抵抗の大きい<b>B</b>が発熱多。④と電熱線は同じで、つなぎ方だけ変わっている。</div>
-  <h3>📚 前提知識</h3>
-  <ul>
-    <li>直列つなぎは同じ電流 → 抵抗の大きい方が発熱量が多い。Bの抵抗はAの2倍。</li>
-  </ul>
-  <h3 class="h-read">🔍 こう読み解く</h3>
-  <ol>
-    <li>⑤は枝分かれがない1本道 → 直列。</li>
-    <li>電流は同じ → 抵抗 B（2）＞A（1）→ 発熱量は<b>B</b>が多い。④と答えが入れかわるのが正しい。</li>
-  </ol>
-  <div class="ans">答え：B</div>
-  <div class="miss">今回：記録は○（答案の文字は紙面に残っていない）。</div>
+<section class="card sg">
+<h2><span class="qid">確認4 (2)</span> ②で、水温上昇が大きいのはAかCか <span class="type">記号選択</span></h2>
+<div class="ans">答え：C</div>
+<h3>図でたしかめよう</h3>
+<div class="kzrow"><div class="kz w50"><img src="https://komaguchi-wq.github.io/science-daily-check-v2-images-04/kaisetsu/daily-check/630-14/kz_z2_k4_2.jpg" alt="②の回路。AとCが別々の電池に1本ずつつながり、Cに大きな電流が流れることを表した図"><p class="cap">②の回路。数字は比。</p></div>
+<div class="kt"><ol class="st"><li>②は、AとCが<b>別々の回路</b>。それぞれ、電池1個に電熱線1本をつないでいる。</li>
+<li>問題文に電池の説明はない。同じ記号で1個ずつなので、<b>同じ電池</b>と考えるよ。</li>
+<li>同じ電池なら、抵抗が小さいほど電流は大きい。抵抗は A 2・C 1 なので、電流は <span class="eq">A：C ＝ 1：2</span></li>
+<li>発熱量（電流×電流×抵抗）の比を出す。<span class="eq">A 1×1×2＝2　C 2×2×1＝4</span></li>
+<li>発熱量が多い<b>C</b>の方が、水温上昇が大きい。</li></ol></div></div>
+<h3>いっしょにおさえる知識：並列つなぎは「1本ずつつないだ」のと同じ</h3>
+<ul class="pt"><li>①の並列つなぎでも、AとCは、それぞれ電池に<b>直接</b>つながっている。だから、②のように1本ずつつないだときと、同じ電流が流れるよ。</li>
+<li>①と②は、答えも発熱量の比も同じになる。</li>
+<li>ちがうのは電池。①は1個の電池から2本分の電流が流れ出るので、②の電池より早くへる。</li></ul>
+<div class="memo know"><b class="t">覚え方</b>　同じ電池に1本だけつなぐとき、発熱量が多いのは<b>抵抗が小さい</b>電熱線（短い・太い）。電流がたくさん流れるからだよ。</div>
 </section>
 
-<section class="card card-summary">
-  <h2><span class="qid">確認4</span> まとめ <span class="type">4/5 正解（記録）</span></h2>
-  <ul>
-    <li>手順は2つだけ：表から<b>B＞A＞C</b>を1行で書く／回路図で<b>枝分かれがあるか</b>（並列）ないか（直列）に丸。</li>
-    <li>直列＝同じ電流 → 抵抗の<b>大きい</b>方（③⑤）。並列・別々＝同じ電圧 → 抵抗の<b>小さい</b>方（①②④）。④だけ落としたので、この「逆になる」組をセットで言えるようにする。</li>
-    <li>理由は紙面の「電²抵¹」：発熱量＝電流×電流×抵抗。電流が2回かかるから、電流に差がつく並列では抵抗の小さい方が勝つ。</li>
-  </ul>
+<section class="card sg">
+<h2><span class="qid">確認4 (3)</span> ③で、水温上昇が大きいのはAかCか <span class="type">記号選択</span></h2>
+<div class="ans">答え：A</div>
+<h3>図でたしかめよう</h3>
+<div class="kzrow"><div class="kz w50"><img src="https://komaguchi-wq.github.io/science-daily-check-v2-images-04/kaisetsu/daily-check/630-14/kz_z2_k4_3.jpg" alt="③の回路。AとCが直列につながり、同じ電流が流れることを矢印で表した図"><p class="cap">③の回路。数字は比。</p></div>
+<div class="kt"><ol class="st"><li>導線をたどる。電池 → A → C → 電池 と、<b>1本道</b>。AとCは<b>直列</b>だよ。</li>
+<li>直列なので、電流は同じ。<span class="eq">A：C ＝ 1：1</span></li>
+<li>発熱量（電流×電流×抵抗）の比を出す。<span class="eq">A 1×1×2＝2　C 1×1×1＝1</span></li>
+<li>抵抗が大きい<b>A</b>の方が発熱量が多く、水温上昇が大きい。</li></ol></div></div>
+<h3>いっしょにおさえる知識：同じA・Cでも、つなぎ方で答えが逆になる</h3>
+<table><tr><th style="width:16%">回路</th><th style="width:26%">つなぎ方</th><th style="width:26%">電流（A：C）</th><th style="width:32%">発熱量が多いのは</th></tr>
+<tr><td>①</td><td>並列</td><td>1：2</td><td>C（抵抗が小さい方）</td></tr>
+<tr><td>②</td><td>別々の回路</td><td>1：2</td><td>C（抵抗が小さい方）</td></tr>
+<tr class="hit"><td><b>③</b></td><td><b>直列</b></td><td>1：1</td><td><b>A</b>（抵抗が大きい方）</td></tr></table>
+<ul class="pt"><li>直列につなぐと、全体の抵抗は 2＋1＝3 になる。1本だけつないだときより、電流は小さくなるよ。</li></ul>
+<div class="memo"><b class="t">ここに注意</b>　②と③は、ビーカーが2つならんでいて形がにている。<b>電池のつながり方</b>を見よう。②は、AにもCにも自分だけの電池がある。③は、1個の電池からA・Cを順に通る1本道だよ。</div>
+</section>
+
+<section class="card sg">
+<h2><span class="qid">確認4 (4)</span> ④で、水温上昇が大きいのはAかBか <span class="type">記号選択</span></h2>
+<div class="ans">答え：A</div>
+<h3>図でたしかめよう</h3>
+<div class="kzrow"><div class="kz w50"><img src="https://komaguchi-wq.github.io/science-daily-check-v2-images-04/kaisetsu/daily-check/630-14/kz_z2_k4_4.jpg" alt="④の回路。導線が1か所またいでいるが、AとBは並列につながっていることを矢印で表した図"><p class="cap">④の回路。赤い矢印＝Aを通る電流、青い矢印＝Bを通る電流。</p></div>
+<div class="kt"><ol class="st"><li>導線をたどる。左の黒い点で道が分かれ、1本はそのまま下のAへ、もう1本は右のBへ行く。</li>
+<li>AとBを出た導線は、右の黒い点でまた1本になる。だから、AとBは<b>並列</b>。</li>
+<li>抵抗は A 2・B 4。電流は逆比で <span class="eq">A：B ＝ 2：1</span></li>
+<li>発熱量（電流×電流×抵抗）の比を出す。<span class="eq">A 2×2×2＝8　B 1×1×4＝4</span></li>
+<li>抵抗が小さい<b>A</b>の方が発熱量が多く、水温上昇が大きい。</li></ol></div></div>
+<h3>いっしょにおさえる知識：回路図の読み方</h3>
+<ul class="pt"><li><b>黒い点（●）</b>は、導線がつながっている所。ここで電流が分かれたり、集まったりする。</li>
+<li>導線が<b>半円でまたいでいる</b>所は、つながっていない。電流はそのまま、まっすぐ進むよ。</li>
+<li>電池の＋極から指でたどって、とちゅうで<b>道が分かれれば並列</b>、分かれなければ直列。</li></ul>
+<div class="memo"><b class="t">ここに注意</b>　④は⑤と同じ「AとB」で、ビーカーのならび方も同じ。導線の形だけで決めず、黒い点が2つあるかをたしかめよう。</div>
+</section>
+
+<section class="card sg">
+<h2><span class="qid">確認4 (5)</span> ⑤で、水温上昇が大きいのはAかBか <span class="type">記号選択</span></h2>
+<div class="ans">答え：B</div>
+<h3>図でたしかめよう</h3>
+<div class="kzrow"><div class="kz w50"><img src="https://komaguchi-wq.github.io/science-daily-check-v2-images-04/kaisetsu/daily-check/630-14/kz_z2_k4_5.jpg" alt="⑤の回路。AとBが直列につながり、同じ電流が流れることを矢印で表した図"><p class="cap">⑤の回路。数字は比。</p></div>
+<div class="kt"><ol class="st"><li>導線をたどる。電池 → A → B → 電池 と1本道。AとBは<b>直列</b>。</li>
+<li>直列なので、電流は同じ。<span class="eq">A：B ＝ 1：1</span></li>
+<li>発熱量（電流×電流×抵抗）の比を出す。<span class="eq">A 1×1×2＝2　B 1×1×4＝4</span></li>
+<li>抵抗が大きい<b>B</b>（Aと同じ太さで、長さが2倍）の方が発熱量が多く、水温上昇が大きい。</li></ol></div></div>
+<h3>いっしょにおさえる知識：①〜⑤をまとめると</h3>
+<table><tr><th style="width:12%">回路</th><th style="width:22%">電熱線（抵抗）</th><th style="width:22%">つなぎ方</th><th style="width:44%">水温上昇が大きいのは</th></tr>
+<tr><td>①</td><td>A（2）・C（1）</td><td>並列</td><td>抵抗が小さい <b>C</b></td></tr>
+<tr><td>②</td><td>A（2）・C（1）</td><td>別々の回路</td><td>抵抗が小さい <b>C</b></td></tr>
+<tr><td>③</td><td>A（2）・C（1）</td><td>直列</td><td>抵抗が大きい <b>A</b></td></tr>
+<tr><td>④</td><td>A（2）・B（4）</td><td>並列</td><td>抵抗が小さい <b>A</b></td></tr>
+<tr class="hit"><td><b>⑤</b></td><td>A（2）・B（4）</td><td><b>直列</b></td><td>抵抗が大きい <b>B</b></td></tr></table>
+<ul class="pt"><li>手順はいつも同じ。<b>抵抗の比 → つなぎ方 → 電流の比 → 発熱量</b> の順に考えよう。</li></ul>
+<div class="memo know"><b class="t">覚え方</b>　直列は「抵抗が大きい方」、並列と別々の回路は「抵抗が小さい方」。Aは、相手がCなら大きい方、相手がBなら小さい方になるよ。</div>
+</section>
+
+<section class="card sg">
+<h2><span class="qid">確認5 (1)</span> ①〜⑤で、電流が最も大きい電熱線 <span class="type">記号選択</span></h2>
+<div class="ans">答え：① ×　② A　③ ×　④ F　⑤ F</div>
+<h3>図でたしかめよう</h3>
+<div class="kz"><img src="https://komaguchi-wq.github.io/science-daily-check-v2-images-04/kaisetsu/daily-check/630-14/kz_z2_k5_denryu.jpg" alt="①から⑤の回路に、A〜Fの抵抗の比と電流の比を書き入れた図。電流が最も大きい電熱線を赤でかいてある"><p class="cap">①〜⑤の回路に、抵抗の比と電流の比を入れたもの。赤＝その回路で電流がいちばん大きい電熱線。</p></div>
+<h3>わかっていること：A〜Fの抵抗の比（長さ ÷ 断面積）</h3>
+<table><tr><th style="width:12%"></th><th style="width:18%">長さ</th><th style="width:18%">断面積</th><th style="width:30%">長さの比 ÷ 断面積の比</th><th style="width:22%">抵抗の比</th></tr>
+<tr><td>A</td><td>20cm</td><td>3mm²</td><td>2÷3＝2/3</td><td><b>4</b></td></tr>
+<tr><td>B</td><td>20cm</td><td>2mm²</td><td>2÷2＝1</td><td><b>6</b></td></tr>
+<tr><td>C</td><td>20cm</td><td>1mm²</td><td>2÷1＝2</td><td><b>12</b></td></tr>
+<tr><td>D</td><td>30cm</td><td>2mm²</td><td>3÷2＝3/2</td><td><b>9</b></td></tr>
+<tr><td>E</td><td>20cm</td><td>2mm²</td><td>2÷2＝1</td><td><b>6</b></td></tr>
+<tr><td>F</td><td>10cm</td><td>2mm²</td><td>1÷2＝1/2</td><td><b>3</b></td></tr></table>
+<p>分数のままではくらべにくいね。全部を6倍して、整数の比にしてあるよ。</p>
+<h3 class="sel">回路を1つずつ見ると</h3>
+<table><tr><th style="width:10%">回路</th><th style="width:20%">つなぎ方</th><th style="width:16%">答え</th><th style="width:54%">理由</th></tr>
+<tr><td>①</td><td>A・B・C 直列</td><td><b>×</b></td><td>通り道が1本。3つとも同じ電流が流れる。</td></tr>
+<tr><td>②</td><td>A・B・C 並列</td><td><b>A</b></td><td>抵抗がいちばん小さいA（4）に、いちばん多く流れる。電流の比は 3：2：1。</td></tr>
+<tr><td>③</td><td>D・E・F 直列</td><td><b>×</b></td><td>通り道が1本。3つとも同じ電流が流れる。</td></tr>
+<tr><td>④</td><td>D・E・F 並列</td><td><b>F</b></td><td>抵抗がいちばん小さいF（3）に、いちばん多く流れる。電流の比は 2：3：6。</td></tr>
+<tr><td>⑤</td><td>A〜F 6本とも並列</td><td><b>F</b></td><td>6本の中で抵抗がいちばん小さいのはF（3）。A（4）より小さい。</td></tr></table>
+<h3>いっしょにおさえる知識：逆比の出し方</h3>
+<ul class="pt"><li>逆比は「<b>1÷その数</b>」の比。抵抗が 4：6：12 なら、電流は 1/4：1/6：1/12。全部を12倍して <b>3：2：1</b>。</li>
+<li>2つだけなら、数を入れかえればよい。2：1 の逆比は 1：2。<b>3つ以上は入れかえではだめ</b>だよ。</li>
+<li>「電流が最も大きいのはどれか」だけなら、比を出さなくてもよい。並列では、<b>抵抗がいちばん小さい電熱線</b>をさがそう。</li></ul>
+<div class="memo"><b class="t">ここに注意</b>　問題文に「すべてが同じであれば×」とあるね。直列の①・③は、記号でなく<b>×</b>を書く。⑤は、②の答えのAでなく、6本全部の中でくらべてFだよ。</div>
+</section>
+
+<section class="card sg">
+<h2><span class="qid">確認5 (2)</span> ①〜⑤で、発熱量が最も多い電熱線 <span class="type">記号選択</span></h2>
+<div class="ans">答え：① C　② A　③ D　④ F　⑤ F</div>
+<h3>図でたしかめよう</h3>
+<div class="kz"><img src="https://komaguchi-wq.github.io/science-daily-check-v2-images-04/kaisetsu/daily-check/630-14/kz_z2_k5_hatsunetsu.jpg" alt="①から⑤の回路ごとに、それぞれの電熱線の発熱量の比を棒グラフにした図。最も多い電熱線が赤い"><p class="cap">回路ごとの発熱量の比。(1)の抵抗の比（A 4・B 6・C 12・D 9・E 6・F 3）と電流の比から計算した。</p></div>
+<h3 class="sel">回路を1つずつ見ると</h3>
+<table><tr><th style="width:10%">回路</th><th style="width:20%">つなぎ方</th><th style="width:16%">答え</th><th style="width:54%">理由</th></tr>
+<tr><td>①</td><td>A・B・C 直列</td><td><b>C</b></td><td>電流は同じ。抵抗がいちばん<b>大きい</b>C（12）の発熱量が多い。</td></tr>
+<tr><td>②</td><td>A・B・C 並列</td><td><b>A</b></td><td>抵抗がいちばん<b>小さい</b>A（4）に大きな電流が流れ、発熱量が多い。</td></tr>
+<tr><td>③</td><td>D・E・F 直列</td><td><b>D</b></td><td>電流は同じ。抵抗がいちばん<b>大きい</b>D（9）の発熱量が多い。</td></tr>
+<tr><td>④</td><td>D・E・F 並列</td><td><b>F</b></td><td>抵抗がいちばん<b>小さい</b>F（3）に大きな電流が流れ、発熱量が多い。</td></tr>
+<tr><td>⑤</td><td>A〜F 6本とも並列</td><td><b>F</b></td><td>6本の中で抵抗がいちばん<b>小さい</b>F（3）の発熱量が多い。</td></tr></table>
+<p class="def"><b>確かめ</b>＝②を「電流×電流×抵抗」で計算する。<span class="eq">A 3×3×4＝36　B 2×2×6＝24　C 1×1×12＝12</span>　比は 3：2：1 で、Aがいちばん多い。</p>
+<h3>いっしょにおさえる知識：発熱量の比は、すぐに出せる</h3>
+<table><tr><th style="width:22%"></th><th style="width:39%">直列つなぎ</th><th style="width:39%">並列つなぎ</th></tr>
+<tr><td>発熱量の比</td><td><b>抵抗の比</b>と同じ</td><td><b>抵抗の逆比</b>（電流の比）と同じ</td></tr>
+<tr><td>例</td><td>①　A：B：C ＝ 4：6：12 ＝ 2：3：6</td><td>②　A：B：C ＝ 3：2：1</td></tr></table>
+<ul class="pt"><li>(1)が×の回路（直列）でも、(2)には答えがある。電流が同じでも、抵抗がちがえば発熱量はちがうからだよ。</li>
+<li>並列の回路では、(1)と(2)の答えは同じになる。電流がいちばん大きい電熱線が、いちばん発熱する。</li></ul>
+<div class="memo"><b class="t">ここに注意</b>　①でA、③でFと答えやすいよ。直列では、太くて短い（抵抗が小さい）電熱線ほど発熱量は<b>少ない</b>。直列は抵抗が大きい方、と先に決めよう。</div>
+</section>
+</div>
+<div class="daimon" id="確認6-8"><h1 class="dtitle">630-14 確認6〜8（抵抗と発熱量・ニクロム線の長さや断面積と電流・水の上昇温度）</h1>
+<section class="card sg">
+<h2><span class="qid">確認6 (1)</span> 長さが長くなると抵抗は？ <span class="type">語句</span></h2>
+<div class="ans">答え：大きくなる</div>
+<h3>図でたしかめよう</h3>
+<div class="kzrow"><div class="kz w50"><img src="https://komaguchi-wq.github.io/science-daily-check-v2-images-04/kaisetsu/daily-check/630-14/kz_z3_k6_nagasa.jpg" alt="同じ太さで長さが2cmと8cmのニクロム線をならべ、長さが4倍だと抵抗も4倍になることを表した図"></div>
+<div class="kt"><p class="def"><b>抵抗</b>＝電流の通しにくさ。抵抗が大きいほど、電流は流れにくい。</p>
+<ul class="pt"><li>ニクロム線は、電流にとって「通りにくい道」。</li>
+<li>道が<b>長い</b>ほど、通りぬけるのが大変になる。だから抵抗は<b>大きくなる</b>。</li>
+<li>長さが2倍・3倍になると、抵抗も2倍・3倍。<b>比例</b>だよ。</li></ul></div></div>
+<h3>いっしょにおさえる知識：長さと抵抗・電流</h3>
+<table><tr><th style="width:28%">ニクロム線の長さ</th><th style="width:24%">1倍</th><th style="width:24%">2倍</th><th style="width:24%">3倍</th></tr>
+<tr class="hit"><td><b>抵抗</b>（長さに比例）</td><td>1</td><td>2</td><td>3</td></tr>
+<tr><td>電流（長さに反比例）</td><td>1</td><td>1/2</td><td>1/3</td></tr></table>
+<ul class="pt"><li>電池が同じなら、抵抗が2倍になると電流は半分。<b>抵抗と電流は反比例</b>だよ。</li>
+<li>だから「長さと抵抗は比例」「長さと電流は反比例」。この2つはセットで覚えよう。</li></ul>
+<div class="memo"><b class="t">ここに注意</b>　聞かれているのは「抵抗」。電流のほうを答えて「小さくなる」としないこと。問題文の最後の言葉に線を引こう。</div>
+</section>
+
+<section class="card sg">
+<h2><span class="qid">確認6 (2)</span> 太さが太くなると抵抗は？ <span class="type">語句</span></h2>
+<div class="ans">答え：小さくなる</div>
+<h3>図でたしかめよう</h3>
+<div class="kzrow"><div class="kz w50"><img src="https://komaguchi-wq.github.io/science-daily-check-v2-images-04/kaisetsu/daily-check/630-14/kz_z3_k6_futosa.jpg" alt="同じ長さで細いニクロム線と太いニクロム線をならべ、断面積が2倍だと抵抗が半分になることを表した図"></div>
+<div class="kt"><ul class="pt"><li>太い線は、電流の通る道の<b>はばが広い</b>。</li>
+<li>広い道は通りやすい。だから抵抗は<b>小さくなる</b>。</li>
+<li>太さは、切り口の面積（<b>断面積</b>）でくらべる。断面積が2倍・3倍になると、抵抗は 1/2・1/3。<b>反比例</b>だよ。</li></ul></div></div>
+<h3>いっしょにおさえる知識：断面積と抵抗・電流</h3>
+<table><tr><th style="width:28%">ニクロム線の断面積</th><th style="width:24%">1倍</th><th style="width:24%">2倍</th><th style="width:24%">3倍</th></tr>
+<tr class="hit"><td><b>抵抗</b>（断面積に反比例）</td><td>1</td><td>1/2</td><td>1/3</td></tr>
+<tr><td>電流（断面積に比例）</td><td>1</td><td>2</td><td>3</td></tr></table>
+<ul class="pt"><li>同じ線を2本<b>ならべて（並列に）</b>つなぐと、断面積が2倍の線1本と同じはたらきをする。</li>
+<li>ニクロム線は、銅の導線よりずっと抵抗が大きい。1本道につないで同じ電流が流れると、導線よりずっと多くの熱が出るよ。</li></ul>
+<div class="memo know"><b class="t">覚え方</b>　「長いと通りにくい、太いと通りやすい」。ろうかにたとえると、長いろうかは通りぬけるのが大変。広いろうかは一度にたくさん通れるね。</div>
+</section>
+
+<section class="card sg">
+<h2><span class="qid">確認6 (3)</span> 図1（直列）で発熱量が多いのは？ <span class="type">記号選択</span></h2>
+<div class="ans">答え：A</div>
+<h3>図でたしかめよう</h3>
+<div class="kz"><img src="https://komaguchi-wq.github.io/science-daily-check-v2-images-04/kaisetsu/daily-check/630-14/kz_z3_k6_zu1.jpg" alt="図1の直列回路。AとBに同じ大きさの電流が流れ、抵抗の比が4対1なので発熱量の比も4対1になることを表した図"><p class="cap">赤い矢印が電流。電池の記号は、長い線のほうが＋極だよ。</p></div>
+<h3 class="sel">考え方の順</h3>
+<ol class="st"><li>つなぎ方を見る。図1は1本道＝<b>直列</b>。A にも B にも<b>同じ大きさの電流</b>が流れる。</li>
+<li>抵抗をくらべる。同じ太さなので、長さの比と同じ。<span class="eq">A：B ＝ 8cm：2cm ＝ 4：1</span></li>
+<li>電流が同じなら、<b>抵抗が大きいほうが、発熱量が多い</b>。だから <b>A</b>。</li></ol>
+<h3>いっしょにおさえる知識：直列つなぎのきまり</h3>
+<ul class="pt"><li>電流は、どこでも同じ大きさ。</li>
+<li>全体の抵抗は<b>足し算</b>。図1は 8cm ＋ 2cm ＝ 10cm のニクロム線1本と同じ。</li>
+<li>電池の電圧は、抵抗の比に分かれてかかる。図1なら A に 4、B に 1 の割合。</li>
+<li>発熱量は「<b>電流 × 電流 × 抵抗</b>」に比例する（確認3と同じ式）。電流をどちらも 1 とすると、A は 1×1×4＝4、B は 1×1×1＝1。発熱量の比は、<b>抵抗の比と同じ</b> 4：1 になる。</li></ul>
+<div class="memo"><b class="t">ここに注意</b>　「短い線のほうが電流がよく流れるから、熱もよく出る」と考えると B を選んでしまう。それは、1本ずつ別々に電池につないだときの話。直列では電流が同じなので、長いほうが勝つよ。</div>
+</section>
+
+<section class="card sg">
+<h2><span class="qid">確認6 (4)</span> 図2（並列）で発熱量が多いのは？ <span class="type">記号選択</span></h2>
+<div class="ans">答え：B</div>
+<h3>図でたしかめよう</h3>
+<div class="kz"><img src="https://komaguchi-wq.github.io/science-daily-check-v2-images-04/kaisetsu/daily-check/630-14/kz_z3_k6_zu2.jpg" alt="図2の並列回路。Aには電流1、Bには電流4が流れ、発熱量の比が1対4になることを表した図"><p class="cap">矢印の太さが、電流の大きさ。</p></div>
+<h3 class="sel">考え方の順</h3>
+<ol class="st"><li>つなぎ方を見る。図2は道が2本に分かれる＝<b>並列</b>。A にも B にも、電池の<b>同じ電圧</b>がかかる。</li>
+<li>電流をくらべる。電流は抵抗に反比例。抵抗は A：B ＝ 4：1 だから、<span class="eq">電流は A：B ＝ 1：4</span></li>
+<li>並列では、<b>抵抗が小さくて大きな電流が流れるほうが、発熱量が多い</b>。だから <b>B</b>。</li></ol>
+<h3>いっしょにおさえる知識：直列と並列で、発熱は逆になる</h3>
+<table><tr><th style="width:24%"></th><th style="width:38%">直列（図1）</th><th style="width:38%">並列（図2）</th></tr>
+<tr><td>同じになるもの</td><td><b>電流</b></td><td><b>電圧</b></td></tr>
+<tr><td>発熱量が多いのは</td><td>抵抗が<b>大きい</b>ほう（長い・細い）</td><td>抵抗が<b>小さい</b>ほう（短い・太い）</td></tr>
+<tr><td>A（8cm）：B（2cm）</td><td>4：1</td><td>1：4</td></tr></table>
+<ul class="pt"><li>「電流 × 電流 × 抵抗」でたしかめると、A は 1×1×4＝4、B は 4×4×1＝16。4：16 ＝ <b>1：4</b> で、電流の比と同じになる。</li>
+<li>並列では、1本ずつ別々に電池につないだときと同じ電流が流れる。</li>
+<li>電池から出る電流は、分かれた電流の<b>足し算</b>。図2は 1 ＋ 4 ＝ 5。</li></ul>
+<div class="memo"><b class="t">ここに注意</b>　(3) と答えが逆になるよ。発熱の問題は、最初に「直列か並列か」を図に書きこもう。直列＝電流が同じ、並列＝電圧が同じ、から始めるとまちがえない。</div>
+</section>
+
+<section class="card sg">
+<h2><span class="qid">確認6 (5)</span> 図3で発熱量の多い順 <span class="type">記号選択</span></h2>
+<div class="ans">答え：C ＞ D ＞ A ＞ B</div>
+<h3>図でたしかめよう</h3>
+<div class="kz"><img src="https://komaguchi-wq.github.io/science-daily-check-v2-images-04/kaisetsu/daily-check/630-14/kz_z3_k6_zu3.jpg" alt="図3の回路。AとBの道に電流4、Cに電流20、Dに電流5が流れ、発熱量の比がC800・D200・A128・B32になることを表した図"><p class="cap">電流と発熱量の数は、大きさをくらべるための<b>かりの数</b>（比）。問題にはのっていないよ。</p></div>
+<h3 class="sel">考え方の順</h3>
+<ol class="st"><li>「A＋B の直列（10cm）」「C（2cm）」「D（8cm）」の<b>3本の道が並列</b>。</li>
+<li>並列どうしは、抵抗が小さいほど大きな電流が流れ、発熱量が多い。<span class="eq">C（2cm）＞ D（8cm）＞ A＋B（10cm）</span></li>
+<li>A と B は直列。電流が同じなので、抵抗が大きいほうが多い。<span class="eq">A ＞ B</span></li>
+<li>D と A は抵抗が同じ。電流は、道が短い D のほうが大きい。<span class="eq">D ＞ A</span></li>
+<li>つなげると、C ＞ D ＞ A ＞ B。</li></ol>
+<p class="def"><b>数でたしかめる</b>＝3本の道の抵抗は 10：2：8。電流は逆比で 1/10：1/2：1/8 ＝ 4：20：5。発熱量は「電流×電流×抵抗」で、C 20×20×2＝800、D 5×5×8＝200、A 4×4×8＝128、B 4×4×2＝32。</p>
+<h3>いっしょにおさえる知識：発熱量の決まり方</h3>
+<ul class="pt"><li>「<b>電流 × 電流 × 抵抗</b>」に比例。抵抗が同じで電流が2倍なら 2×2＝4倍。</li>
+<li>直列と並列が<b>まざった回路</b>では、まず道ごとに電流の比を出そう。</li></ul>
+<div class="memo"><b class="t">ここに注意</b>　A＋B の道は、まとめると発熱量が 128＋32＝160。D（200）より少ない。それを A と B で分けるので、A も B も D より少なくなるよ。</div>
+</section>
+
+<section class="card sg">
+<h2><span class="qid">確認7 (1)</span> 表1のア（40cm のときの電流） <span class="type">計算</span></h2>
+<div class="ans">答え：0.3</div>
+<h3>図でたしかめよう</h3>
+<div class="kzrow"><div class="kz w50"><img src="https://komaguchi-wq.github.io/science-daily-check-v2-images-04/kaisetsu/daily-check/630-14/kz_z3_k7_hyo1.jpg" alt="表1をグラフにした図。長さ10cmで1.2A、20cmで0.6A、30cmで0.4Aの点を通る反比例の曲線の上に、40cmの点アがある"></div>
+<div class="kt"><h3>わかっていること</h3><ul class="pt"><li>断面積はどれも 1mm²。変えたのは<b>長さだけ</b>。</li>
+<li>10cm → 1.2A、20cm → 0.6A、30cm → 0.4A。</li>
+<li>長さが2倍・3倍になると、電流は 1/2・1/3。<b>反比例</b>だね。</li></ul></div></div>
+<h3 class="sel">式と考え方の順</h3>
+<ol class="st"><li>40cm は、10cm の何倍か。<span class="eq">40 ÷ 10 ＝ 4倍</span></li>
+<li>電流は 4分の1 になる。<span class="eq">1.2 × 1/4 ＝ 0.3A</span></li></ol>
+<p class="def"><b>確かめ</b>＝反比例は、かけ算の答えがいつも同じ。10×1.2＝12、20×0.6＝12、30×0.4＝12。40×0.3＝12 で合っているね。</p>
+<h3>いっしょにおさえる知識：比例と反比例の見分け方</h3>
+<table><tr><th style="width:20%"></th><th style="width:40%">比例</th><th style="width:40%">反比例</th></tr>
+<tr><td>表で見ると</td><td><b>わり算</b>の答えがいつも同じ</td><td><b>かけ算</b>の答えがいつも同じ</td></tr>
+<tr><td>グラフ</td><td>0を通る直線</td><td>右下がりの曲線（0は通らない）</td></tr>
+<tr><td>この単元では</td><td>断面積と電流／長さと抵抗</td><td>長さと電流／断面積と抵抗</td></tr></table>
+<div class="memo"><b class="t">ここに注意</b>　1.2 → 0.6 → 0.4 と来たので、次を「0.2」としないこと。へり方は同じ数ずつではないよ。必ず「何倍か」でくらべよう。</div>
+</section>
+
+<section class="card sg">
+<h2><span class="qid">確認7 (2)</span> 30cm を4本つなぎ合わせたときの電流 <span class="type">計算</span></h2>
+<div class="ans">答え：0.1A</div>
+<h3>図でたしかめよう</h3>
+<div class="kz"><img src="https://komaguchi-wq.github.io/science-daily-check-v2-images-04/kaisetsu/daily-check/630-14/kz_z3_k7_tsunagu.jpg" alt="10cmのニクロム線と、30cmのニクロム線4本を一直線につないだ120cmのニクロム線を、同じ縮尺でならべた図"></div>
+<h3>わかっていること</h3>
+<ul class="pt"><li>30cm のニクロム線を4本、<b>一直線に</b>つなぐ。断面積は 1mm² のまま。</li>
+<li>表1より、10cm のとき 1.2A。長さと電流は反比例。</li></ul>
+<h3 class="sel">式と考え方の順</h3>
+<ol class="st"><li>全体の長さを出す。<span class="eq">30 × 4 ＝ 120cm</span></li>
+<li>10cm の何倍か。<span class="eq">120 ÷ 10 ＝ 12倍</span></li>
+<li>電流は 12分の1。<span class="eq">1.2 × 1/12 ＝ 0.1A</span></li></ol>
+<p class="def"><b>確かめ</b>＝表1では、長さ×電流がいつも12。120 × 0.1 ＝ 12 で合っているね。</p>
+<h3>いっしょにおさえる知識：つなぎ方と「1本に直す」考え方</h3>
+<ul class="pt"><li>一直線につなぐ＝<b>直列</b>。<b>長さの足し算</b>をして、長い1本と考える。</li>
+<li>ならべてつなぐ＝<b>並列</b>。<b>断面積の足し算</b>をして、太い1本と考える（(4) で使うよ）。</li>
+<li>表に無い長さでも、「長さ×電流＝12」を使えば出せる。たとえば 60cm なら 12÷60＝0.2A。</li></ul>
+<div class="memo"><b class="t">ここに注意</b>　30cm のときの 0.4A を4倍して 1.6A としないこと。つなぐと長くなる → 電流は<b>へる</b>。答えが 0.4A より小さくなっているか、最後にたしかめよう。</div>
+</section>
+
+<section class="card sg">
+<h2><span class="qid">確認7 (3)</span> 表2のイ（3mm² のときの電流） <span class="type">計算</span></h2>
+<div class="ans">答え：1.8</div>
+<h3>図でたしかめよう</h3>
+<div class="kzrow"><div class="kz w50"><img src="https://komaguchi-wq.github.io/science-daily-check-v2-images-04/kaisetsu/daily-check/630-14/kz_z3_k7_hyo2.jpg" alt="表2をグラフにした図。断面積1mm²で0.6A、2mm²で1.2A、4mm²で2.4Aの点を通る直線の上に、3mm²の点イがある"></div>
+<div class="kt"><h3>わかっていること</h3><ul class="pt"><li>長さはどれも 20cm。変えたのは<b>断面積だけ</b>。</li>
+<li>1mm² → 0.6A、2mm² → 1.2A、4mm² → 2.4A。</li>
+<li>断面積が2倍・4倍になると、電流も2倍・4倍。<b>比例</b>だね。</li></ul></div></div>
+<h3 class="sel">式と考え方の順</h3>
+<ol class="st"><li>3mm² は、1mm² の3倍。</li>
+<li>電流も3倍になる。<span class="eq">0.6 × 3 ＝ 1.8A</span></li></ol>
+<p class="def"><b>確かめ</b>＝比例は、わり算の答えがいつも同じ。0.6÷1＝0.6、1.2÷2＝0.6、2.4÷4＝0.6。1.8÷3＝0.6 で合っているね。</p>
+<h3>いっしょにおさえる知識：表1と表2はつながっている</h3>
+<ul class="pt"><li>表1の「20cm・1mm² → 0.6A」と、表2の「1mm²・20cm → 0.6A」は<b>同じニクロム線</b>。この 0.6A がもとになるよ。</li>
+<li>長さも断面積も変わるときは、1つずつ直す。たとえば 40cm・2mm² なら、0.6 × 1/2（長さ2倍）× 2（断面積2倍）＝ 0.6A。</li>
+<li>太さを<b>直径</b>で表す問題もある。直径が2倍だと、断面積は 2×2＝4倍。電流も4倍になる。</li></ul>
+<div class="memo"><b class="t">ここに注意</b>　表1（長さ）は反比例、表2（断面積）は比例。同じように見える表でも、関係が逆だよ。何を変えた実験かを、先にたしかめよう。</div>
+</section>
+
+<section class="card sg">
+<h2><span class="qid">確認7 (4)</span> 図2・図3のつなぎ方での電流 <span class="type">計算</span></h2>
+<div class="ans">答え：図2 1.2A　図3 0.8A</div>
+<h3>図でたしかめよう</h3>
+<div class="kz"><img src="https://komaguchi-wq.github.io/science-daily-check-v2-images-04/kaisetsu/daily-check/630-14/kz_z3_k7_zu23.jpg" alt="図2は20cmの線2本の並列で2mm²・20cmの1本と同じ。図3は2本の並列と4本の並列を直列につないだもので、1mm²・15cmの1本と同じになることを表した図"><p class="cap">太い横線がニクロム線（どれも 1mm²・20cm）。細い線は導線。</p></div>
+<h3>わかっていること</h3>
+<ul class="pt"><li>1mm²・20cm のニクロム線1本で 0.6A（表1・表2）。これを抵抗 1 とする。</li></ul>
+<h3 class="sel">式と考え方の順</h3>
+<ol class="st"><li><b>図2</b>：2本の並列。1本に 0.6A ずつ流れる。<span class="eq">0.6 ＋ 0.6 ＝ 1.2A</span></li>
+<li><b>図3</b>：左の2本と右の4本が<b>直列</b>。抵抗を足す。<span class="eq">1/2 ＋ 1/4 ＝ 3/4</span></li>
+<li>電流は抵抗に反比例。抵抗が 3/4倍 なら、電流は 4/3倍。<span class="eq">0.6 × 4/3 ＝ 0.8A</span></li></ol>
+<p class="def"><b>別の出し方</b>＝全部を 1mm² の線に直す。左は 10cm、右は 5cm と同じで、合わせて15cm。表1の「長さ×電流＝12」から、12 ÷ 15 ＝ 0.8A。</p>
+<h3>いっしょにおさえる知識：まとめた抵抗（合成抵抗）の出し方</h3>
+<ul class="pt"><li>抵抗1の線を、2本<b>直列</b>で 2、2本<b>並列</b>で 1/2、4本並列で 1/4。</li>
+<li>先に<b>並列のかたまり</b>を1本に直す。そのあと、直列の足し算をする。</li>
+<li>図3の 0.8A は、左では 0.4A ずつ2本に、右では 0.2A ずつ4本に分かれる。</li></ul>
+<div class="memo"><b class="t">ここに注意</b>　図3を「6本あるから 0.6×6」や「図2の 1.2A と 2.4A を足す」としないこと。足してよいのは<b>並列に分かれた電流</b>だけ。直列のときは、抵抗を足してから電流を出そう。</div>
+</section>
+
+<section class="card sg">
+<h2><span class="qid">確認8 (1)</span> 13分後の水そうAの上昇温度 <span class="type">計算</span></h2>
+<div class="ans">答え：26℃</div>
+<h3>図でたしかめよう</h3>
+<div class="kz w70"><img src="https://komaguchi-wq.github.io/science-daily-check-v2-images-04/kaisetsu/daily-check/630-14/kz_z3_k8_graph.jpg" alt="図2のグラフを13分までのばした図。5分で10℃、10分で20℃、13分で26℃上昇する"></div>
+<h3>わかっていること</h3>
+<ul class="pt"><li>図2は0を通る直線。時間と上昇温度は<b>比例</b>している。</li>
+<li>グラフから、5分で10℃、10分で20℃ 上がる。</li></ul>
+<h3 class="sel">式と考え方の順</h3>
+<ol class="st"><li>1分あたりに上がる温度を出す。<span class="eq">10 ÷ 5 ＝ 2℃</span></li>
+<li>13分ぶんにする。<span class="eq">2 × 13 ＝ 26℃</span></li></ol>
+<h3>いっしょにおさえる知識：電熱線の熱と水の温度</h3>
+<ul class="pt"><li>同じ電熱線に同じ電流を流し続けると、出る熱は<b>時間に比例</b>する。</li>
+<li>水が受け取った熱の量は、<b>水の重さ × 上昇温度</b>でくらべられる。水1gの温度を1℃上げる熱が、1カロリー。</li>
+<li>水1mLは1gなので、水そうAの水は 500g。1分に2℃上がる。電熱線1本が1分に出す熱は 500 × 2 ＝ 1000カロリーだよ。この数は (2)〜(4) でも使える。</li>
+<li>実験では、水をよくかきまぜてから温度をはかる。熱がにげにくい容器（発泡ポリスチレンのコップなど）を使う。</li></ul>
+<div class="memo"><b class="t">ここに注意</b>　答えるのは「上昇温度」（何℃上がったか）。はじめの水温が書いていなくても答えられるよ。「水温は何℃になりますか」と聞かれたら、はじめの水温に足すのをわすれずに。</div>
+</section>
+
+<section class="card sg">
+<h2><span class="qid">確認8 (2)</span> 水の量が4倍の水そうBの上昇温度 <span class="type">計算</span></h2>
+<div class="ans">答え：5℃</div>
+<h3>図でたしかめよう</h3>
+<div class="kz"><img src="https://komaguchi-wq.github.io/science-daily-check-v2-images-04/kaisetsu/daily-check/630-14/kz_z3_k8_ab.jpg" alt="水そうA（500mL）と水そうB（2000mL）に同じ電熱線が直列につながれた図。同じ熱で、Aは10分で20℃、Bは10分で5℃上がる"><p class="cap">水そうのはばは、水の量に合わせてかいた。電流の向きは、かりに左から右にしてあるよ。</p></div>
+<h3>わかっていること</h3>
+<ul class="pt"><li>図1は1本道＝<b>直列</b>。同じ電熱線に同じ電流が流れ、<b>出る熱は同じ</b>。</li>
+<li>水そうAは、10分で20℃ 上がる（図2）。</li>
+<li>水そうBの水は、A の4倍。500 × 4 ＝ 2000mL。</li></ul>
+<h3 class="sel">式と考え方の順</h3>
+<ol class="st"><li>同じ熱を、4倍の水が受け取る。上昇温度は 4分の1 になる。</li>
+<li>10分後の上昇温度を出す。<span class="eq">20 ÷ 4 ＝ 5℃</span></li></ol>
+<p class="def"><b>確かめ</b>＝熱の量（水の重さ×上昇温度）が同じになるか。A は 500 × 20 ＝ 10000。B は 2000 × 5 ＝ 10000。同じだね。</p>
+<h3>いっしょにおさえる知識：上昇温度を決める3つのもの</h3>
+<table><tr><th style="width:30%">変えるもの</th><th style="width:30%">上昇温度との関係</th><th style="width:40%">例</th></tr>
+<tr><td>電流を流す時間</td><td>比例</td><td>時間2倍 → 上昇温度2倍</td></tr>
+<tr><td>電熱線が出す熱</td><td>比例</td><td>同じ水に電熱線2本 → 2倍</td></tr>
+<tr class="hit"><td><b>水の量</b></td><td><b>反比例</b></td><td>水4倍 → 上昇温度 1/4</td></tr></table>
+<div class="memo"><b class="t">ここに注意</b>　「同じ電熱線だから、同じ20℃上がる」としないこと。同じなのは<b>出る熱</b>で、上昇温度ではないよ。水の量がちがえば、温度の上がり方は変わる。</div>
+</section>
+
+<section class="card sg">
+<h2><span class="qid">確認8 (3)</span> AとBの水温が同じになるのは何分後 <span class="type">計算</span></h2>
+<div class="ans">答え：10分後</div>
+<h3>図でたしかめよう</h3>
+<div class="kzrow"><div class="kz w50"><img src="https://komaguchi-wq.github.io/science-daily-check-v2-images-04/kaisetsu/daily-check/630-14/kz_z3_k8_oitsuki.jpg" alt="水そうAは20℃から1分に4℃ずつ、水そうBは40℃から1分に2℃ずつ上がり、10分後に60℃で同じになることを表したグラフ"><p class="cap">赤い実線＝水そうA、青い点線＝水そうB。2本の線が交わる所が答え。</p></div>
+<div class="kt"><h3>わかっていること</h3>
+<ul class="pt"><li>水そうA：20℃の水 250mL。水が 500mL の半分なので、上がり方は2倍。<span class="eq">1分に 2 × 2 ＝ 4℃</span></li>
+<li>水そうB：40℃の水 500mL。図2と同じ上がり方。<span class="eq">1分に2℃</span></li>
+<li>はじめの水温の差は 40 − 20 ＝ 20℃。</li></ul></div></div>
+<h3 class="sel">式と考え方の順</h3>
+<ol class="st"><li>1分間に、差はどれだけちぢまるか。<span class="eq">4 − 2 ＝ 2℃</span></li>
+<li>20℃の差がなくなるまでの時間を出す。<span class="eq">20 ÷ 2 ＝ 10分後</span></li></ol>
+<p class="def"><b>確かめ</b>＝10分後の水温。A は 20 ＋ 4×10 ＝ 60℃。B は 40 ＋ 2×10 ＝ 60℃。同じになったね。</p>
+<h3>いっしょにおさえる知識：「追いつく」問題の考え方</h3>
+<ul class="pt"><li>算数の旅人算（追いつき）と同じ形。<b>はじめの差 ÷ 1分にちぢまる差</b>で出せる。</li>
+<li>解答冊子は5分ごとに考えている。5分で A は20℃、B は10℃上がる。差は5分で10℃ちぢまるから、20℃ちぢまるのは10分後。同じ答えだね。</li></ul>
+<div class="memo"><b class="t">ここに注意</b>　ここで水の量が (1)(2) から変わっているよ（A は 250mL、B は 500mL）。小問ごとに、水の量を図に書き直してから始めよう。</div>
+</section>
+
+<section class="card sg">
+<h2><span class="qid">確認8 (4)</span> 電熱線2本を入れた水そうCの上昇温度 <span class="type">計算</span></h2>
+<div class="ans">答え：15℃</div>
+<h3>図でたしかめよう</h3>
+<div class="kz"><img src="https://komaguchi-wq.github.io/science-daily-check-v2-images-04/kaisetsu/daily-check/630-14/kz_z3_k8_c.jpg" alt="水そうA（500mL・電熱線1本）は1分に2℃、2000mLに電熱線1本なら1分に0.5℃、水そうC（2000mL・電熱線2本）は1分に1℃上がることを順にならべた図"></div>
+<h3>わかっていること</h3>
+<ul class="pt"><li>図3は、図1と同じ電熱線2本を、同じ直列のまま水そうCに入れただけ。1本が出す熱は<b>図1のときと同じ</b>。</li>
+<li>水そうCの水は 2000mL。電熱線は<b>2本</b>入っている。</li>
+<li>(2) より、2000mL の水に電熱線1本だと、10分で5℃（1分に0.5℃）上がる。</li></ul>
+<h3 class="sel">式と考え方の順</h3>
+<ol class="st"><li>電熱線が2本なので、熱は2倍。1分あたりの上昇温度も2倍。<span class="eq">0.5 × 2 ＝ 1℃</span></li>
+<li>15分ぶんにする。<span class="eq">1 × 15 ＝ 15℃</span></li></ol>
+<p class="def"><b>確かめ</b>＝熱の量で考える。電熱線1本は1分に 500×2＝1000カロリー。2本で15分なら 1000×2×15＝30000カロリー。30000 ÷ 2000 ＝ 15℃。</p>
+<h3>いっしょにおさえる知識：1つの水そうに電熱線を何本も入れたとき</h3>
+<ul class="pt"><li>水が受け取る熱は、入っている電熱線の熱の<b>足し算</b>。</li>
+<li>上昇温度＝（熱の合計）÷（水の重さ）。熱がふえれば上がりやすく、水がふえれば上がりにくい。</li>
+<li>電熱線のつなぎ方（直列か並列か）や電源が変わると、1本が出す熱も変わる。この問題は図1と同じつなぎ方なので、そのまま使えるよ。</li></ul>
+<div class="memo"><b class="t">ここに注意</b>　水が4倍（1/4倍）と、電熱線が2本（2倍）の両方をかけること。1分に 2 × 1/4 × 2 ＝ 1℃。どちらか片方だけで計算して 7.5℃ や 60℃ にしないようにしよう。</div>
+</section>
+</div>
+<div class="daimon" id="確認9-11"><h1 class="dtitle">630-14 確認9〜11（電熱線の長さ・断面積と電流／電流と発熱・水の温度／回路を1本に直す計算）</h1>
+<section class="card sg">
+<h2><span class="qid">確認9 (1)</span> 電熱線の長さと電流のグラフ <span class="type">記号選択</span></h2>
+<div class="ans">答え：イ</div>
+<h3>図でたしかめよう</h3>
+<div class="kz"><img src="https://komaguchi-wq.github.io/science-daily-check-v2-images-04/kaisetsu/daily-check/630-14/kz_z4_k9_nagasa.jpg" alt="図3のA〜Dの長さと電流を点にとったグラフと、選択肢ア〜オのグラフの形"><p class="cap">左＝図3のA〜D（断面積が同じ4本）を点にとったグラフ。右下＝選択肢の形。</p></div>
+<h3 class="sel">選択肢を1つずつ見ると</h3>
+<table><tr><th style="width:8%"></th><th style="width:30%">グラフの形</th><th style="width:62%">なぜ○か・どこがちがうか</th></tr>
+<tr><td class="c ng">×</td><td>ア　0を通る右上がりの直線</td><td>比例のグラフ。長くするほど電流が大きくなることになる。実さいは小さくなるよ。</td></tr>
+<tr class="hit"><td class="c ok">○</td><td><b>イ　右下がりの曲線</b></td><td>長さが2倍・3倍・4倍になると、電流は<b>2分の1・3分の1・4分の1</b>。<b>反比例</b>のグラフだよ。</td></tr>
+<tr><td class="c ng">×</td><td>ウ　右上がりの曲線</td><td>長くするほど電流が大きくなることになる。</td></tr>
+<tr><td class="c ng">×</td><td>エ　右下がりの直線</td><td>直線なら、10cm長くするたびに同じだけへるはず。実さいは 0.15 → 0.05 → 0.025 と、へり方が小さくなっていく。</td></tr>
+<tr><td class="c ng">×</td><td>オ　0を通らない右上がりの直線</td><td>これも、長くするほど電流が大きくなることになる。</td></tr></table>
+<h3>いっしょにおさえる知識：電熱線の長さ・太さと電流</h3>
+<ul class="pt"><li><b>長さ</b>を2倍・3倍にすると、電流は<b>2分の1・3分の1</b>（反比例）。</li>
+<li>電流の通しにくさを<b>抵抗</b>というよ。電熱線は、長いほど抵抗が大きく、太いほど抵抗が小さい。</li></ul>
+<div class="memo"><b class="t">ここに注意</b>　「右下がり」だけでエを選ばないこと。反比例は<b>曲線</b>で、かけ算（長さ × 電流）がいつも同じ数になるよ。</div>
+</section>
+
+<section class="card sg">
+<h2><span class="qid">確認9 (2)</span> 電熱線の断面積と電流のグラフ <span class="type">記号選択</span></h2>
+<div class="ans">答え：ア</div>
+<h3>図でたしかめよう</h3>
+<div class="kz"><img src="https://komaguchi-wq.github.io/science-daily-check-v2-images-04/kaisetsu/daily-check/630-14/kz_z4_k9_danmen.jpg" alt="図3のA・E・F・Gの断面積と電流を点にとったグラフと、選択肢ア〜オのグラフの形"><p class="cap">左＝図3のA・E・F・G（長さが同じ4本）を点にとったグラフ。0を通る直線になる。</p></div>
+<h3 class="sel">選択肢を1つずつ見ると</h3>
+<table><tr><th style="width:8%"></th><th style="width:30%">グラフの形</th><th style="width:62%">なぜ○か・どこがちがうか</th></tr>
+<tr class="hit"><td class="c ok">○</td><td><b>ア　0を通る右上がりの直線</b></td><td>断面積が2倍・3倍・4倍になると、電流も<b>2倍・3倍・4倍</b>（0.3 → 0.6 → 0.9 → 1.2）。<b>比例</b>のグラフだよ。</td></tr>
+<tr><td class="c ng">×</td><td>イ　右下がりの曲線</td><td>反比例のグラフ。これは(1)の「長さと電流」の形。</td></tr>
+<tr><td class="c ng">×</td><td>ウ　右上がりの曲線</td><td>曲線なら、ふえ方がだんだん大きくなるはず。実さいは 0.1mm² ごとに 0.3A ずつで、ふえ方は同じ。</td></tr>
+<tr><td class="c ng">×</td><td>エ　右下がりの直線</td><td>太くするほど電流が小さくなることになる。</td></tr>
+<tr><td class="c ng">×</td><td>オ　0を通らない右上がりの直線</td><td>断面積が0に近づいても電流が残ることになる。比例のグラフは、かならず0を通るよ。</td></tr></table>
+<h3>いっしょにおさえる知識：比例と反比例の見分け方</h3>
+<table><tr><th style="width:18%"></th><th style="width:41%">比例</th><th style="width:41%">反比例</th></tr>
+<tr><td>表で確かめる</td><td><b>わり算</b>がいつも同じ（電流 ÷ 断面積 ＝ 3）</td><td><b>かけ算</b>がいつも同じ（長さ × 電流 ＝ 3）</td></tr>
+<tr><td>グラフ</td><td>0を通る直線</td><td>右下がりの曲線</td></tr></table>
+<div class="memo know"><b class="t">覚え方</b>　「長いと流れにくい（反比例）、太いと流れやすい（比例）」。細くて長いストローほど、飲み物をすいにくいのと同じだよ。</div>
+</section>
+
+<section class="card sg">
+<h2><span class="qid">確認9 (3)</span> BとDを直列につないだときの電流 <span class="type">計算</span></h2>
+<div class="ans">答え：0.05A</div>
+<h3>図でたしかめよう</h3>
+<div class="kz"><img src="https://komaguchi-wq.github.io/science-daily-check-v2-images-04/kaisetsu/daily-check/630-14/kz_z4_k9_choku.jpg" alt="図4の回路と、BとDをつないで長さ60cmの1本の電熱線に直した図"><p class="cap">右の棒は、長さを同じ尺でかいたもの。BとDをつなぐと、Aの6本ぶんの長さになる。</p></div>
+<h3>わかっていること</h3>
+<ul class="pt"><li>B は 20cm、D は 40cm。断面積はどちらも 0.1mm²（図3）。</li>
+<li>A（10cm・0.1mm²）に流れる電流は 0.3A。電池は、どの回路も同じもの1個。</li>
+<li>電流は、電熱線の長さに<b>反比例</b>する（(1)）。</li></ul>
+<h3 class="sel">式と考え方の順</h3>
+<ol class="st"><li>直列の2本を、1本の電熱線に直す。<span class="eq">20 ＋ 40 ＝ 60cm（断面積 0.1mm²）</span></li>
+<li>A の何倍の長さかを出す。<span class="eq">60 ÷ 10 ＝ 6倍</span></li>
+<li>長さが6倍なら、電流は6分の1。<span class="eq">0.3 ÷ 6 ＝ 0.05A</span></li></ol>
+<h3>いっしょにおさえる知識：つないだ電熱線を1本に直す</h3>
+<ul class="pt"><li><b>直列</b>（断面積が同じ）→ <b>長さ</b>をたした1本と同じ。長くなるので、電流は小さくなる。</li>
+<li>並列（長さが同じ）→ 断面積をたした1本と同じ。太くなるので、電流は大きくなる。</li>
+<li>直列の回路では、<b>どこでも同じ大きさ</b>の電流が流れる。BにもDにも 0.05A だよ。</li>
+<li>直列にすると、1本だけのとき（B 0.15A、D 0.075A）のどちらよりも電流は小さくなる。</li></ul>
+<div class="memo"><b class="t">ここに注意</b>　0.15 ＋ 0.075 のように、1本ずつの電流を<b>たしてはいけない</b>よ。たしてよいのは並列のとき。直列は、まず長さをたそう。</div>
+</section>
+
+<section class="card sg">
+<h2><span class="qid">確認9 (4)</span> B・Dの直列とFを並列にしたときの電流 <span class="type">計算</span></h2>
+<div class="ans">答え：0.95A</div>
+<h3>図でたしかめよう</h3>
+<div class="kz"><img src="https://komaguchi-wq.github.io/science-daily-check-v2-images-04/kaisetsu/daily-check/630-14/kz_z4_k9_heiretsu.jpg" alt="図5の回路。上の道はBとDの直列で0.05A、下の道はFで0.9A"><p class="cap">問題の図5と同じ向き。赤い点線のわくが、(3)と同じ「BとDの直列」。</p></div>
+<h3>わかっていること</h3>
+<ul class="pt"><li>上の道は B と D の直列。(3)で求めたとおり 0.05A。</li>
+<li>下の道は F だけ。図3より、F を1本つないだときの電流は 0.9A。</li>
+<li>電流計は、2つの道に分かれる前（合わさったあと）にある。</li></ul>
+<h3 class="sel">式と考え方の順</h3>
+<ol class="st"><li>並列では、それぞれの道に「その道だけをつないだとき」と同じ電流が流れる。上の道 0.05A、下の道 0.9A。</li>
+<li>電流計には、2つの道の電流を合わせたものが流れる。<span class="eq">0.05 ＋ 0.9 ＝ 0.95A</span></li></ol>
+<h3>いっしょにおさえる知識：直列と並列の電流</h3>
+<table><tr><th style="width:18%"></th><th style="width:41%">直列回路</th><th style="width:41%">並列回路</th></tr>
+<tr><td>電流</td><td>どこでも同じ</td><td>分かれる前 ＝ それぞれの道の<b>合計</b></td></tr>
+<tr><td>電熱線をふやすと</td><td>全体の電流は小さくなる</td><td>全体の電流は大きくなる</td></tr>
+</table>
+<ul class="pt"><li>直列と並列がまざった回路は、<b>直列の部分を先に1本に直す</b>。そのあと、道ごとの電流をたすよ。</li></ul>
+<div class="memo"><b class="t">ここに注意</b>　F をつないでも、上の道の電流は 0.05A のまま変わらない。並列の道は、おたがいにじゃまをしないよ。</div>
+</section>
+
+<section class="card sg">
+<h2><span class="qid">確認9 (5)</span> 電流が最も大きくなるX・Yの組み合わせ <span class="type">計算</span></h2>
+<div class="ans">答え：F と G、2.1A</div>
+<h3>図でたしかめよう</h3>
+<div class="kz"><img src="https://komaguchi-wq.github.io/science-daily-check-v2-images-04/kaisetsu/daily-check/630-14/kz_z4_k9_xy.jpg" alt="A〜Gを1本だけつないだときの電流の棒グラフと、図6のXにF、YにGを入れた回路"><p class="cap">左＝図3の電流を棒の長さにしたもの。右＝問題の図6に、電流の大きい2本を入れた図。</p></div>
+<h3>わかっていること</h3>
+<ul class="pt"><li>図6は、X と Y の<b>並列</b>。電流計の値は、X の電流 ＋ Y の電流。</li>
+<li>X と Y には、ちがう種類の電熱線を1本ずつ入れる。</li>
+<li>1本だけのときの電流は、図3のとおり（G 1.2A、F 0.9A、E 0.6A、A 0.3A …）。</li></ul>
+<h3 class="sel">式と考え方の順</h3>
+<ol class="st"><li>たし算を大きくしたいので、電流の<b>大きい順に2本</b>を選ぶ。1番は G（1.2A）、2番は F（0.9A）。</li>
+<li>2本の電流をたす。<span class="eq">0.9 ＋ 1.2 ＝ 2.1A</span></li></ol>
+<p class="def"><b>確かめ</b>＝F と G は長さが同じ 10cm。並列にすると、断面積 0.3 ＋ 0.4 ＝ 0.7mm² の1本と同じになる。断面積が A（0.1mm²）の7倍だから、0.3 × 7 ＝ 2.1A。同じ答えになったね。</p>
+<h3>いっしょにおさえる知識：電流を大きくする・小さくするつなぎ方</h3>
+<ul class="pt"><li>電流が大きい電熱線＝<b>短くて太い</b>もの。この問題では、いちばん太い G。</li>
+<li>もし図6で「最も小さくなる組み合わせ」を聞かれたら、小さい2本の C と D。0.1 ＋ 0.075 ＝ 0.175A だよ。</li></ul>
+<div class="memo"><b class="t">ここに注意</b>　「ことなる種類」なので、G を2本は選べない。問題文の条件に線を引いてから選ぼう。</div>
+</section>
+
+<section class="card sg">
+<h2><span class="qid">確認10 (1)</span> 表のア（温度）とイ（電流） <span class="type">計算</span></h2>
+<div class="ans">答え：ア＝36.0℃　イ＝15A</div>
+<h3>図でたしかめよう</h3>
+<div class="kz"><img src="https://komaguchi-wq.github.io/science-daily-check-v2-images-04/kaisetsu/daily-check/630-14/kz_z4_k10_hyo.jpg" alt="実験②の時間と水の温度のグラフ（2分ごとに8℃ずつ上がる）と、電池の数と電流の関係"><p class="cap">左＝実験②の表の温度を点にとったグラフ。右＝電池を1個から2個にしたときの電流。</p></div>
+<h3>わかっていること</h3>
+<ul class="pt"><li>実験②の温度は、20.0 → 28.0 →（ア）→ 44.0 → 52.0℃。</li>
+<li>電熱線X：電池1個（実験①）で 15A、電池2個（実験②）で 30A。</li>
+<li>電熱線Y：電池1個（実験③）で 7.5A、電池2個（実験④）が イ。</li></ul>
+<h3 class="sel">式と考え方の順</h3>
+<ol class="st"><li>ア：実験②が2分ごとに何℃上がるかを出す。<span class="eq">28.0 − 20.0 ＝ 8℃</span></li>
+<li>4分の温度は、2分の温度に8℃をたす。<span class="eq">28.0 ＋ 8 ＝ 36.0℃</span>（6分の 44.0℃ から8℃ひいても 36.0℃）</li>
+<li>イ：X では、電池を2個にすると電流が何倍になったかを出す。<span class="eq">30 ÷ 15 ＝ 2倍</span></li>
+<li>Y でも同じように2倍になる。<span class="eq">7.5 × 2 ＝ 15A</span></li></ol>
+<h3>いっしょにおさえる知識：電池のつなぎ方と電流</h3>
+<ul class="pt"><li>電池を<b>直列</b>に2個 → 電流は<b>2倍</b>。実験の図の電池は、どれも直列だよ。</li>
+<li>電池を並列に2個 → 電流は1個のときと同じ。そのかわり、電池が長もちする。</li>
+<li>熱がにげなければ、水の温度は<b>同じ時間に同じだけ</b>上がる。だから表のとちゅうの数は、前後の差で出せるよ。</li></ul>
+<div class="memo"><b class="t">ここに注意</b>　アは「上がった温度（16℃）」ではなく、<b>水の温度</b>を答える。はじめの 20℃ をたし忘れないこと。</div>
+</section>
+
+<section class="card sg">
+<h2><span class="qid">確認10 (2)</span> 電流を2倍にすると発生する熱は何倍か <span class="type">計算</span></h2>
+<div class="ans">答え：4倍</div>
+<h3>図でたしかめよう</h3>
+<div class="kz"><img src="https://komaguchi-wq.github.io/science-daily-check-v2-images-04/kaisetsu/daily-check/630-14/kz_z4_k10_netsu.jpg" alt="電流15Aのときの熱をます1つ、30Aのときの熱をます4つで表した図"><p class="cap">1辺を電流の大きさにした正方形。ますの数が、同じ時間に出る熱を表す。右の 45A は実験には無く、もし3倍ならという例。</p></div>
+<h3>わかっていること</h3>
+<ul class="pt"><li>同じ電熱線X でくらべる。実験①は 15A、実験②は 30A。電流は2倍。</li>
+<li>実験①は、2分ごとに2℃ずつ上がる（20.0 → 22.0℃）。</li>
+<li>実験②は、2分ごとに8℃ずつ上がる（20.0 → 28.0℃）。</li>
+<li>水の量は同じ。だから、上がった温度の比が、発生した熱の比になる。</li></ul>
+<h3 class="sel">式と考え方の順</h3>
+<ol class="st"><li>同じ2分間で上がった温度をくらべる。<span class="eq">8 ÷ 2 ＝ 4倍</span></li>
+<li>電流が2倍で、熱は4倍。<span class="eq">2 × 2 ＝ 4</span> になっている。</li></ol>
+<p class="def"><b>確かめ</b>＝電熱線Y でも同じ。実験③（7.5A）は2分で1℃、実験④（15A）は2分で4℃。4 ÷ 1 ＝ 4倍だね。</p>
+<h3>いっしょにおさえる知識：同じ電熱線の発熱</h3>
+<ul class="pt"><li>発熱量は「<b>電流 × 電流 × 抵抗</b>」に比例する（冊子4ページの「発熱量のまとめ」）。</li>
+<li>同じ電熱線なら抵抗は同じ。だから、電流が2倍なら <b>4倍</b>（2 × 2）、3倍なら <b>9倍</b>（3 × 3）。</li>
+<li>発熱量は、電流を流した<b>時間</b>にも比例する。2倍の時間なら、熱も2倍。</li>
+</ul>
+<div class="memo"><b class="t">ここに注意</b>　「電流が2倍だから熱も2倍」としないこと。表の温度から、2分ごとの上がり方をひき算で出してくらべよう。</div>
+</section>
+
+<section class="card sg">
+<h2><span class="qid">確認10 (3)</span> 実験①と④の時間と水の温度のグラフ <span class="type">作図</span></h2>
+<div class="ans">答え：0分・20℃の点から、①は（8分、28℃）まで、④は（8分、36℃）までの直線を1本ずつかき、①・④と書きそえる。</div>
+<h3>図でたしかめよう</h3>
+<div class="kzrow"><div class="kz w50"><img src="https://komaguchi-wq.github.io/science-daily-check-v2-images-04/kaisetsu/daily-check/630-14/kz_z4_k10_graph.jpg" alt="実験①と実験④の時間と水の温度のグラフ。どちらも0分20℃から始まる直線"><p class="cap">表の数字で計算してかいた、答えのグラフ。たての1目もりは2℃。</p></div>
+<div class="kt"><table><tr><th style="width:28%">時間</th><th style="width:36%">①</th><th style="width:36%">④</th></tr>
+<tr><td>0分</td><td>20.0℃</td><td>20.0℃</td></tr>
+<tr><td>2分</td><td>22.0℃</td><td>24.0℃</td></tr>
+<tr><td>4分</td><td>24.0℃</td><td>28.0℃</td></tr>
+<tr><td>6分</td><td>26.0℃</td><td>32.0℃</td></tr>
+<tr><td>8分</td><td>28.0℃</td><td>36.0℃</td></tr></table>
+<p>表の温度を、そのまま点にとるよ。</p></div></div>
+<h3 class="sel">かき方の順</h3>
+<ol class="st"><li>たての1目もりが何℃かを読む。20 と 30 の間が5目もりだから、<span class="eq">10 ÷ 5 ＝ 2℃</span></li>
+<li>実験①の点を5つ打つ。2分ごとに1目もり（2℃）ずつ上がる。</li>
+<li>実験④の点を5つ打つ。2分ごとに2目もり（4℃）ずつ上がる。</li>
+<li>定規で、点を通る<b>直線</b>を引く。どちらも（0分、20℃）から始まる。</li>
+<li>線の右はしに「①」「④」と書く。</li></ol>
+<h3>いっしょにおさえる知識：温度のグラフの読み方・かき方</h3>
+<ul class="pt"><li>熱がすべて水に使われるなら、<b>上がった温度</b>は時間に<b>比例</b>する。だから、グラフは直線になるよ。</li>
+<li>かたむきが<b>急</b>なほど、同じ時間に発生する熱が大きい。④は①の2倍のかたむき。</li>
+<li>たてじくの波線は、0℃ から 20℃ の間を省いた印。グラフの線は 20℃ の点から始める。</li></ul>
+<div class="memo"><b class="t">ここに注意</b>　線を引いただけでは、どちらが①か④か分からない。問題文の「どちらが①でどちらが④かが分かるように」まで読んで、番号を書こう。</div>
+</section>
+
+<section class="card sg">
+<h2><span class="qid">確認10 (4)</span> 電熱線YはXの何倍の長さか <span class="type">計算</span></h2>
+<div class="ans">答え：2倍</div>
+<h3>図でたしかめよう</h3>
+<div class="kz"><img src="https://komaguchi-wq.github.io/science-daily-check-v2-images-04/kaisetsu/daily-check/630-14/kz_z4_k10_nagasa.jpg" alt="電流が同じ15Aの実験①（電熱線X）と実験④（電熱線Y）で、2分間に上がる温度をくらべた図"><p class="cap">同じ電流 15A が流れている実験①と④をえらんで、くらべる。</p></div>
+<h3>わかっていること</h3>
+<ul class="pt"><li>同じ大きさの電流が流れると、発生する熱は電熱線の<b>長さに比例</b>する（問題文）。</li>
+<li>実験①（X）は 15A。2分ごとに2℃ずつ上がる。</li>
+<li>実験④（Y）も 15A（(1)のイ）。2分ごとに4℃ずつ上がる。</li></ul>
+<h3 class="sel">式と考え方の順</h3>
+<ol class="st"><li>電流が同じ実験を、X と Y から1つずつさがす。15A の実験①と④。</li>
+<li>同じ2分間で上がった温度をくらべる。<span class="eq">4 ÷ 2 ＝ 2倍</span></li>
+<li>熱が2倍だから、長さも2倍。Y は X の<b>2倍</b>の長さ。</li></ol>
+<p class="def"><b>確かめ</b>＝電池1個のとき、X は 15A、Y は 7.5A。電流が半分だから、Y の長さは2倍。こちらからも同じ答えになるよ。</p>
+<h3>いっしょにおさえる知識：長い電熱線と短い電熱線、どちらがよく発熱するか</h3>
+<ul class="pt"><li>材質と太さが同じなら、長いほど抵抗が大きい。発熱量は「電流 × 電流 × 抵抗」に比例する。</li>
+<li><b>直列</b>（電流が同じ）→ 抵抗の大きい、<b>長い</b>ほうがよく発熱する。実験⑥では、2分で Y が 1.8℃、X が 0.9℃ 上がっている。</li>
+<li><b>並列</b> → <b>短い</b>ほうがよく発熱する。抵抗が小さく、大きい電流が流れるからだよ。実験⑤では、2分で X が 8℃、Y が 4℃ 上がっている。</li></ul>
+<div class="memo"><b class="t">ここに注意</b>　実験①（15A）と③（7.5A）のように、電流がちがう実験どうしで温度をくらべてはいけない。くらべる前に、表の「電流」のらんが同じかを見よう。</div>
+</section>
+
+<section class="card sg">
+<h2><span class="qid">確認10 (5)</span> 実験⑦の電流計ウ・エと2分後の水の温度 <span class="type">計算</span></h2>
+<div class="ans">答え：①30A　②40A　③28.0℃　④20.9℃　⑤21.8℃</div>
+<h3>図でたしかめよう</h3>
+<div class="kz"><img src="https://komaguchi-wq.github.io/science-daily-check-v2-images-04/kaisetsu/daily-check/630-14/kz_z4_k10_j7.jpg" alt="実験⑦の回路。上の道は電熱線Xだけで実験②と同じ、下の道は電熱線XとYの直列で実験⑥と同じ"><p class="cap">乾電池は、右の出っぱりがあるほうが＋極。電流は＋極から出て、矢印の向きに流れる。</p></div>
+<h3>わかっていること</h3>
+<ul class="pt"><li>実験⑦は、電池2個に、2つの道を<b>並列</b>につないだ回路。</li>
+<li>上の道（容器1）は X だけ。電池2個に X をつないだ<b>実験②</b>と同じ。</li>
+<li>下の道（容器2・3）は X と Y の直列。電池2個に X と Y を直列につないだ<b>実験⑥</b>と同じ。</li></ul>
+<h3 class="sel">式と考え方の順</h3>
+<ol class="st"><li>① 電流計ウは上の道。実験②の電流と同じ。<span class="eq">30A</span></li>
+<li>② 下の道は実験⑥と同じ 10A。電流計エは、分かれる前の合計。<span class="eq">30 ＋ 10 ＝ 40A</span></li>
+<li>③ 容器1は、実験②の2分後と同じ。<span class="eq">28.0℃</span></li>
+<li>④⑤ 容器2・3は、実験⑥の X・Y の2分後と同じ。<span class="eq">X 20.9℃、Y 21.8℃</span></li></ol>
+<h3>いっしょにおさえる知識：実験⑥の 10A を自分で出すには</h3>
+<ul class="pt"><li>Y は X の2倍の長さだから、直列にすると <b>X の3本ぶん</b>。<span class="eq">30 ÷ 3 ＝ 10A</span> で、表と合う。</li></ul>
+<div class="memo"><b class="t">ここに注意</b>　同じ電熱線X でも、流れる電流がちがうと、水の温度もちがう（28.0℃ と 20.9℃）。</div>
+</section>
+
+<section class="card sg">
+<h2><span class="qid">確認11 (1)</span> 表1のア（断面積）とイ（長さ） <span class="type">計算</span></h2>
+<div class="ans">答え：ア＝0.2　イ＝240</div>
+<h3>図でたしかめよう</h3>
+<div class="kz"><img src="https://komaguchi-wq.github.io/science-daily-check-v2-images-04/kaisetsu/daily-check/630-14/kz_z4_k11_zu2.jpg" alt="図2のグラフで電流600mAのときの断面積を読む図と、表1の長さと電流の関係"><p class="cap">左＝問題の図2（長さ20cmの電熱線で調べた結果）。右＝問題の表1。</p></div>
+<ol class="kn"><li>表1で、図2と同じ<b>長さ20cm</b>のらんを見る。電流は 600mA。</li>
+<li>図2で、電流 600mA の高さから、線まで横に進む。</li>
+<li>そこから真下に下りて、断面積を読む。0.2mm² だよ。</li></ol>
+<h3>わかっていること</h3>
+<ul class="pt"><li>図2の線は 0 を通る直線。0.4mm² で 1200mA だから、0.1mm² あたり 300mA。</li>
+<li>表1は、長さ × 電流 がいつも 12000。電流は長さに反比例している。</li></ul>
+<h3 class="sel">式と考え方の順</h3>
+<ol class="st"><li>ア：長さ20cmで 600mA になる断面積を出す。<span class="eq">600 ÷ 300 × 0.1 ＝ 0.2mm²</span></li>
+<li>イ：長さ × 電流 ＝ 12000 を使う。<span class="eq">12000 ÷ 50 ＝ 240cm</span></li></ol>
+<p class="def"><b>確かめ</b>＝電流が 1200mA から 50mA へ、24分の1 になっている。長さは 24倍で、10 × 24 ＝ 240cm。</p>
+<h3>いっしょにおさえる知識：グラフと表をつなぐ読み方</h3>
+<ul class="pt"><li>グラフと表の<b>両方に出てくる条件</b>をさがす。ここでは「長さ20cm」が、2つをつなぐかぎ。</li>
+<li>電流の単位：<b>1A ＝ 1000mA</b>。1200mA は 1.2A だよ。</li></ul>
+<div class="memo"><b class="t">ここに注意</b>　表1の長さは 10・20・40・60・80 と、同じはばでふえていない。「次は100」と決めつけず、かけ算（長さ × 電流）で出そう。</div>
+</section>
+
+<section class="card sg">
+<h2><span class="qid">確認11 (2)</span> 図3の3つの回路の電流 <span class="type">計算</span></h2>
+<div class="ans">答え：①150mA　②600mA　③200mA</div>
+<h3>図でたしかめよう</h3>
+<div class="kz"><img src="https://komaguchi-wq.github.io/science-daily-check-v2-images-04/kaisetsu/daily-check/630-14/kz_z4_k11_zu3.jpg" alt="図3の3つの回路と、それぞれを1本の電熱線に直した図"><p class="cap">上＝問題の図3。下＝それぞれを1本の電熱線に直したもの（長さは同じ尺。「太さ」は断面積のこと）。</p></div>
+<h3>わかっていること</h3>
+<ul class="pt"><li>使うのは、長さ20cm・断面積0.1mm²の電熱線。</li>
+<li>図2より、この電熱線1本を電池1個につなぐと <b>300mA</b>。</li>
+<li>①は直列2本、②は並列2本、③は直列3本で電池が2個。</li></ul>
+<h3 class="sel">式と考え方の順</h3>
+<ol class="st"><li>① 直列2本は、長さが2倍の1本と同じ。電流は2分の1。<span class="eq">300 ÷ 2 ＝ 150mA</span></li>
+<li>② 並列2本は、1本ずつに 300mA。電流計は合計を示す。<span class="eq">300 × 2 ＝ 600mA</span></li>
+<li>③ 直列3本で電流は3分の1。電池が直列に2個なので2倍。<span class="eq">300 ÷ 3 × 2 ＝ 200mA</span></li></ol>
+<h3>いっしょにおさえる知識：同じ電熱線をふやしたとき、電池を流れる電流</h3>
+<ul class="pt"><li>直列に2本・3本 → 電流は<b>2分の1・3分の1</b>。</li>
+<li>並列に2本・3本 → 電流は<b>2倍・3倍</b>。</li>
+<li>電池を直列に2個・3個にすると、電流は2倍・3倍。</li>
+<li>考え方は、豆電球の回路とまったく同じだよ。</li></ul>
+<div class="memo"><b class="t">ここに注意</b>　③は電池の記号が2つならんでいる。電熱線の数だけでなく、<b>電池の数</b>も図で数えよう。</div>
+</section>
+
+<section class="card sg">
+<h2><span class="qid">確認11 (3)</span> 図4の電流①・②と、③の断面積 <span class="type">計算</span></h2>
+<div class="ans">答え：①400mA　②240mA　③0.5mm²</div>
+<h3>図でたしかめよう</h3>
+<div class="kz"><img src="https://komaguchi-wq.github.io/science-daily-check-v2-images-04/kaisetsu/daily-check/630-14/kz_z4_k11_zu4.jpg" alt="表1の10cm・0.2平方ミリメートルの電熱線をもとにして、図4の3本の長さと太さをくらべた図"><p class="cap">「もと」とくらべて、それぞれ何倍かを見る。「太さ」は断面積のこと。</p></div>
+<h3>わかっていること</h3>
+<ul class="pt"><li>表1（断面積0.2mm²・電池1個）：10cm で 1200mA、40cm で 300mA。</li>
+<li>電流は、長さに反比例し、断面積に比例する。電池を直列に2個にすると2倍。</li></ul>
+<h3 class="sel">式と考え方の順</h3>
+<ol class="st"><li>① 30cm・0.2mm²。もとの3倍の長さ。<span class="eq">1200 ÷ 3 ＝ 400mA</span></li>
+<li>② 50cm・0.1mm²・電池2個。長さ5倍、太さ半分、電池2倍。<span class="eq">1200 ÷ 5 ÷ 2 × 2 ＝ 240mA</span></li>
+<li>③ 40cm で 0.2mm² なら 300mA（表1）。実さいは 750mA なので、何倍かを出す。<span class="eq">750 ÷ 300 ＝ 2.5倍</span></li>
+<li>電流は断面積に比例するから、断面積も2.5倍。<span class="eq">0.2 × 2.5 ＝ 0.5mm²</span></li></ol>
+<h3>いっしょにおさえる知識：電流を決める3つのもの</h3>
+<table><tr><th style="width:34%">変えるもの</th><th style="width:33%">2倍にすると電流は</th><th style="width:33%">関係</th></tr>
+<tr><td>電熱線の長さ</td><td>2分の1</td><td>反比例</td></tr>
+<tr><td>電熱線の断面積</td><td>2倍</td><td>比例</td></tr>
+<tr><td>直列につなぐ電池の数</td><td>2倍</td><td>比例</td></tr></table>
+<div class="memo"><b class="t">ここに注意</b>　②は<b>電池が2個</b>。電熱線の数字だけを見て、「2倍」をわすれないこと。</div>
+</section>
+
+<section class="card sg">
+<h2><span class="qid">確認11 (4)</span> 図5の2つの回路の電流 <span class="type">計算</span></h2>
+<div class="ans">答え：①600mA　②200mA</div>
+<h3>図でたしかめよう</h3>
+<div class="kz"><img src="https://komaguchi-wq.github.io/science-daily-check-v2-images-04/kaisetsu/daily-check/630-14/kz_z4_k11_zu5.jpg" alt="図5の2つの回路と、②の回路を1本の電熱線に直していく順を表した図"><p class="cap">上＝問題の図5。下＝②を1本に直していく順。「太さ」は断面積のこと。</p></div>
+<ol class="kn"><li>40cm・0.2mm² は、20cm・0.1mm² と<b>抵抗が同じ</b>。長さが2倍で、太さも2倍だからだよ。</li>
+<li>20cm・0.1mm² の2本の並列は、太さが2倍の 20cm・0.2mm² の1本と同じ。</li>
+<li>左の 40cm・0.2mm² と直列につなぐと、60cm・0.2mm² の1本になる。</li></ol>
+<h3>わかっていること</h3>
+<ul class="pt"><li>電池1個で、20cm・0.1mm² → 300mA（図2）、40cm・0.2mm² → 300mA（表1）。</li></ul>
+<h3 class="sel">式と考え方の順</h3>
+<ol class="st"><li>① 2本の並列。それぞれに 300mA ずつ流れ、電流計は合計を示す。<span class="eq">300 ＋ 300 ＝ 600mA</span></li>
+<li>② 図の順に直すと、全体は 60cm・0.2mm² の1本と同じ。表1の長さ60cm を読む。<span class="eq">200mA</span></li></ol>
+<h3>いっしょにおさえる知識：抵抗が同じ電熱線</h3>
+<ul class="pt"><li>長さと太さの<b>両方を2倍</b>にすると、抵抗はもとと同じで、電流も同じになる。</li>
+<li>②の並列の2本は抵抗が同じ。だから 200mA は、100mA ずつに分かれて流れる。</li></ul>
+<div class="memo"><b class="t">ここに注意</b>　②は左の電熱線が直列。300 ＋ 300 ＋ 300 とたしてはいけないよ。</div>
+</section>
+</div>
+<div class="daimon" id="確認12-発展2"><h1 class="dtitle">630-14 確認12・発展1・発展2（電池の数と発熱・折ったニクロム線・グラフから長さの比）</h1>
+<section class="card sg">
+<h2><span class="qid">確認12 (1)</span> 乾電池を4個にしたときの水温 <span class="type">計算</span></h2>
+<div class="ans">答え：84℃</div>
+<h3>図でたしかめよう</h3>
+<div class="kz"><img src="https://komaguchi-wq.github.io/science-daily-check-v2-images-04/kaisetsu/daily-check/630-14/kz_z5_k12_1.jpg" alt="乾電池の数と、5分間で上がった温度の棒グラフ"></div>
+<h3>わかっていること</h3>
+<ul class="pt"><li>はじめの水温は20℃。表1の水温から20を引くと、上がった温度は <b>4℃・16℃・36℃</b>。</li>
+<li>4 → 16 → 36 は、<b>4×(1×1)、4×(2×2)、4×(3×3)</b> になっている。</li></ul>
+<h3 class="sel">式と考え方の順</h3>
+<ol class="st"><li>4個のときに上がる温度を出す。<span class="eq">4 × 4 × 4 ＝ 64℃</span></li>
+<li>はじめの20℃に足す。<span class="eq">20 ＋ 64 ＝ 84℃</span></li></ol>
+<h3>いっしょにおさえる知識：直列の乾電池の数と発熱</h3>
+<table><tr><th style="width:28%">直列の乾電池</th><th style="width:24%">電圧</th><th style="width:24%">電流</th><th style="width:24%">発熱量</th></tr>
+<tr><td>1個</td><td>1倍</td><td>1倍</td><td>1倍</td></tr>
+<tr><td>2個</td><td>2倍</td><td>2倍</td><td>2×2＝<b>4倍</b></td></tr>
+<tr><td>3個</td><td>3倍</td><td>3倍</td><td>3×3＝<b>9倍</b></td></tr>
+<tr class="hit"><td><b>4個</b></td><td>4倍</td><td>4倍</td><td>4×4＝<b>16倍</b></td></tr></table>
+<ul class="pt"><li><b>発熱量＝電流 × 電流 × 抵抗</b>。同じ電熱線なら抵抗は変わらない。電流が2倍なら、2×2で4倍だよ。</li>
+<li>乾電池を<b>並列</b>に増やしても、電熱線にかかる電圧は1個のときと同じ。電流も発熱量も変わらない。</li></ul>
+<div class="memo"><b class="t">ここに注意</b>　表の水温（24・36・56）をそのままくらべても、きまりは見えないよ。先に20を引いて「上がった温度」に直そう。</div>
+</section>
+
+<section class="card sg">
+<h2><span class="qid">確認12 (2)</span> 水50g・4分間のときの水温 <span class="type">計算</span></h2>
+<div class="ans">答え：26.4℃</div>
+<h3>図でたしかめよう</h3>
+<div class="kz"><img src="https://komaguchi-wq.github.io/science-daily-check-v2-images-04/kaisetsu/daily-check/630-14/kz_z5_k12_2.jpg" alt="水100gを5分あたためたときと、水50gを4分あたためたときのくらべ"></div>
+<h3>わかっていること</h3>
+<ul class="pt"><li>電熱線Aと乾電池1個 → 水100gを5分で<b>4℃</b>上げる（表1）。</li>
+<li>変わったのは、水の重さ（100g → 50g）と時間（5分 → 4分）の2つだけ。</li></ul>
+<h3 class="sel">式と考え方の順</h3>
+<ol class="st"><li>水が半分なので、上がる温度は2倍。<span class="eq">4 × 2 ＝ 8℃</span></li>
+<li>時間が 4/5 なので、上がる温度も 4/5。<span class="eq">8 × 4/5 ＝ 6.4℃</span></li>
+<li>はじめの20℃に足す。<span class="eq">20 ＋ 6.4 ＝ 26.4℃</span></li></ol>
+<p class="def"><b>確かめ</b>＝熱の量（水の重さ×上がった温度）で考える。5分で 100×4＝400 → 1分で80 → 4分で320。320÷50＝6.4℃。</p>
+<h3>いっしょにおさえる知識：水の温度の上がり方を決める3つ</h3>
+<table><tr><th style="width:34%">変えるもの</th><th style="width:33%">2倍にすると</th><th style="width:33%">関係</th></tr>
+<tr><td>電熱線の発熱量</td><td>上がる温度は2倍</td><td>比例</td></tr>
+<tr><td>電流を流す時間</td><td>上がる温度は2倍</td><td>比例</td></tr>
+<tr class="hit"><td><b>水の重さ</b></td><td>上がる温度は <b>1/2</b></td><td><b>反比例</b></td></tr></table>
+<ul class="pt"><li>水1gの温度を1℃上げる熱の量が、1カロリーだよ。</li></ul>
+<div class="memo"><b class="t">ここに注意</b>　水が<b>少ない</b>ほど、温度はよく上がる。「50gだから半分」としないようにしよう。</div>
+</section>
+
+<section class="card sg">
+<h2><span class="qid">確認12 (3)</span> AとBを並列につないだときの水温 <span class="type">計算</span></h2>
+<div class="ans">答え：32℃</div>
+<h3>図でたしかめよう</h3>
+<div class="kz"><img src="https://komaguchi-wq.github.io/science-daily-check-v2-images-04/kaisetsu/daily-check/630-14/kz_z5_k12_3.jpg" alt="電熱線AとBを並列につないだ回路と、それぞれの電流と発熱"><p class="cap">乾電池は、出っぱりのあるほうが＋極。赤い矢印は電流の向き。</p></div>
+<h3>わかっていること</h3>
+<ul class="pt"><li>Bは、Aと同じ太さで長さが半分。だから、同じ電池につなぐと電流は<b>Aの2倍</b>流れる。</li>
+<li>並列なので、AにもBにも乾電池1個分の電圧がかかる。Aは図1のときと同じはたらきをする。</li></ul>
+<h3 class="sel">式と考え方の順</h3>
+<ol class="st"><li>Aが5分で上げる温度は、表1と同じ4℃。Bは電流が2倍なので、発熱量も2倍。<span class="eq">4 × 2 ＝ 8℃</span></li>
+<li>同じ水に入っているので足す。<span class="eq">4 ＋ 8 ＝ 12℃</span></li>
+<li>はじめの20℃に足す。<span class="eq">20 ＋ 12 ＝ 32℃</span></li></ol>
+<h3>いっしょにおさえる知識：長い電熱線と短い電熱線、どちらがよく発熱する？</h3>
+<table><tr><th style="width:18%">つなぎ方</th><th style="width:30%">同じになるもの</th><th style="width:26%">よく発熱するのは</th><th style="width:26%">わけ</th></tr>
+<tr class="hit"><td><b>並列</b></td><td>かかる電圧</td><td><b>短い</b>ほう（太いほう）</td><td>電流が多く流れるから</td></tr>
+<tr><td>直列</td><td>流れる電流</td><td><b>長い</b>ほう（細いほう）</td><td>抵抗が大きいから</td></tr></table>
+<ul class="pt"><li>抵抗＝電流の通しにくさ。電熱線が長いほど大きく、太いほど小さい。</li>
+<li>解答冊子は「発熱量＝電流 × 電流 × 抵抗」でくらべている。A＝1×1×2＝2、B＝2×2×1＝4 で、やはりBが2倍だね。</li></ul>
+<div class="memo"><b class="t">ここに注意</b>　「短いBは発熱量が小さい」と考えやすいけれど、並列では逆だよ。短いほうが電流がたくさん流れて、よく発熱する。</div>
+</section>
+
+<section class="card sg">
+<h2><span class="qid">確認12 (4)</span> A2本とB1本・乾電池2個のときの水温 <span class="type">計算</span></h2>
+<div class="ans">答え：23.2℃</div>
+<h3>図でたしかめよう</h3>
+<div class="kz"><img src="https://komaguchi-wq.github.io/science-daily-check-v2-images-04/kaisetsu/daily-check/630-14/kz_z5_k12_4.jpg" alt="図3の回路を、電熱線A1本と同じ回路にかき直していく図"></div>
+<ol class="kn"><li>図3は、Aの2本が並列で、そこにBが直列につながっている。</li>
+<li>Aの2本の並列は「太さ2倍のA」と同じ。抵抗は半分になって、<b>B1本と同じ</b>になる。</li>
+<li>B2本分の直列は、長さが2倍のB＝<b>A1本と同じ</b>。だから、乾電池2個にA1本をつないだ回路と同じ発熱量になるよ。</li></ol>
+<h3 class="sel">式と考え方の順</h3>
+<ol class="st"><li>乾電池2個とA1本なら、水100g・5分で上がる温度は表1から。<span class="eq">36 − 20 ＝ 16℃</span></li>
+<li>水が200g（2倍）なので 1/2。<span class="eq">16 × 1/2 ＝ 8℃</span></li>
+<li>時間が2分（5分の 2/5）なので 2/5。<span class="eq">8 × 2/5 ＝ 3.2℃</span></li>
+<li>はじめの20℃に足す。<span class="eq">20 ＋ 3.2 ＝ 23.2℃</span></li></ol>
+<h3>いっしょにおさえる知識：同じ電熱線2本をつないだときの抵抗</h3>
+<table><tr><th style="width:20%">つなぎ方</th><th style="width:40%">1本にたとえると</th><th style="width:40%">全体の抵抗</th></tr>
+<tr><td>直列</td><td><b>長さ</b>が2倍の電熱線</td><td>2倍（足し算になる）</td></tr>
+<tr><td>並列</td><td><b>太さ</b>が2倍の電熱線</td><td>1/2</td></tr></table>
+<ul class="pt"><li>こみ入った回路は、並列の所から先に1本にまとめて、次に直列を足す。</li>
+<li>電熱線が全部同じ水に入っているときは、回路全体の発熱量だけ分かれば水温が出せる。</li></ul>
+<div class="memo"><b class="t">ここに注意</b>　変わった条件が3つある（電池2個・水200g・2分）。1つずつ順にかけていこう。水の量と時間を直し忘れると、上がる温度が16℃のままになってしまうよ。</div>
+</section>
+
+<section class="card sg">
+<h2><span class="qid">発展1 (1)</span> はさむ長さ15cmのときの電流と水温 <span class="type">計算</span></h2>
+<div class="ans">答え：①60　②36</div>
+<h3>図でたしかめよう</h3>
+<div class="kz"><img src="https://komaguchi-wq.github.io/science-daily-check-v2-images-04/kaisetsu/daily-check/630-14/kz_z5_h1_1.jpg" alt="はさむ長さと電流、5分間で上がる温度の関係"></div>
+<h3>わかっていること</h3>
+<ul class="pt"><li>長さが 1/2、1/3 になると、電流は2倍、3倍（15 → 30 → 45mA）。長さと電流は<b>反比例</b>。</li>
+<li>はじめは20℃。上がった温度は 4℃ → 8℃ → 12℃ で、電流に<b>比例</b>している。</li></ul>
+<h3 class="sel">式と考え方の順</h3>
+<ol class="st"><li>15cmは60cmの 1/4。電流は4倍。<span class="eq">15 × 4 ＝ 60mA</span>（①）</li>
+<li>上がる温度も4倍。<span class="eq">4 × 4 ＝ 16℃</span></li>
+<li>はじめの20℃に足す。<span class="eq">20 ＋ 16 ＝ 36℃</span>（②）</li></ol>
+<p class="def"><b>確かめ</b>＝反比例なので「長さ × 電流」がいつも同じ。60×15＝30×30＝20×45＝900。900÷15＝60mA。</p>
+<h3>いっしょにおさえる知識：電熱線の形と電流（同じ電池につなぐとき）</h3>
+<table><tr><th style="width:34%">変えるもの</th><th style="width:33%">2倍にすると電流は</th><th style="width:33%">関係</th></tr>
+<tr class="hit"><td><b>長さ</b></td><td><b>1/2</b></td><td>反比例</td></tr>
+<tr><td>太さ（断面積）</td><td>2倍</td><td>比例</td></tr></table>
+<ul class="pt"><li>同じ電池につなぐなら、電流が多く流れる電熱線ほどよく発熱する。<b>短いほど</b>よく発熱するよ。</li></ul>
+<div class="memo"><b class="t">ここに注意</b>　②は「水温」を聞いている。上がった16℃で止めずに、20℃を足して36℃と答えよう。</div>
+</section>
+
+<section class="card sg">
+<h2><span class="qid">発展1 (2)</span> はさむ長さ50cm・水400cm³のときの水温 <span class="type">計算</span></h2>
+<div class="ans">答え：32℃</div>
+<h3>図でたしかめよう</h3>
+<div class="kz"><img src="https://komaguchi-wq.github.io/science-daily-check-v2-images-04/kaisetsu/daily-check/630-14/kz_z5_h1_2.jpg" alt="50cmのときの電流を出し、水1000立方センチメートルと400立方センチメートルで上がる温度をくらべる図"></div>
+<h3>わかっていること</h3>
+<ul class="pt"><li>60cmのとき：電流15mA、水1000cm³を5分で4℃上げる（表1）。</li>
+<li>変わったのは、はさむ長さ（60cm → 50cm）と水の量（1000cm³ → 400cm³）。時間は5分のまま。</li></ul>
+<h3 class="sel">式と考え方の順</h3>
+<ol class="st"><li>長さが 5/6 なので、電流は 6/5 倍。<span class="eq">15 × 6/5 ＝ 18mA</span></li>
+<li>発熱量は電流に比例。水1000cm³なら <span class="eq">4 × 18/15 ＝ 4.8℃</span></li>
+<li>水が 2/5 なので、上がる温度は 5/2 倍。<span class="eq">4.8 × 5/2 ＝ 12℃</span></li>
+<li>はじめの20℃に足す。<span class="eq">20 ＋ 12 ＝ 32℃</span></li></ol>
+<p class="def"><b>1つの式で</b>＝4 × 60/50 × 1000/400 ＝ 12℃。長さも水の量も、上がる温度とは反比例だから、どちらも分数をひっくり返してかける。</p>
+<h3>いっしょにおさえる知識：反比例の計算のしかた</h3>
+<ul class="pt"><li>反比例するものが a/b 倍になったら、相手は <b>b/a 倍</b>（逆数をかける）。</li>
+<li>水1cm³の重さは1g。水400cm³＝400gだよ。</li>
+<li>1000cm³ → 400cm³ は「600へった」ではなく「2/5 倍」と、<b>何倍か</b>でとらえよう。</li></ul>
+<div class="memo"><b class="t">ここに注意</b>　50cmは表1にない長さ。となりの60cmと30cmの間をとる（平均する）のではなく、反比例で電流を計算しよう。</div>
+</section>
+
+<section class="card sg">
+<h2><span class="qid">発展1 (3)</span> 3本に折ったときの電流と水温 <span class="type">計算</span></h2>
+<div class="ans">答え：①135　②56</div>
+<h3>図でたしかめよう</h3>
+<div class="kz"><img src="https://komaguchi-wq.github.io/science-daily-check-v2-images-04/kaisetsu/daily-check/630-14/kz_z5_h1_3.jpg" alt="ニクロム線を折らないとき、2つに折ったとき、3つに折ったときの長さ・太さ・電流"></div>
+<h3>わかっていること</h3>
+<ul class="pt"><li>2つに折ると、長さは 1/2、太さは2倍。電流は 15mA → 60mA で<b>4倍</b>（2×2）。</li>
+<li>水温は 24℃ → 36℃。上がった温度は 4℃ → 16℃ で、これも4倍。発熱量は電流に比例している。</li></ul>
+<h3 class="sel">式と考え方の順</h3>
+<ol class="st"><li>3つに折ると、長さは 1/3 で電流3倍、太さは3倍で電流3倍。<span class="eq">15 × 3 × 3 ＝ 135mA</span>（①）</li>
+<li>上がる温度も 3×3＝9倍。<span class="eq">4 × 9 ＝ 36℃</span></li>
+<li>はじめの20℃に足す。<span class="eq">20 ＋ 36 ＝ 56℃</span>（②）</li></ol>
+<h3>いっしょにおさえる知識：同じ電熱線2本のつなぎ方と、電池から流れる電流</h3>
+<table><tr><th style="width:26%">つなぎ方</th><th style="width:40%">1本にたとえると</th><th style="width:34%">電池から流れる電流</th></tr>
+<tr><td>1本だけ</td><td>―</td><td>1</td></tr>
+<tr><td>2本を直列</td><td>長さ2倍</td><td>1/2</td></tr>
+<tr class="hit"><td><b>2本を並列</b></td><td><b>太さ2倍</b></td><td><b>2</b></td></tr></table>
+<ul class="pt"><li>折って重ねたニクロム線は、短い線を並列につないだのと同じだよ。</li>
+<li>60cmを2つに折る＝30cmの線2本の並列。30cm1本で30mA（表1）、2本分で60mA。表2と合うね。</li></ul>
+<div class="memo"><b class="t">ここに注意</b>　3つに折ったとき「3倍」で止めて45mAとしないこと。<b>短くなる分</b>と<b>太くなる分</b>の両方で3倍ずつ、合わせて9倍だよ。</div>
+</section>
+
+<section class="card sg">
+<h2><span class="qid">発展1 (4)</span> 一部を折ったニクロム線の考え方（①〜④） <span class="type">計算</span></h2>
+<div class="ans">答え：①2　②4　③15　④45</div>
+<h3>図でたしかめよう</h3>
+<div class="kz"><img src="https://komaguchi-wq.github.io/science-daily-check-v2-images-04/kaisetsu/daily-check/630-14/kz_z5_h1_4.jpg" alt="全体の長さが50センチメートルのとき、2本に折った部分を1本に直した図"></div>
+<h3 class="sel">空らんを1つずつ見ると</h3>
+<table><tr><th style="width:9%"></th><th style="width:15%">答え</th><th style="width:76%">どこから分かるか</th></tr>
+<tr><td class="c">①</td><td><b>2</b></td><td>表1：60cm → 30cm で、15mA → 30mA。長さが 1/2 で電流は2倍。</td></tr>
+<tr><td class="c">②</td><td><b>4</b></td><td>表2：1本 → 2本に折ると、15mA → 60mA。長さが 1/2 で太さが2倍なので、2×2＝4倍。</td></tr>
+<tr><td class="c">③</td><td><b>15</b></td><td>2本に折ったときの電流は60mA。表1で60mAになるのは、はさむ長さが15cmのとき（(1)の①）。</td></tr>
+<tr class="hit"><td class="c">④</td><td><b>45</b></td><td>30cmの2本折り＝15cmの1本。つまり、2本に折った部分は<b>半分の長さの1本</b>と同じ。10cmの2本折りは5cmの1本になる。40＋5＝45cm。</td></tr></table>
+<h3>いっしょにおさえる知識：表3を全部「1本」に直すと</h3>
+<table><tr><th style="width:20%">全体の長さ</th><th style="width:20%">2本の部分</th><th style="width:20%">1本の部分</th><th style="width:20%">1本に直した長さ</th><th style="width:20%">電流</th></tr>
+<tr><td>60cm</td><td>0cm</td><td>60cm</td><td>60cm</td><td>15mA</td></tr>
+<tr class="hit"><td><b>50cm</b></td><td>10cm</td><td>40cm</td><td>40＋5＝<b>45cm</b></td><td>20mA（900÷45）</td></tr>
+<tr><td>40cm</td><td>20cm</td><td>20cm</td><td>20＋10＝30cm</td><td>30mA</td></tr>
+<tr><td>30cm</td><td>30cm</td><td>0cm</td><td>15cm</td><td>60mA</td></tr></table>
+<ul class="pt"><li>2本の部分＝60−全体の長さ。1本に直すと、どの行も「長さ×電流＝900」に合うね。</li></ul>
+<div class="memo"><b class="t">ここに注意</b>　④で「50cmから10cmを引いて40cm」としないこと。2本の部分も電流の通り道として残っている。5cm分として数えよう。</div>
+</section>
+
+<section class="card sg">
+<h2><span class="qid">発展1 (5)</span> 全体の長さ36cmのときの電流 <span class="type">計算</span></h2>
+<div class="ans">答え：37.5mA</div>
+<h3>図でたしかめよう</h3>
+<div class="kz"><img src="https://komaguchi-wq.github.io/science-daily-check-v2-images-04/kaisetsu/daily-check/630-14/kz_z5_h1_5.jpg" alt="全体の長さが36センチメートルのとき、2本に折った部分を1本に直した図"></div>
+<h3>わかっていること</h3>
+<ul class="pt"><li>ニクロム線は全部で60cm。全体の長さを36cmにすると、あまった分が重なって2本になる。</li>
+<li>2本に折った部分は、半分の長さの1本と同じ（(4)）。</li>
+<li>1本のニクロム線では、60cmで15mA。長さと電流は反比例。</li></ul>
+<h3 class="sel">式と考え方の順</h3>
+<ol class="st"><li>2本に折った部分の長さ。<span class="eq">60 − 36 ＝ 24cm</span></li>
+<li>1本のままの部分の長さ。<span class="eq">36 − 24 ＝ 12cm</span></li>
+<li>2本の部分を1本に直す。<span class="eq">24 ÷ 2 ＝ 12cm</span></li>
+<li>全体を1本に直した長さ。<span class="eq">12 ＋ 12 ＝ 24cm</span></li>
+<li>60cmのときの 60/24 倍の電流が流れる。<span class="eq">15 × 60/24 ＝ 37.5mA</span></li></ol>
+<h3>いっしょにおさえる知識：折った部分の長さの出し方</h3>
+<ul class="pt"><li>使った線の長さで確かめよう。1本の部分12cm＋2本の部分 24×2＝48cm で、合わせて60cm。</li>
+<li>「長さ × 電流 ＝ 900」を使ってもよい。<b>900 ÷ 24 ＝ 37.5mA</b>。</li>
+<li>答えが小数になっても、計算が合っていればそのまま答えてよいよ。</li></ul>
+<div class="memo"><b class="t">ここに注意</b>　2本の部分を「36cmの半分の18cm」と決めつけないこと。全体の長さによって変わるので、毎回「60−全体の長さ」で出そう。</div>
+</section>
+
+<section class="card sg">
+<h2><span class="qid">発展2 (1)</span> 電熱線Bで60℃にするまでの時間 <span class="type">計算</span></h2>
+<div class="ans">答え：16分</div>
+<h3>図でたしかめよう</h3>
+<div class="kzrow"><div class="kz w50"><img src="https://komaguchi-wq.github.io/science-daily-check-v2-images-04/kaisetsu/daily-check/630-14/kz_z5_h2_1.jpg" alt="電熱線Bのグラフを60度までのばした図"><p class="cap">図2のBのグラフを、同じかたむきで先までのばしたもの。</p></div>
+<div class="kt"><h3>わかっていること</h3>
+<ul class="pt"><li>Bのグラフは、<b>2分で25℃</b>の所を通る。2分で5℃上がるということだよ。</li>
+<li>グラフはまっすぐな線。上がる温度は時間に比例する。</li>
+<li>上げたい温度は、20℃から60℃までの<b>40℃</b>。</li></ul>
+<h3 class="sel">式と考え方の順</h3>
+<ol class="st"><li>上げる温度。<span class="eq">60 − 20 ＝ 40℃</span></li>
+<li>40℃は5℃の何倍か。<span class="eq">40 ÷ 5 ＝ 8倍</span></li>
+<li>時間も8倍。<span class="eq">2 × 8 ＝ 16分</span></li></ol></div></div>
+<h3>いっしょにおさえる知識：図2の3本を同じ見方でくらべる</h3>
+<table><tr><th style="width:22%">電熱線</th><th style="width:39%">6分で上がる温度</th><th style="width:39%">10℃上げるのにかかる時間</th></tr>
+<tr><td>A</td><td>30℃（20 → 50℃）</td><td>2分</td></tr>
+<tr class="hit"><td><b>B</b></td><td>15℃（20 → 35℃）</td><td><b>4分</b></td></tr>
+<tr><td>C</td><td>10℃（20 → 30℃）</td><td>6分</td></tr></table>
+<ul class="pt"><li>グラフは、線がます目の角をちょうど通る所で読むと正確だよ。</li>
+<li>Bは4分で10℃。40℃なら 4×4＝16分、と出してもよい。</li></ul>
+<div class="memo"><b class="t">ここに注意</b>　60÷5 や 60÷2.5 としないこと。グラフは20℃から始まっている。「上げる温度」は40℃だよ。</div>
+</section>
+
+<section class="card sg">
+<h2><span class="qid">発展2 (2)</span> 電熱線A・B・Cの長さの比 <span class="type">計算</span></h2>
+<div class="ans">答え：1：2：3</div>
+<h3>図でたしかめよう</h3>
+<div class="kz"><img src="https://komaguchi-wq.github.io/science-daily-check-v2-images-04/kaisetsu/daily-check/630-14/kz_z5_h2_2.jpg" alt="図2のグラフの6分の所の読み取りと、電熱線A・B・Cの長さの比"></div>
+<h3>わかっていること</h3>
+<ul class="pt"><li>水はどれも100g。上がった温度の比が<b>発熱量の比</b>で、電池が同じなので<b>電流の比</b>でもある。</li>
+<li>太さが同じなら、電流は長さに<b>反比例</b>する。</li></ul>
+<h3 class="sel">式と考え方の順</h3>
+<ol class="st"><li>6分で上がった温度を読む。<span class="eq">A 30℃・B 15℃・C 10℃</span></li>
+<li>発熱量（＝電流）の比にする。<span class="eq">30：15：10 ＝ 6：3：2</span></li>
+<li>長さの比は逆比。<span class="eq">1/6：1/3：1/2 ＝ 1：2：3</span></li></ol>
+<h3>いっしょにおさえる知識：長さから発熱までのつながり（同じ電池に1本ずつつなぐとき）</h3>
+<table><tr><th style="width:16%">電熱線</th><th style="width:21%">長さ</th><th style="width:21%">抵抗</th><th style="width:21%">電流</th><th style="width:21%">発熱量</th></tr>
+<tr><td>A</td><td>1</td><td>1</td><td>6</td><td>6</td></tr>
+<tr><td>B</td><td>2</td><td>2</td><td>3</td><td>3</td></tr>
+<tr><td>C</td><td>3</td><td>3</td><td>2</td><td>2</td></tr></table>
+<ul class="pt"><li>長さと抵抗は比例。抵抗と電流は反比例。電流と発熱量は比例（電池が同じとき）。</li></ul>
+<div class="memo"><b class="t">ここに注意</b>　6：3：2 の逆比を、ならび順を逆にした 2：3：6 としないこと。逆比は「逆数の比」だよ。よく温まるAがいちばん短い、と向きも確かめよう。</div>
+</section>
+
+<section class="card sg">
+<h2><span class="qid">発展2 (3)</span> 3本を並列にして水200gに入れたときの水温 <span class="type">計算</span></h2>
+<div class="ans">答え：47.5℃</div>
+<h3>図でたしかめよう</h3>
+<div class="kz"><img src="https://komaguchi-wq.github.io/science-daily-check-v2-images-04/kaisetsu/daily-check/630-14/kz_z5_h2_3.jpg" alt="電熱線A・B・Cを並列につないで水200グラムに入れた回路と、発熱の足し算"></div>
+<h3>わかっていること</h3>
+<ul class="pt"><li>並列なので、どの電熱線にも図1と同じ電圧がかかる。A・B・Cは、1本ずつつないだときと<b>同じ発熱量</b>になる。</li>
+<li>水100gを6分あたためると、Aは30℃、Bは15℃、Cは10℃上げる（図2）。</li>
+<li>水は200g。3本とも同じ水の中にある。</li></ul>
+<h3 class="sel">式と考え方の順</h3>
+<ol class="st"><li>水が100gだとしたら、3本合わせて <span class="eq">30 ＋ 15 ＋ 10 ＝ 55℃</span></li>
+<li>水が2倍なので、上がる温度は 1/2。<span class="eq">55 ÷ 2 ＝ 27.5℃</span></li>
+<li>はじめの20℃に足す。<span class="eq">20 ＋ 27.5 ＝ 47.5℃</span></li></ol>
+<h3>いっしょにおさえる知識：並列につないだ電熱線</h3>
+<ul class="pt"><li>並列では、1本1本が「1本だけつないだとき」と同じ電流・同じ発熱量になる。ほかの電熱線を足しても、じゃまされない。</li>
+<li>電池から流れ出る電流は、それぞれの電流の<b>合計</b>。そのぶん電池は早く使えなくなる。</li>
+<li>家のコンセントにつなぐ電気器具も、並列つなぎだよ。</li></ul>
+<div class="memo"><b class="t">ここに注意</b>　図2の水温（50・35・30℃）を足さないこと。足すのは「上がった温度」の30・15・10。水が200gになっていることも忘れずに。</div>
+</section>
+
+<section class="card sg">
+<h2><span class="qid">発展2 (4)</span> 直列につないだときのA・Cの水温 <span class="type">計算</span></h2>
+<div class="ans">答え：A 27.5℃　C 42.5℃</div>
+<h3>図でたしかめよう</h3>
+<div class="kz"><img src="https://komaguchi-wq.github.io/science-daily-check-v2-images-04/kaisetsu/daily-check/630-14/kz_z5_h2_4.jpg" alt="電熱線A・B・Cを直列につなぎ、別々の容器の水に入れた回路と、発熱の比"></div>
+<h3>わかっていること</h3>
+<ul class="pt"><li>直列なので、A・B・Cに流れる電流は<b>同じ大きさ</b>。</li>
+<li>電流が同じとき、発熱量は抵抗に比例する。抵抗の比は長さの比と同じで 1：2：3（(2)）。</li>
+<li>水はどれも100gで、電流を流した時間も同じ。Bの水は 35−20＝<b>15℃</b>上がった。</li></ul>
+<h3 class="sel">式と考え方の順</h3>
+<ol class="st"><li>上がる温度の比は A：B：C ＝ 1：2：3。Bの15℃が「2」に当たる。<span class="eq">15 ÷ 2 ＝ 7.5℃</span>（1つ分）</li>
+<li>Aの水温。<span class="eq">20 ＋ 7.5 ＝ 27.5℃</span></li>
+<li>Cは3つ分。<span class="eq">7.5 × 3 ＝ 22.5℃</span></li>
+<li>Cの水温。<span class="eq">20 ＋ 22.5 ＝ 42.5℃</span></li></ol>
+<h3>いっしょにおさえる知識：直列につないだ電熱線</h3>
+<ul class="pt"><li>直列では、発熱量の大小が1本ずつのときと<b>逆</b>になる。1本ずつではAがいちばんよく温まったのに、直列ではCがいちばんよく温まる。</li>
+<li>直列にすると全体の抵抗が大きくなり、電流は1本ずつのときより小さくなる。だから図2のグラフの数字は、そのままは使えない。</li>
+<li>何分流したかは分からなくてよい。3つとも同じ時間なので、比だけで解けるよ。</li></ul>
+<div class="memo"><b class="t">ここに注意</b>　図2と同じ 6：3：2 で分けて、Aを50℃などとしないこと。あの比は「同じ電圧」のときのもの。直列は「同じ電流」なので、抵抗の比 1：2：3 を使う。</div>
+</section>
+
+<section class="card sg">
+<h2><span class="qid">発展2 (5)</span> アの電流はイの電流の何倍か <span class="type">計算</span></h2>
+<div class="ans">答え：11倍</div>
+<h3>図でたしかめよう</h3>
+<div class="kz"><img src="https://komaguchi-wq.github.io/science-daily-check-v2-images-04/kaisetsu/daily-check/630-14/kz_z5_h2_5.jpg" alt="並列回路のアを流れる電流と、直列回路のイを流れる電流のくらべ"></div>
+<h3>わかっていること</h3>
+<ul class="pt"><li>(2)から、1本ずつのときの電流は A⑥・B③・C②。抵抗の比は 1：2：3。</li>
+<li>アは3本に分かれる前なので、全部の電流が通る。</li></ul>
+<h3 class="sel">式と考え方の順</h3>
+<ol class="st"><li>アの電流は3本の電流の合計。<span class="eq">⑥ ＋ ③ ＋ ② ＝ ⑪</span></li>
+<li>直列の全体の抵抗は足し算。<span class="eq">1 ＋ 2 ＋ 3 ＝ 6</span></li>
+<li>抵抗1（Aだけ）で⑥。抵抗が6倍だと電流は 1/6。<span class="eq">⑥ ÷ 6 ＝ ①</span>（イの電流）</li>
+<li>くらべる。<span class="eq">⑪ ÷ ① ＝ 11倍</span></li></ol>
+<p class="def"><b>解答冊子とのつながり</b>＝冊子はAの電流を1とおき、ア 11/6、イ 1/6。6倍すると⑪と①。</p>
+<h3>いっしょにおさえる知識：つなぎ方ごとの、電池から流れる電流</h3>
+<table><tr><th style="width:34%">つなぐもの</th><th style="width:33%">全体の抵抗</th><th style="width:33%">電池から流れる電流</th></tr>
+<tr><td>1本だけ（A／B／C）</td><td>1／2／3</td><td>⑥／③／②</td></tr>
+<tr class="hit"><td><b>A・B・Cを並列</b></td><td>どれよりも小さい</td><td>⑥＋③＋②＝<b>⑪</b></td></tr>
+<tr class="hit"><td><b>A・B・Cを直列</b></td><td>1＋2＋3＝6</td><td>⑥÷6＝<b>①</b></td></tr></table>
+<ul class="pt"><li>並列は<b>電流</b>を足す。直列は<b>抵抗</b>を足す。</li></ul>
+<div class="memo"><b class="t">ここに注意</b>　直列の電流を「⑥・③・②のうちいちばん小さい②」としないこと。3本分の抵抗がかかるので、どの1本のときよりも小さくなる。</div>
+</section>
+</div>
+<div class="daimon" id="発展3"><h1 class="dtitle">630-14 発展3（直列と並列がまざった回路の発熱・電力とオームの法則）</h1>
+<section class="card sg">
+<h2><span class="qid">発展3 (1)</span> A〜Dを発熱量の大きい順に <span class="type">記号選択</span></h2>
+<div class="ans">答え：D・C・A・B</div>
+<h3>図でたしかめよう</h3>
+<div class="kz"><img src="https://komaguchi-wq.github.io/science-daily-check-v2-images-04/kaisetsu/daily-check/630-14/kz_z6_h3_1.jpg" alt="図1の回路に、電熱線A〜Dの抵抗の比と、3つの道を流れる電流の比をかき足した図"><p class="cap">数字はすべて比。電源の電圧を6とおくと、わり算がしやすいよ。</p></div>
+<ol class="kn">
+<li>上の道は、AとBの<b>直列</b>。抵抗は 2＋1＝3 なので、電流は 6÷3＝<b>2</b>。AにもBにも同じ2が流れる。</li>
+<li>まん中の道はCだけ。抵抗は2なので、電流は 6÷2＝<b>3</b>。</li>
+<li>下の道はDだけ。抵抗は1なので、電流は 6÷1＝<b>6</b>。いちばん多く流れる。</li>
+</ol>
+<h3>わかっていること</h3>
+<ul class="pt">
+<li>AとCは10cm、BとDは5cm。太さが同じなら、抵抗は長さに比例する。抵抗の比は A：B：C：D＝<b>2：1：2：1</b>。</li>
+<li>会話文より、発熱量は<b>電流 × 電流 × 抵抗</b>に比例する。</li>
+</ul>
+<h3 class="sel">式と考え方の順</h3>
+<table><tr><th style="width:16%">電熱線</th><th style="width:16%">抵抗</th><th style="width:16%">電流</th><th style="width:52%">発熱量（電流 × 電流 × 抵抗）</th></tr>
+<tr class="hit"><td><b>D</b></td><td>1</td><td>6</td><td><span class="eq">6 × 6 × 1 ＝ 36</span>　いちばん大きい</td></tr>
+<tr><td>C</td><td>2</td><td>3</td><td><span class="eq">3 × 3 × 2 ＝ 18</span></td></tr>
+<tr><td>A</td><td>2</td><td>2</td><td><span class="eq">2 × 2 × 2 ＝ 8</span></td></tr>
+<tr><td>B</td><td>1</td><td>2</td><td><span class="eq">2 × 2 × 1 ＝ 4</span></td></tr></table>
+<p>36 ＞ 18 ＞ 8 ＞ 4 なので、大きい順に D・C・A・B だよ。会話文の「CやDの方が、AとBを合わせたよりも大きい」（18も36も、8＋4＝12 より大きい）、「AとBではAの方が大きい」とも合っているね。</p>
+<h3>いっしょにおさえる知識：直列と並列の発熱</h3>
+<table><tr><th style="width:18%"></th><th style="width:30%">同じになるもの</th><th style="width:52%">発熱が大きいのは</th></tr>
+<tr><td>直列（AとB）</td><td><b>電流</b>が同じ</td><td>抵抗が<b>大きい</b>ほう（長い・細い電熱線）</td></tr>
+<tr><td>並列（CとD）</td><td><b>電圧</b>が同じ</td><td>抵抗が<b>小さい</b>ほう（短い・太い電熱線）。電流が多く流れるから</td></tr></table>
+<ul class="pt"><li>電熱線の抵抗は、<b>長さに比例</b>し、<b>太さ（断面積）に反比例</b>する。</li>
+<li>直列につなぐと、抵抗は<b>たし算</b>になる（2＋1＝3）。</li></ul>
+<div class="memo"><b class="t">ここに注意</b>　AとBは、電源の電圧6を2つで分け合っている。だから、AやBに電圧6がそのままかかると考えてはいけないよ。先に「道ごとの電流」を出そう。</div>
+</section>
+
+<section class="card sg">
+<h2><span class="qid">発展3 (2)</span> 「電流と抵抗に比例」だとしたら、どんな順？ <span class="type">記号選択</span></h2>
+<div class="ans">答え：C＝D・A・B</div>
+<h3>図でたしかめよう</h3>
+<div class="kz"><img src="https://komaguchi-wq.github.io/science-daily-check-v2-images-04/kaisetsu/daily-check/630-14/kz_z6_h3_2.jpg" alt="左は電流×電流×抵抗で求めた発熱の比の棒グラフ、右は電流×抵抗で求めた比の棒グラフ"><p class="cap">左＝(1)の正しいきまり。右＝下線部「発熱量は電流と抵抗に比例する」で計算したもの。棒の長さの目もりは、左と右でちがうよ。</p></div>
+<h3>わかっていること</h3>
+<ul class="pt">
+<li>下線部の考えでは、発熱量は<b>電流 × 抵抗</b>に比例する（電流は1回だけかける）。</li>
+<li>抵抗と電流の比は(1)と同じ。抵抗は A2・B1・C2・D1、電流は A2・B2・C3・D6。</li>
+</ul>
+<h3 class="sel">式と考え方の順</h3>
+<ol class="st">
+<li>Cを出す。<span class="eq">3 × 2 ＝ 6</span></li>
+<li>Dを出す。<span class="eq">6 × 1 ＝ 6</span>　Cと<b>同じ</b>になる。</li>
+<li>Aを出す。<span class="eq">2 × 2 ＝ 4</span></li>
+<li>Bを出す。<span class="eq">2 × 1 ＝ 2</span></li>
+<li>6＝6 ＞ 4 ＞ 2。同じものは「＝」でつなぐ決まりなので、<b>C＝D・A・B</b>。</li>
+</ol>
+<h3>いっしょにおさえる知識：なぜCとDが同じになるのか</h3>
+<ul class="pt">
+<li>CとDは並列なので、かかる電圧が同じ。抵抗が<b>2倍</b>になると、電流は<b>半分</b>になる（反比例）。</li>
+<li>だから「電流 × 抵抗」は、いつも同じ数になる。この数は、じつは<b>電圧</b>そのものだよ（電圧＝電流×抵抗）。</li>
+<li>実際には、Dのほうが多く発熱する。電流を<b>もう1回</b>かけると、電流の多いDが大きくなる。これが正しいきまりだね。</li>
+</ul>
+<div class="memo"><b class="t">ここに注意</b>　答え方の例は「A＝B・C・D」。等しいものは「＝」、順番の区切りは「・」で書く。「C・D・A・B」と書くと、CのほうがDより大きいという意味になってしまうよ。</div>
+</section>
+
+<section class="card sg">
+<h2><span class="qid">発展3 (3)</span> W・V・A の読み方 <span class="type">語句</span></h2>
+<div class="ans">答え：W＝ワット　V＝ボルト　A＝アンペア</div>
+<h3>図でたしかめよう</h3>
+<div class="kz"><img src="https://komaguchi-wq.github.io/science-daily-check-v2-images-04/kaisetsu/daily-check/630-14/kz_z6_h3_3.jpg" alt="電源装置と電熱線の回路と、電圧・電流・抵抗・電力の単位と読み方のまとめ"><p class="cap">色のついた3つが、この問で聞かれている単位。</p></div>
+<h3>いっしょにおさえる知識：電気の単位</h3>
+<table><tr><th style="width:16%">量</th><th style="width:22%">単位（読み方）</th><th style="width:62%">どんな量か・身近な例</th></tr>
+<tr class="hit"><td><b>電力</b></td><td><b>W（ワット）</b></td><td>電気が熱や光などを出すはたらきの強さ。電気器具に「1200W」などと書いてある。大きいほど、同じ時間に熱や光をたくさん出す</td></tr>
+<tr class="hit"><td><b>電圧</b></td><td><b>V（ボルト）</b></td><td>電流を流そうとするはたらき。かん電池1個は約1.5V、家庭のコンセントは100V</td></tr>
+<tr class="hit"><td><b>電流</b></td><td><b>A（アンペア）</b></td><td>電気の流れの大きさ。小さい電流は mA（ミリアンペア）で表す。1A＝1000mA</td></tr>
+<tr><td>抵抗</td><td>Ω（オーム）</td><td>電流の流れにくさ。大きいほど電流が流れにくい</td></tr></table>
+<ul class="pt"><li>電力は、<b>電圧 × 電流</b>で求める。<span class="eq">電力（W）＝ 電圧（V）× 電流（A）</span></li>
+<li>電流計は、はかりたい所に<b>直列</b>につなぐ。電圧計は<b>並列</b>につなぐ。</li></ul>
+<div class="memo know"><b class="t">覚え方</b>　単位の名前は、どれも人の名前からついた。W＝ワット（蒸気機関を改良した人）、V＝ボルタ（電池を発明した人）、A＝アンペール、Ω＝オーム（どちらも電流を研究した人）。人の名前がもとなので、W・V・A は大文字で書くよ。</div>
+</section>
+
+<section class="card sg">
+<h2><span class="qid">発展3 (4)</span> 電圧・電流・抵抗の関係の式 <span class="type">記号選択</span></h2>
+<div class="ans">答え：イ・カ</div>
+<h3>図でたしかめよう</h3>
+<div class="kz"><img src="https://komaguchi-wq.github.io/science-daily-check-v2-images-04/kaisetsu/daily-check/630-14/kz_z6_h3_4.jpg" alt="電圧を上、電流と抵抗を下に入れた三角形を3つ並べ、知りたい量をかくして式を作る図"><p class="cap">知りたい量を指でかくす。残りが上下ならわり算（上÷下）、横ならびならかけ算。</p></div>
+<p class="def"><b>もとの式</b>＝会話文の <span class="eq">電圧（V）＝ 抵抗（Ω）× 電流（A）</span>。この形を変えるだけ。</p>
+<h3 class="sel">選択肢を1つずつ見ると</h3>
+<table><tr><th style="width:8%"></th><th style="width:36%">式</th><th style="width:56%">なぜ○か・どこがちがうか</th></tr>
+<tr><td class="c ng">×</td><td>ア　電流＝電圧×抵抗</td><td>抵抗が大きいほど電流が多い式。正しくは<b>÷</b>。</td></tr>
+<tr class="hit"><td class="c ok">○</td><td><b>イ　電流＝電圧÷抵抗</b></td><td>もとの式の両方を抵抗でわった形。電圧が大きいほど、抵抗が小さいほど、電流は大きい。</td></tr>
+<tr><td class="c ng">×</td><td>ウ　電流＝抵抗÷電圧</td><td>イと上下が逆。電圧を上げると電流がへる式。</td></tr>
+<tr><td class="c ng">×</td><td>エ　抵抗＝電流×電圧</td><td>電流×電圧は<b>電力（W）</b>の式。抵抗ではない。</td></tr>
+<tr><td class="c ng">×</td><td>オ　抵抗＝電流÷電圧</td><td>カと上下が逆。電流が多いほど抵抗が大きい式。</td></tr>
+<tr class="hit"><td class="c ok">○</td><td><b>カ　抵抗＝電圧÷電流</b></td><td>もとの式の両方を電流でわった形。同じ電圧で電流が少ないほど、抵抗は大きい。</td></tr></table>
+<h3>いっしょにおさえる知識：数字を入れて確かめる</h3>
+<ul class="pt">
+<li>(1)のCで確かめよう。電圧6・抵抗2・電流3。イは 6÷2＝3、カは 6÷3＝2 で合う。アは 6×2＝12 となって合わない。</li>
+<li>電圧と電流と抵抗のこの関係を、<b>オームの法則</b>という。</li>
+<li>抵抗が同じなら、電流は電圧に<b>比例</b>する。電圧が同じなら、電流は抵抗に<b>反比例</b>する。</li>
+</ul>
+<div class="memo"><b class="t">ここに注意</b>　「すべて選びなさい」なので、1つ見つけても止まらないこと。電流の式（ア〜ウ）から1つ、抵抗の式（エ〜カ）から1つ、と分けて調べると見落とさないよ。</div>
+</section>
+
+<section class="card sg">
+<h2><span class="qid">発展3 (5)</span> CとDの発熱を電流だけでくらべられるわけ <span class="type">記述</span></h2>
+<div class="model">模範解答：並列つなぎなので、CとDにかかる電圧が等しく、発熱量は電流に比例するため。</div>
+<h3>図でたしかめよう</h3>
+<div class="kz"><img src="https://komaguchi-wq.github.io/science-daily-check-v2-images-04/kaisetsu/daily-check/630-14/kz_z6_h3_5.jpg" alt="図1のCとDの部分だけをぬき出した図。両はしが同じ導線につながり、同じ電圧がかかる。右は電圧×電流の計算"><p class="cap">数字は(1)と同じ比。</p></div>
+<ol class="kn">
+<li>CもDも、両はしが<b>同じ2本の導線</b>につながっている。これが並列つなぎ。</li>
+<li>だから、CとDにかかる<b>電圧は同じ</b>（どちらも6）。</li>
+<li>電力＝電圧×電流。電圧が同じなので、<b>電流が大きいほうが電力も発熱量も大きい</b>。Dは電流が2倍なので、発熱量も2倍だね。</li>
+</ol>
+<h3 class="sel">入れる言葉</h3>
+<table><tr><th style="width:36%">入れる言葉</th><th style="width:64%">なぜ要るか</th></tr>
+<tr><td>並列つなぎなので</td><td>電圧が等しくなる理由だから。</td></tr>
+<tr><td>CとDにかかる<b>電圧</b>が等しい</td><td>電圧では差がつかないことを言うため。</td></tr>
+<tr><td>発熱量は<b>電流</b>に比例する</td><td>電流だけで大小が決まる、という結論。</td></tr></table>
+<h3>いっしょにおさえる知識：発熱量の2つの式は同じもの</h3>
+<ul class="pt">
+<li>電力＝電圧×電流。ここに 電圧＝抵抗×電流 を入れると、<b>電力＝電流×電流×抵抗</b> になる。会話文のひできさんの説明はこのこと。</li>
+<li>(1)の数で確かめよう。Cは 6×3＝18、3×3×2＝18。Dは 6×6＝36、6×6×1＝36。どちらの式でも同じだね。</li>
+<li>直列のAとBは<b>電流が同じ</b>なので、こんどは抵抗の大きいAのほうに<b>電圧</b>が大きくかかり、Aのほうが発熱量が大きい。</li>
+</ul>
+<div class="memo"><b class="t">ここに注意</b>　「Dの電流が大きいから」だけでは足りないよ。電流<b>だけ</b>でくらべてよい理由＝「電圧が等しい」を必ず書こう。</div>
 </section>
 </div>
