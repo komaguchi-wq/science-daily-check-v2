@@ -1293,6 +1293,12 @@
         ]
       }
     ],
-    "kaisetsu": "kaisetsu.html"
+    "kaisetsu": "kaisetsu.html",
+    "answerSheet": [
+      "xyz_sheet_01.jpg",
+      "xyz_sheet_02.jpg",
+      "xyz_sheet_03.jpg",
+      "xyz_sheet_04.jpg"
+    ]
   }
 }

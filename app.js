@@ -1829,6 +1829,24 @@ function wsmSinglePagePaper() {
   return (currentCategory && currentCategory.id === "coreplus") ? "B4 portrait" : undefined;
 }
 
+// ★2026-12-31 白紙の解答用紙（ブロックの answerSheet: ["xyz_sheet_01.jpg",…]）を、問題印刷の後ろに付ける
+//   （Weekly SapiX WS-02／03＝スキャンに X・Y・Z の解答用紙が無い回のため新しく組んだもの。A4縦の用紙を90°右に回した横向きの画像＝
+//     問題ページと同じ横の紙にいっぱいに出る・紙を回して使う。解答の印刷には付けない＝算数DCと同じ決まり）
+async function wsAnswerSheetDataURLs(xyz, base) {
+  const out = [];
+  for (const f of (xyz && Array.isArray(xyz.answerSheet) ? xyz.answerSheet : [])) {
+    let img;
+    try { img = await loadImage(base + f); } catch (e) { continue; }
+    const cc = document.createElement("canvas");
+    cc.width = img.width; cc.height = img.height;
+    const ctx = cc.getContext("2d");
+    ctx.fillStyle = "#fff"; ctx.fillRect(0, 0, cc.width, cc.height);
+    ctx.drawImage(img, 0, 0);
+    out.push(cc.toDataURL("image/jpeg", 0.92));
+  }
+  return out;
+}
+
 // モード別に問題ページを印刷（対象小問を赤文字で焼き込む）
 async function printWsMode(mode) {
   commitXyz();
@@ -1842,7 +1860,7 @@ async function printWsMode(mode) {
       if (ids) drawWsTargetText(ctx, wsTargetTextForPage(idx, ids), W2, H2);
     }, xyz.spreadGroups ? wsSpreadGroups(xyz, "q") : undefined);
     if (urls.length === 0) { alert("画像の読み込みに失敗しました"); return; }
-    _openPrintOverlay(`${currentUnit.id} ${wsmLabel()}（${WS_MODE_LABELS[mode]}）`, urls);
+    _openPrintOverlay(`${currentUnit.id} ${wsmLabel()}（${WS_MODE_LABELS[mode]}）`, urls.concat(await wsAnswerSheetDataURLs(xyz, base)));
     return;
   }
   const dataURLs = [];
@@ -1858,7 +1876,7 @@ async function printWsMode(mode) {
     dataURLs.push(cc.toDataURL("image/jpeg", 0.92));
   }
   if (dataURLs.length === 0) { alert("画像の読み込みに失敗しました"); return; }
-  _openPrintOverlay(`${currentUnit.id} ${wsmLabel()}（${WS_MODE_LABELS[mode]}）`, dataURLs, wsmSinglePagePaper());
+  _openPrintOverlay(`${currentUnit.id} ${wsmLabel()}（${WS_MODE_LABELS[mode]}）`, dataURLs.concat(await wsAnswerSheetDataURLs(xyz, base)), wsmSinglePagePaper());
 }
 
 // 問題画面ヘッダーの印刷: 表示中タブを印刷（問題タブは現フィルタの赤文字付き）
