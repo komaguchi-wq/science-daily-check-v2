@@ -1,0 +1,1625 @@
+<!-- generated H63-01 kaisetsu (scripts/kaisetsu/assemble.py) -->
+<nav class="toc"><b>目次</b><ul><li><a href="#確認1-3">確認1〜3（電流計のつなぎ方・豆電球のつくり・回路と電流）</a></li>
+<li><a href="#確認4-7">確認4〜7（まちがった回路・電流の大きさ・豆電球が切れたら）</a></li>
+<li><a href="#確認8-10">確認8〜10（豆電球の回路と電気抵抗・中の見えない箱・板を組み合わせる回路）</a></li>
+<li><a href="#確認11">確認11（スイッチ9個と豆電球6個の回路）</a></li>
+<li><a href="#確認12-14">確認12〜14（電流計と回路の電流・ダイオード・LED）</a></li>
+<li><a href="#発展1-2">発展1・発展2（豆電球の回路の書きかえ・3Pスイッチ）</a></li>
+<li><a href="#発展3">発展3（豆電球のつくりと回路図・静電気）</a></li></ul></nav>
+<div class="daimon" id="確認1-3"><h1 class="dtitle">H63-01 確認1〜3（電流計のつなぎ方・豆電球のつくり・回路と電流）</h1>
+<section class="card sg">
+<h2><span class="qid">確認1 (1)</span> 電流計を入れて電流をはかる回路 <span class="type">作図</span></h2>
+<div class="ans">答え：乾電池の＋極と電流計の＋端子、電流計の500mAの端子と豆電球、豆電球と乾電池の−極を、それぞれ導線で結ぶ（導線は交わらせない）</div>
+<h3>図でたしかめよう</h3>
+<div class="kz"><img src="https://komaguchi-wq.github.io/science-daily-check-v2-images-04/kaisetsu/daily-check/H63-01/kz_z1_k1_setsuzoku.jpg" alt="豆電球・乾電池・電流計を3本の導線で1つの輪につないだ図と、その回路図"><p class="cap">赤い線が答えの3本。矢印は電流の向き。</p></div>
+<ol class="kn"><li>乾電池の<b>＋極</b>から出た導線は、電流計の<b>＋端子</b>へ。</li>
+<li>電流計の<b>−端子</b>（図1で導線の先がついている500mAの端子）から、豆電球へ。</li>
+<li>豆電球のもう一方から、乾電池の<b>−極</b>へもどる。</li></ol>
+<h3 class="sel">かき方の順</h3>
+<ol class="st"><li>先に「＋極 → ＋端子」の1本をかく。＋どうしを結ぶ、と覚えよう。</li>
+<li>残りの2本で、電流計 → 豆電球 → −極 と、<b>1本の輪</b>になるようにつなぐ。これが直列つなぎだよ。</li>
+<li>豆電球は、<b>へそ</b>（底）と<b>口金</b>（横）に1本ずつつなぐ。</li>
+<li>導線どうしが交わっていないか見直す。＋端子への導線は、電流計の外側を回すと交わらない。</li></ol>
+<h3>いっしょにおさえる知識：電流計の使い方</h3>
+<table><tr><th style="width:24%">−端子</th><th style="width:30%">はかれる大きさ</th><th style="width:46%">使う順</th></tr>
+<tr><td>5A</td><td>5Aまで</td><td>電流の大きさが分からないとき、<b>最初</b>に使う</td></tr>
+<tr class="hit"><td><b>500mA</b></td><td>500mAまで</td><td>5Aで針のふれが小さいとき、次に使う</td></tr>
+<tr><td>50mA</td><td>50mAまで</td><td>それでも小さいときに使う</td></tr></table>
+<ul class="pt"><li>電流計は、はかりたい所に<b>直列</b>につなぐ。</li>
+<li>小さい端子から使うと、針がふり切れてこわれることがある。だから大きい5Aから試すよ。</li>
+<li>1A ＝ 1000mA。5Aは5000mAのこと。</li></ul>
+<div class="memo"><b class="t">ここに注意</b>　電流計を、乾電池だけに直接つないではいけない。豆電球と並列につないでもいけない。どちらも大きな電流が流れて、電流計がこわれるよ。</div>
+</section>
+
+<section class="card sg">
+<h2><span class="qid">確認1 (2)</span> 電流計の目もりを読む <span class="type">計算</span></h2>
+<div class="ans">答え：180mA</div>
+<h3>図でたしかめよう</h3>
+<div class="kz"><img src="https://komaguchi-wq.github.io/science-daily-check-v2-images-04/kaisetsu/daily-check/H63-01/kz_z1_k1_medama.jpg" alt="電流計の目もり。500mAの段で、針が100と200の間の8目もり目を指している"><p class="cap">図2と同じ目もり。赤い線が針。</p></div>
+<ol class="kn"><li>使っている−端子は500mA。右はしが<b>500</b>になっている段を読む。</li>
+<li>100の目もりから、小さい目もりを右へ数える。</li>
+<li>針は<b>8目もり目</b>。200の2目もり手前だよ。</li></ol>
+<h3>わかっていること</h3>
+<ul class="pt"><li>(1)の回路では、−端子は500mAを使っている。</li>
+<li>100と200の間は、10個に分かれている。</li></ul>
+<h3 class="sel">式と考え方の順</h3>
+<ol class="st"><li>1目もりの大きさを出す。<span class="eq">（200 − 100）÷ 10 ＝ 10mA</span></li>
+<li>100から8目もり進む。<span class="eq">100 ＋ 10 × 8 ＝ 180mA</span></li></ol>
+<p class="def"><b>確かめ</b>＝200から2目もりもどっても同じ。200 − 10 × 2 ＝ 180mA。</p>
+<h3>いっしょにおさえる知識：端子で変わる読み方</h3>
+<table><tr><th style="width:22%">−端子</th><th style="width:26%">右はしの目もり</th><th style="width:22%">1目もり</th><th style="width:30%">図2の針の読み</th></tr>
+<tr><td>5A</td><td>5A</td><td>0.1A</td><td>1.8A</td></tr>
+<tr class="hit"><td><b>500mA</b></td><td>500mA</td><td>10mA</td><td><b>180mA</b></td></tr>
+<tr><td>50mA</td><td>50mA</td><td>1mA</td><td>18mA</td></tr></table>
+<ul class="pt"><li>同じ針の位置でも、端子がちがうと読みが10倍ずつ変わる。</li>
+<li>目もりは、針の<b>真正面</b>から読むよ。</li></ul>
+<div class="memo"><b class="t">ここに注意</b>　先に「どの端子か」を見てから、読む段を決めよう。上の段の「2」の近くだからといって、2や1.8と書かないこと。単位はmAだよ。</div>
+</section>
+
+<section class="card sg">
+<h2><span class="qid">確認1 (3)</span> 豆電球を(1)より明るくつける回路 <span class="type">作図</span></h2>
+<div class="ans">答え：乾電池2個を直列につなぐ。上の乾電池の＋極と下の乾電池の−極を結び、上の乾電池の−極と下の乾電池の＋極を、豆電球の2本の導線にそれぞれ結ぶ</div>
+<h3>図でたしかめよう</h3>
+<div class="kz"><img src="https://komaguchi-wq.github.io/science-daily-check-v2-images-04/kaisetsu/daily-check/H63-01/kz_z1_k1_chokuretsu.jpg" alt="乾電池2個を直列にして豆電球につないだ図と、直列・並列・逆向きの回路図のくらべ"><p class="cap">左は図3と同じならび。赤い線が答えの3本。右の数字は豆電球に流れる電流（(1)の回路を1とする）。</p></div>
+<ol class="kn"><li>上の乾電池の<b>＋極</b>と、下の乾電池の<b>−極</b>を結ぶ。</li>
+<li>下の乾電池の＋極を、豆電球の一方の導線に結ぶ。</li>
+<li>豆電球のもう一方の導線を、上の乾電池の−極に結ぶ。</li></ol>
+<h3 class="sel">かき方の順</h3>
+<ol class="st"><li>明るくする ＝ 豆電球に流れる電流を大きくする。乾電池2個を<b>直列</b>にする、と決める。</li>
+<li>2個の乾電池を、＋極と−極で結ぶ（図の1）。</li>
+<li>残った＋極と−極を、豆電球の2本の導線に1本ずつ結ぶ（図の2と3）。</li>
+<li>導線が交わっていないか見直す。</li></ol>
+<p>下の乾電池の＋極と上の乾電池の−極を結ぶ形でも、直列になっていれば同じはたらきだよ。</p>
+<h3>いっしょにおさえる知識：直列つなぎと並列つなぎ</h3>
+<table><tr><th style="width:22%"></th><th style="width:20%">つなぎ方</th><th style="width:29%">豆電球の明るさ</th><th style="width:29%">乾電池の使える時間</th></tr>
+<tr class="hit"><td rowspan="2">乾電池2個</td><td><b>直列</b></td><td><b>明るくなる</b></td><td>短くなる</td></tr>
+<tr><td>並列</td><td>変わらない</td><td>長くなる</td></tr>
+<tr><td rowspan="2">豆電球2個</td><td>直列</td><td>暗くなる</td><td>長くなる</td></tr>
+<tr><td>並列</td><td>変わらない</td><td>短くなる</td></tr></table>
+<ul class="pt"><li>どれも、豆電球1個・乾電池1個の回路とくらべたときのことだよ。</li>
+<li>乾電池を直列にすると、電流を流そうとするはたらきが2倍になる。</li></ul>
+<div class="memo"><b class="t">ここに注意</b>　2個を逆向きの直列にすると（＋極と＋極、または−極と−極を結ぶ形）、打ち消し合って豆電球はつかない。並列では明るさが変わらない。「明るく」と言われたら、＋ → − → ＋ → − と順につなごう。</div>
+</section>
+
+<section class="card sg">
+<h2><span class="qid">確認1 (4)</span> 導線と置きかえると豆電球がつかなくなる物 <span class="type">記号選択</span></h2>
+<div class="ans">答え：ア・ウ・エ</div>
+<h3>図でたしかめよう</h3>
+<div class="kz"><img src="https://komaguchi-wq.github.io/science-daily-check-v2-images-04/kaisetsu/daily-check/H63-01/kz_z1_k1_toosu.jpg" alt="回路の導線の一部を物に置きかえる図。電気を通す物は鉄のくぎとえん筆のしん、通さない物は消しゴム・チョーク・わりばし"><p class="cap">電気を通さない物を入れると、輪が切れたのと同じになる。</p></div>
+<h3 class="sel">選択肢を1つずつ見ると（○＝つかなくなる物）</h3>
+<table><tr><th style="width:8%"></th><th style="width:26%">物</th><th style="width:66%">電気を通すか</th></tr>
+<tr class="hit"><td class="c ok">○</td><td><b>ア　消しゴム</b></td><td>ゴムやプラスチックは電気を<b>通さない</b>。</td></tr>
+<tr><td class="c ng">×</td><td>イ　鉄の釘</td><td>鉄は金属。金属は電気を通すので、ついたままだよ。</td></tr>
+<tr class="hit"><td class="c ok">○</td><td><b>ウ　チョーク</b></td><td>金属でも炭素でもない。電気を<b>通さない</b>。</td></tr>
+<tr class="hit"><td class="c ok">○</td><td><b>エ　割りばし</b></td><td>木は電気を<b>通さない</b>。</td></tr>
+<tr><td class="c ng">×</td><td>オ　鉛筆の芯</td><td>芯は炭素（黒鉛）でできている。金属ではないけれど、電気を通す。</td></tr></table>
+<h3>いっしょにおさえる知識：電気を通す物・通さない物</h3>
+<table><tr><th style="width:22%"></th><th style="width:26%">なかま</th><th style="width:52%">例</th></tr>
+<tr><td rowspan="3">通す</td><td><b>金属</b></td><td>鉄・銅・アルミニウム・金・銀（くぎ、10円玉、1円玉、アルミニウムはく）</td></tr>
+<tr><td><b>炭素</b></td><td>鉛筆の芯、炭</td></tr>
+<tr><td>水溶液の一部</td><td>食塩水、酸性の水溶液、アルカリ性の水溶液</td></tr>
+<tr><td>通さない</td><td>そのほか</td><td>ゴム、プラスチック、ガラス、木、紙、砂糖水、アルコールの水溶液</td></tr></table>
+<ul class="pt"><li>金属は<b>どれも</b>電気を通す。磁石につくのは鉄などだけ。この2つは別の性質だよ。</li>
+<li>空きかんは、表面のぬってある所は通さない。紙やすりでけずると通す。</li></ul>
+<div class="memo know"><b class="t">覚え方</b>　「電気を通すのは、金属と鉛筆の芯」。金属ではないのに通す鉛筆の芯（炭素）が、いちばんねらわれるよ。</div>
+</section>
+
+<section class="card sg">
+<h2><span class="qid">確認2 (1)</span> 生徒の予想①〜④のうち、誤りのあるもの <span class="type">記号選択</span></h2>
+<div class="ans">答え：②・③・④</div>
+<h3>図でたしかめよう</h3>
+<div class="kz"><img src="https://komaguchi-wq.github.io/science-daily-check-v2-images-04/kaisetsu/daily-check/H63-01/kz_z1_k2_denryu.jpg" alt="図1から図6の回路に流れる電流。Aは1、Bは1、CとDは2、EとFは2分の1、Gは0、Hは1、Iは0"><p class="cap">問題の図1〜図6に、電流の大きさを書きこんだもの（図1のAを1とする）。豆電球の色がこいほど明るい。灰色はつかない。</p></div>
+<h3 class="sel">予想を1つずつ見ると（誤りのあるもの＝×をさがす）</h3>
+<table><tr><th style="width:8%"></th><th style="width:34%">生徒の予想</th><th style="width:58%">正しいか</th></tr>
+<tr><td class="c ok">○</td><td>①　CとDが最も明るい</td><td>正しい。乾電池2個の直列で、CにもDにも2が流れる。ほかは1以下だよ。</td></tr>
+<tr class="hit"><td class="c ng">×</td><td><b>②　HとIが点灯しない</b></td><td>Iはつかないが、<b>Hは1が流れてつく</b>。つかないのは G と I。</td></tr>
+<tr class="hit"><td class="c ng">×</td><td><b>③　Aと同じ明るさはEとF</b></td><td>EとFは1/2で、Aより暗い。Aと同じ1が流れるのは <b>B と H</b>。</td></tr>
+<tr class="hit"><td class="c ng">×</td><td><b>④　Cを取り除くとDが明るくなる</b></td><td>CとDは並列。Cをはずしても、Dに流れる電流は<b>2のまま</b>。明るさは変わらない。</td></tr></table>
+<h3>いっしょにおさえる知識：電流が流れない豆電球</h3>
+<ul class="pt"><li>図5のG：乾電池2個が<b>逆向き</b>の直列。−極どうしが向かい合い（記号の短い線が−極）、電流を流そうとするはたらきが打ち消し合う。</li>
+<li>図6のI：豆電球と並列に<b>導線だけの道</b>がある。電流は、通りやすい導線のほうだけを通る。</li><li>並列の豆電球は、1個をはずしても残りの明るさは変わらない。直列の豆電球は、1個をはずすと全部消える。</li>
+<li>図4のように豆電球2個を直列にすると、1個に流れる電流は半分になる。</li>
+<li>乾電池の＋極と−極を導線だけで結ぶつなぎ方を<b>ショート回路</b>という。大きな電流が流れて熱くなるので、あぶないよ。</li></ul>
+<div class="memo"><b class="t">ここに注意</b>　図6は、Iの両はしを導線でつないでいるだけ。Hは乾電池1個とふつうにつながっているので、Aと同じ明るさでつくよ。「導線の道がある ＝ 全部つかない」と決めつけないこと。</div>
+</section>
+
+<section class="card sg">
+<h2><span class="qid">確認2 (2)</span> 今のフィラメントに使われている金属 <span class="type">語句</span></h2>
+<div class="ans">答え：タングステン</div>
+<h3>図でたしかめよう</h3>
+<div class="kzrow"><div class="kz w50"><img src="https://komaguchi-wq.github.io/science-daily-check-v2-images-04/kaisetsu/daily-check/H63-01/kz_z1_k2_filament.jpg" alt="豆電球のつくり。へそから入った電流がフィラメントを通って口金へ出る"><p class="cap">豆電球のつくり。赤い線が電流の通り道。</p></div>
+<div class="kt"><ul class="pt"><li><b>フィラメント</b>は、電流が流れると高温になって光る、細い金属の線。</li>
+<li>エジソンは、京都の竹を炭にしたものを使った。</li>
+<li>今は<b>タングステン</b>という金属を使う。</li>
+<li>タングステンは熱にとても強く、高温になってもとけにくい。だから光らせ続けられるよ。</li></ul></div></div>
+<h3>いっしょにおさえる知識：豆電球のつくり</h3>
+<table><tr><th style="width:24%">部分</th><th style="width:76%">ようす・はたらき</th></tr>
+<tr class="hit"><td><b>フィラメント</b></td><td>タングステンの細い線。ここが光る</td></tr>
+<tr><td>口金</td><td>横の金属の部分。フィラメントの一方のはしがつながっている</td></tr>
+<tr><td>へそ</td><td>底の金属の部分。フィラメントのもう一方のはしがつながっている</td></tr>
+<tr><td>ガラス球</td><td>中にアルゴンなどの気体が入っている</td></tr></table>
+<ul class="pt"><li>口金とへその間は、電気を通さない物で分けてある。</li>
+<li>ソケットなしでつけるときは、導線を<b>へそと口金に1本ずつ</b>あてる。2本ともへそ、2本とも口金では、フィラメントに電流が流れない。</li></ul>
+<div class="memo know"><b class="t">つながる知識</b>　電熱線に使うのは<b>ニクロム線</b>。「光らせるフィラメントはタングステン、熱を出す電熱線はニクロム」と分けて覚えよう。</div>
+</section>
+
+<section class="card sg">
+<h2><span class="qid">確認2 (3)</span> 電球の中から取り除く気体と、その理由 <span class="type">記述</span></h2>
+<div class="model">模範解答：気体…酸素　理由…フィラメントが燃えるのを防ぐため。</div>
+<h3>図でたしかめよう</h3>
+<div class="kz"><img src="https://komaguchi-wq.github.io/science-daily-check-v2-images-04/kaisetsu/daily-check/H63-01/kz_z1_k2_sanso.jpg" alt="空気が入ったままだとフィラメントが酸素と結びついてすぐ切れ、空気をぬくかアルゴンを入れると燃えずに長く光ることを表す流れ図"><p class="cap">上＝空気が入ったまま。下＝空気をぬくか、アルゴンを入れたとき。</p></div>
+<h3 class="sel">入れる言葉</h3>
+<table><tr><th style="width:30%">言葉</th><th style="width:70%">なぜ要るか</th></tr>
+<tr><td><b>酸素</b></td><td>物が燃えるのを助ける気体。空気の中にある。</td></tr>
+<tr><td><b>フィラメントが燃える</b></td><td>何が燃えるのかを書く。高温のフィラメントは、酸素があると燃えて切れてしまう。</td></tr>
+<tr><td><b>〜のを防ぐため</b></td><td>聞かれているのは「取り除く理由」。文の終わりを「〜ため」にする。</td></tr></table>
+<h3>いっしょにおさえる知識：電球を長く光らせるくふう</h3>
+<table><tr><th style="width:44%">くふう</th><th style="width:56%">ねらい</th></tr>
+<tr><td>フィラメントを<b>タングステン</b>にする</td><td>高温になっても、とけて切れにくい</td></tr>
+<tr class="hit"><td>ガラス球の中を<b>真空</b>にする</td><td>酸素がないので、フィラメントが<b>燃えない</b></td></tr>
+<tr class="hit"><td><b>アルゴン</b>などを入れる</td><td>酸素がなく、アルゴンはフィラメントと反応しにくいので、<b>燃えない</b></td></tr></table>
+<ul class="pt"><li>アルゴンのように、ほかの物質と反応しにくい気体を<b>不活性ガス</b>というよ。</li>
+<li>フィラメントは、電流が流れると<b>光と熱</b>を出す。高温になるから、酸素があると燃えてしまうんだよ。</li></ul>
+<div class="memo"><b class="t">ここに注意</b>　酸素そのものは燃えない。酸素は「燃えるのを助ける」気体で、燃えるのはフィラメントのほうだよ。「酸素が燃えるから」と書かないこと。</div>
+</section>
+
+<section class="card sg">
+<h2><span class="qid">確認3 (1)</span> 電流計イ〜チに流れる電流（アを1とする） <span class="type">計算</span></h2>
+<div class="ans">答え：イ 1　ウ 4　エ 2　オ 1　カ 2　キ 1/2　ク 2　ケ 2　コ 1　サ 1/2　シ 1　ス 2　セ 1　ソ 2　タ 1/2　チ 1/4</div>
+<h3>図でたしかめよう</h3>
+<div class="kz"><img src="https://komaguchi-wq.github.io/science-daily-check-v2-images-04/kaisetsu/daily-check/H63-01/kz_z1_k3_denryu.jpg" alt="回路1から10に、それぞれの電流計に流れる電流を赤い数字で書きこんだ図"><p class="cap">問題の①〜⑩と同じ形。</p></div>
+<h3>わかっていること</h3>
+<ul class="pt"><li>①は豆電球1個・乾電池1個。このときの電流が1。</li>
+<li>電流計は、導線と同じと考えてよい。電流の大きさは変わらない。</li></ul>
+<h3 class="sel">式と考え方の順</h3>
+<ol class="st"><li>豆電球を通る道1本ごとに出す。<span class="eq">電流 ＝ 直列の乾電池の数 ÷ 直列の豆電球の数</span>　並列の乾電池は、何個あっても1個と数える。</li>
+<li>道が合わさる所（乾電池の側）は、それぞれの道の電流を<b>足す</b>。</li>
+<li>並列の乾電池1個には、足した電流を乾電池の数で<b>割った</b>分が流れる。</li></ol>
+<table><tr><th style="width:8%">回路</th><th style="width:30%">つなぎ方</th><th style="width:34%">式</th><th style="width:28%">電流計</th></tr>
+<tr><td>②</td><td>豆電球2個直列・乾電池2個直列</td><td>2 ÷ 2 ＝ 1</td><td>イ <b>1</b></td></tr>
+<tr><td>③</td><td>豆電球2個並列・乾電池2個直列</td><td>1つの道は 2 ÷ 1 ＝ 2。合わせて 2 ＋ 2 ＝ 4</td><td>エ <b>2</b>　ウ <b>4</b></td></tr>
+<tr><td>④</td><td>豆電球2個並列・乾電池1個</td><td>1つの道は 1 ÷ 1 ＝ 1。合わせて 1 ＋ 1 ＝ 2</td><td>オ <b>1</b>　カ <b>2</b></td></tr>
+<tr><td>⑤</td><td>豆電球2個直列・乾電池1個</td><td>1 ÷ 2 ＝ 1/2</td><td>キ <b>1/2</b></td></tr>
+<tr><td>⑥</td><td>豆電球1個・乾電池2個直列</td><td>2 ÷ 1 ＝ 2</td><td>ク <b>2</b>　ケ <b>2</b></td></tr>
+<tr><td>⑦</td><td>豆電球1個・乾電池2個並列</td><td>1 ÷ 1 ＝ 1。乾電池1個には 1 ÷ 2 ＝ 1/2</td><td>コ <b>1</b>　サ <b>1/2</b></td></tr>
+<tr><td>⑧</td><td>豆電球2個並列・乾電池2個並列</td><td>1つの道は 1 ÷ 1 ＝ 1。合わせて 1 ＋ 1 ＝ 2</td><td>シ <b>1</b>　ス <b>2</b></td></tr>
+<tr><td>⑨</td><td>2個直列の道と1個の道が並列・乾電池2個直列</td><td>2個の道は 2 ÷ 2 ＝ 1。1個の道は 2 ÷ 1 ＝ 2</td><td>セ <b>1</b>　ソ <b>2</b></td></tr>
+<tr><td>⑩</td><td>豆電球2個直列・乾電池2個並列</td><td>1 ÷ 2 ＝ 1/2。乾電池1個には 1/2 ÷ 2 ＝ 1/4</td><td>タ <b>1/2</b>　チ <b>1/4</b></td></tr></table>
+<h3>いっしょにおさえる知識：電流計の場所で変わる読み</h3>
+<ul class="pt"><li>分かれ道のない1本道では、どこではかっても電流は同じ。⑥のクとケが同じ2になるのはこのためだよ。</li>
+<li>分かれた道にある電流計は、<b>その道の分だけ</b>をはかる（エ・オ・サ・シ・セ・ソ・チ）。</li>
+<li>道が合わさったあとにある電流計は、<b>合計</b>をはかる（ウ・カ・コ・ス・タ）。</li></ul>
+<div class="memo"><b class="t">ここに注意</b>　⑧のスは、2個の豆電球の道が合わさったあとの導線にある。乾電池1個の道ではないので、1ではなく2。電流計が「どの道の上にあるか」を、指でなぞって確かめよう。</div>
+</section>
+
+<section class="card sg">
+<h2><span class="qid">確認3 (2)</span> ①と同じ明るさの豆電球がある回路 <span class="type">記号選択</span></h2>
+<div class="ans">答え：②・④・⑦・⑧・⑨</div>
+<p class="def"><b>明るさ</b>＝豆電球1個に流れる電流で決まる。①の豆電球の電流は1。だから、1が流れる豆電球をさがせばよい。</p>
+<h3>図でたしかめよう</h3>
+<div class="kz"><img src="https://komaguchi-wq.github.io/science-daily-check-v2-images-04/kaisetsu/daily-check/H63-01/kz_z1_k3_onaji.jpg" alt="回路ごとの豆電球1個に流れる電流。電流が1の豆電球があるのは回路2・4・7・8・9"><p class="cap">豆電球1個ずつに流れる電流。色がこいほど明るい。</p></div>
+<h3 class="sel">回路を1つずつ見ると</h3>
+<table><tr><th style="width:8%"></th><th style="width:10%">回路</th><th style="width:24%">豆電球の電流</th><th style="width:58%">なぜか</th></tr>
+<tr class="hit"><td class="c ok">○</td><td><b>②</b></td><td>1・1</td><td>乾電池も豆電球も2個直列。2 ÷ 2 ＝ 1</td></tr>
+<tr><td class="c ng">×</td><td>③</td><td>2・2</td><td>並列の豆電球それぞれに、乾電池2個分。①より明るい</td></tr>
+<tr class="hit"><td class="c ok">○</td><td><b>④</b></td><td>1・1</td><td>並列の豆電球は、それぞれが乾電池1個とつないだのと同じ</td></tr>
+<tr><td class="c ng">×</td><td>⑤</td><td>1/2・1/2</td><td>豆電球2個直列で半分。①より暗い</td></tr>
+<tr><td class="c ng">×</td><td>⑥</td><td>2</td><td>乾電池2個直列。①より明るい</td></tr>
+<tr class="hit"><td class="c ok">○</td><td><b>⑦</b></td><td>1</td><td>並列の乾電池は1個分のはたらき</td></tr>
+<tr class="hit"><td class="c ok">○</td><td><b>⑧</b></td><td>1・1</td><td>乾電池は並列で1個分。豆電球は並列でそれぞれ1</td></tr>
+<tr class="hit"><td class="c ok">○</td><td><b>⑨</b></td><td>1・1・2</td><td>2個直列の道の豆電球が 2 ÷ 2 ＝ 1。もう1個は2</td></tr>
+<tr><td class="c ng">×</td><td>⑩</td><td>1/2・1/2</td><td>乾電池は並列で1個分。豆電球2個直列で半分</td></tr></table>
+<h3>いっしょにおさえる知識：明るさが変わらないつなぎ方</h3>
+<ul class="pt"><li>乾電池を<b>並列</b>にふやしても、豆電球の明るさは変わらない（⑦）。</li>
+<li>豆電球を<b>並列</b>にふやしても、1個ずつの明るさは変わらない（④・⑧）。</li>
+<li>乾電池と豆電球を、<b>同じ数ずつ直列</b>にしても変わらない（②）。</li></ul>
+<div class="memo"><b class="t">ここに注意</b>　聞かれているのは「同じ明るさの豆電球が<b>ある</b>回路」。⑨のように、明るさのちがう豆電球がまざっていても、1個でも同じなら選ぶよ。</div>
+</section>
+
+<section class="card sg">
+<h2><span class="qid">確認3 (3)</span> ①と同じ持ちの乾電池がある回路 <span class="type">記号選択</span></h2>
+<div class="ans">答え：②・⑧</div>
+<p class="def"><b>乾電池の持ち</b>＝乾電池1個に流れる電流で決まる。①の乾電池の電流は1。だから、1が流れる乾電池をさがせばよい。</p>
+<h3>図でたしかめよう</h3>
+<div class="kz"><img src="https://komaguchi-wq.github.io/science-daily-check-v2-images-04/kaisetsu/daily-check/H63-01/kz_z1_k3_denchi.jpg" alt="回路ごとの乾電池1個に流れる電流。1になるのは回路2と8"><p class="cap">乾電池1個ずつに流れる電流。</p></div>
+<h3 class="sel">回路を1つずつ見ると</h3>
+<table><tr><th style="width:8%"></th><th style="width:10%">回路</th><th style="width:24%">乾電池1個の電流</th><th style="width:58%">なぜか</th></tr>
+<tr class="hit"><td class="c ok">○</td><td><b>②</b></td><td>1</td><td>1本道なので、豆電球と同じ1が乾電池にも流れる</td></tr>
+<tr><td class="c ng">×</td><td>③</td><td>4</td><td>2 ＋ 2 ＝ 4 が、直列の乾電池をそのまま通る</td></tr>
+<tr><td class="c ng">×</td><td>④</td><td>2</td><td>1 ＋ 1 ＝ 2 が、1個の乾電池を通る</td></tr>
+<tr><td class="c ng">×</td><td>⑤</td><td>1/2</td><td>1本道で、豆電球と同じ1/2</td></tr>
+<tr><td class="c ng">×</td><td>⑥</td><td>2</td><td>1本道で、豆電球と同じ2</td></tr>
+<tr><td class="c ng">×</td><td>⑦</td><td>1/2</td><td>全体の1を、並列の2個で分ける</td></tr>
+<tr class="hit"><td class="c ok">○</td><td><b>⑧</b></td><td>1</td><td>全体は 1 ＋ 1 ＝ 2。並列の2個で分けて 2 ÷ 2 ＝ 1</td></tr>
+<tr><td class="c ng">×</td><td>⑨</td><td>3</td><td>1 ＋ 2 ＝ 3 が、直列の乾電池をそのまま通る</td></tr>
+<tr><td class="c ng">×</td><td>⑩</td><td>1/4</td><td>全体の1/2を、並列の2個で分ける</td></tr></table>
+<h3>いっしょにおさえる知識：乾電池に流れる電流の出し方</h3>
+<ul class="pt"><li>乾電池が1個か直列のとき：回路全体の電流が、<b>そのまま</b>乾電池に流れる。</li>
+<li>乾電池が並列のとき：回路全体の電流を、乾電池の数で<b>等分</b>する。</li><li>回路全体の電流は、並列の豆電球の電流を足したもの。</li>
+<li>流れる電流が大きい乾電池ほど、早く使えなくなるよ。</li></ul>
+<div class="memo"><b class="t">ここに注意</b>　「明るさが同じ」と「持ちが同じ」は別のこと。④・⑦・⑨は、①と同じ明るさの豆電球があるけれど、乾電池に流れる電流は 2・1/2・3 で、持ちはちがうよ。</div>
+</section>
+
+<section class="card sg">
+<h2><span class="qid">確認3 (4)</span> ①より明るい豆電球がある回路 <span class="type">記号選択</span></h2>
+<div class="ans">答え：③・⑥・⑨</div>
+<h3>図でたしかめよう</h3>
+<div class="kz"><img src="https://komaguchi-wq.github.io/science-daily-check-v2-images-04/kaisetsu/daily-check/H63-01/kz_z1_k3_akarui.jpg" alt="回路ごとの豆電球1個に流れる電流。1より大きい2が流れる豆電球があるのは回路3・6・9"><p class="cap">豆電球1個ずつに流れる電流。1より大きいものをさがす。</p></div>
+<h3 class="sel">回路を見ると</h3>
+<table><tr><th style="width:8%"></th><th style="width:16%">回路</th><th style="width:22%">豆電球の電流</th><th style="width:54%">なぜか</th></tr>
+<tr class="hit"><td class="c ok">○</td><td><b>③</b></td><td>2・2</td><td>乾電池2個直列。並列の豆電球それぞれに 2 ÷ 1 ＝ 2</td></tr>
+<tr class="hit"><td class="c ok">○</td><td><b>⑥</b></td><td>2</td><td>乾電池2個直列に、豆電球1個。2 ÷ 1 ＝ 2</td></tr>
+<tr class="hit"><td class="c ok">○</td><td><b>⑨</b></td><td>1・1・2</td><td>1個だけの道の豆電球が 2 ÷ 1 ＝ 2</td></tr>
+<tr><td class="c ng">×</td><td>②・④・⑦・⑧</td><td>1</td><td>①と同じ明るさ</td></tr>
+<tr><td class="c ng">×</td><td>⑤・⑩</td><td>1/2</td><td>①より暗い</td></tr></table>
+<h3>いっしょにおさえる知識：明るくなるのはどんなとき</h3>
+<ul class="pt"><li>豆電球が①より明るくなるのは、<b>直列の乾電池の数</b>が、その道の<b>直列の豆電球の数</b>より多いとき。</li>
+<li>③・⑥・⑨は、どれも乾電池2個が直列。そこに豆電球が1個だけの道があるよ。</li>
+<li>乾電池を並列にふやしても、明るくはならない（⑦・⑧・⑩）。</li></ul>
+<div class="memo"><b class="t">ここに注意</b>　⑨は、(2)でも(4)でも答えになる。同じ明るさの豆電球（1）と、明るい豆電球（2）の両方があるからだよ。回路ごとではなく、豆電球1個ずつで考えよう。</div>
+</section>
+
+<section class="card sg">
+<h2><span class="qid">確認3 (5)</span> ①より持ちの長い乾電池がある回路 <span class="type">記号選択</span></h2>
+<div class="ans">答え：⑤・⑦・⑩</div>
+<h3>図でたしかめよう</h3>
+<div class="kz"><img src="https://komaguchi-wq.github.io/science-daily-check-v2-images-04/kaisetsu/daily-check/H63-01/kz_z1_k3_mochi.jpg" alt="回路ごとの乾電池の持ちを表す棒グラフ。回路5と7は2倍、回路10は4倍で、1より長い"><p class="cap">乾電池に流れる電流が小さいほど、棒（持ち）は長い。</p></div>
+<h3 class="sel">回路を見ると</h3>
+<table><tr><th style="width:8%"></th><th style="width:16%">回路</th><th style="width:24%">乾電池1個の電流</th><th style="width:52%">持ち</th></tr>
+<tr class="hit"><td class="c ok">○</td><td><b>⑤</b></td><td>1/2</td><td>豆電球2個直列で、電流が半分。<b>2倍</b>長持ち</td></tr>
+<tr class="hit"><td class="c ok">○</td><td><b>⑦</b></td><td>1/2</td><td>乾電池2個並列で、1を2個で分ける。<b>2倍</b>長持ち</td></tr>
+<tr class="hit"><td class="c ok">○</td><td><b>⑩</b></td><td>1/4</td><td>1/2を2個で分ける。<b>4倍</b>長持ち</td></tr>
+<tr><td class="c ng">×</td><td>②・⑧</td><td>1</td><td>①と同じ</td></tr>
+<tr><td class="c ng">×</td><td>③・④・⑥・⑨</td><td>4・2・2・3</td><td>電流が1より大きいので、①より早く使えなくなる</td></tr></table>
+<h3>いっしょにおさえる知識：乾電池を長持ちさせるつなぎ方</h3>
+<table><tr><th style="width:36%">つなぎ方</th><th style="width:14%">例</th><th style="width:25%">豆電球の明るさ</th><th style="width:25%">乾電池の持ち</th></tr>
+<tr><td>乾電池を<b>並列</b>にふやす</td><td>⑦</td><td>変わらない</td><td>長くなる</td></tr>
+<tr><td>豆電球を<b>直列</b>にふやす</td><td>⑤</td><td>暗くなる</td><td>長くなる</td></tr>
+<tr><td>両方する</td><td>⑩</td><td>暗くなる</td><td>もっと長くなる</td></tr></table>
+<ul class="pt"><li>乾電池の持ちは、流れる電流に<b>反比例</b>する。電流が1/2なら2倍、2なら1/2倍だよ。</li></ul>
+<div class="memo know"><b class="t">覚え方</b>　⑦は、明るさは①と同じなのに2倍長持ち。「乾電池の並列は、明るさそのまま・長持ち」と覚えよう。</div>
+</section>
+</div>
+<div class="daimon" id="確認4-7"><h1 class="dtitle">H63-01 確認4〜7（まちがった回路・電流の大きさ・豆電球が切れたら）</h1>
+<section class="card sg">
+<h2><span class="qid">確認4 (1)</span> ショート回路になるもの <span class="type">記号選択</span></h2>
+<div class="ans">答え：③・④・⑥</div>
+<h3>図でたしかめよう</h3>
+<div class="kz"><img src="https://komaguchi-wq.github.io/science-daily-check-v2-images-04/kaisetsu/daily-check/H63-01/kz_z2_k4_short.jpg" alt="回路③④⑥で、乾電池の＋極から−極まで豆電球を通らずにつながる道を赤でかいた図"><p class="cap">問題の③・④・⑥と同じ向きの図。赤い道は、豆電球を1個も通らずに乾電池にもどっているよ。</p></div>
+<p class="def"><b>ショート回路</b>＝乾電池の＋極と−極が、豆電球などを通らずに、導線だけでつながってしまった回路。とても大きな電流が流れる。</p>
+<h3 class="sel">選択肢を1つずつ見ると</h3>
+<table><tr><th style="width:8%"></th><th style="width:10%">回路</th><th style="width:82%">どうなるか</th></tr>
+<tr><td class="c ng">×</td><td>①</td><td>乾電池2個が逆向きどうし。打ち消し合って、電流がどこにも流れない。</td></tr>
+<tr><td class="c ng">×</td><td>②</td><td>1個だけ逆向き。2 − 1 ＝ 1個ぶんのはたらきで、豆電球に流れる。</td></tr>
+<tr class="hit"><td class="c ok">○</td><td><b>③</b></td><td>乾電池2個が、<b>導線だけで輪</b>になっている。電流はこの輪を回り、上の豆電球には流れない。</td></tr>
+<tr class="hit"><td class="c ok">○</td><td><b>④</b></td><td>豆電球2個の道と、<b>導線だけの道</b>（上の辺）が並列。電流はすべて導線だけの道を通る。</td></tr>
+<tr><td class="c ng">×</td><td>⑤</td><td>とびこされるのは右の豆電球だけ。左の豆電球はかならず通る。</td></tr>
+<tr class="hit"><td class="c ok">○</td><td><b>⑥</b></td><td>上の乾電池と下の乾電池が、外側の導線だけで輪になっている。まん中の豆電球2個には流れない。</td></tr>
+<tr><td class="c ng">×</td><td>⑦</td><td>まわりの4個の豆電球に電流が流れる。</td></tr>
+<tr><td class="c ng">×</td><td>⑧</td><td>乾電池が多すぎるが、電流は豆電球を通る。</td></tr>
+<tr><td class="c ng">×</td><td>⑨</td><td>豆電球が多すぎるが、電流は豆電球を通る。</td></tr></table>
+<h3>いっしょにおさえる知識：ショート回路の見つけ方と、あぶないわけ</h3>
+<ul class="pt"><li>見つけ方：乾電池の＋極から指でなぞる。<b>豆電球を1個も通らずに</b>−極までもどれる道があれば、ショート回路。</li>
+<li>導線や乾電池が<b>熱く</b>なって、やけどのもとになる。乾電池もすぐに使えなくなるよ。</li></ul>
+<div class="memo"><b class="t">ここに注意</b>　①も豆電球に電流が流れないね。でも①は、回路のどこにも電流が流れていない。ショート回路は「豆電球をよけて、大きな電流が流れている」回路。この2つを分けよう。</div>
+</section>
+
+<section class="card sg">
+<h2><span class="qid">確認4 (2)</span> 光る豆電球と光らない豆電球があるもの <span class="type">記号選択</span></h2>
+<div class="ans">答え：⑤・⑦</div>
+<h3>図でたしかめよう</h3>
+<div class="kz"><img src="https://komaguchi-wq.github.io/science-daily-check-v2-images-04/kaisetsu/daily-check/H63-01/kz_z2_k4_hikaru.jpg" alt="回路⑤と⑦で、電流が流れる道を赤、流れない豆電球を灰色でかいた図"><p class="cap">赤い道＝電流が流れる所。黄色い豆電球は光り、灰色の豆電球は光らない。</p></div>
+<h3 class="sel">選択肢を1つずつ見ると（(1) の③・④・⑥は選ばない決まり）</h3>
+<table><tr><th style="width:8%"></th><th style="width:10%">回路</th><th style="width:36%">光る豆電球</th><th style="width:46%">光らない豆電球</th></tr>
+<tr><td class="c ng">×</td><td>①</td><td>なし</td><td>1個（電流が流れない）</td></tr>
+<tr><td class="c ng">×</td><td>②</td><td>1個</td><td>なし</td></tr>
+<tr class="hit"><td class="c ok">○</td><td><b>⑤</b></td><td><b>左の1個</b></td><td><b>右の1個</b>。となりの導線が近道になり、電流が来ない。</td></tr>
+<tr class="hit"><td class="c ok">○</td><td><b>⑦</b></td><td><b>まわりの4個</b></td><td><b>まん中の1個</b>。上と下でつり合って、電流が流れない。</td></tr>
+<tr><td class="c ng">×</td><td>⑧</td><td colspan="2">豆電球は1個だけ。「光るもの」と「光らないもの」に分かれない。</td></tr>
+<tr><td class="c ng">×</td><td>⑨</td><td>なし</td><td>8個全部（電流が小さすぎる）</td></tr></table>
+<h3>いっしょにおさえる知識：電流は通りやすい道を選ぶ</h3>
+<ul class="pt"><li>豆電球と<b>導線だけの道</b>が並列になると、電流はすべて導線だけの道へ行く。豆電球はついていないのと同じになるよ。</li>
+<li>⑤は、乾電池2個（直列）と左の豆電球1個だけの回路と同じ。左の豆電球には、乾電池1個・豆電球1個のときの<b>2倍</b>の電流が流れる。</li>
+<li>⑦は、上の道も下の道も「豆電球2個の直列」。まわりの4個には <b>2分の1</b> の電流が流れ、乾電池には合わせて1が流れる。</li></ul>
+<div class="memo know"><b class="t">覚え方</b>　⑦のように、上の道と下の道の豆電球のならび方がまったく同じなら、間をつなぐ豆電球には電流が流れない。まん中の豆電球を取りはずしても、まわりの明るさは変わらないよ。</div>
+</section>
+
+<section class="card sg">
+<h2><span class="qid">確認4 (3)</span> 電流が流れているのに光らない豆電球があるもの <span class="type">記号選択</span></h2>
+<div class="ans">答え：⑨</div>
+<h3>図でたしかめよう</h3>
+<div class="kz"><img src="https://komaguchi-wq.github.io/science-daily-check-v2-images-04/kaisetsu/daily-check/H63-01/kz_z2_k4_nagare.jpg" alt="回路①は電流が流れずに光らない、回路⑨は8分の1の電流が流れているが光らないことをくらべた図"><p class="cap">どちらも光らないけれど、わけがちがう。①は電流が0、⑨は電流が小さすぎる。</p></div>
+<h3 class="sel">選択肢を1つずつ見ると</h3>
+<table><tr><th style="width:8%"></th><th style="width:10%">回路</th><th style="width:36%">豆電球に流れる電流（乾電池1個・豆電球1個のときを1とする）</th><th style="width:46%">光るか</th></tr>
+<tr><td class="c ng">×</td><td>①</td><td>0（流れない）</td><td>光らない。でも「電流が流れている」に合わない。</td></tr>
+<tr><td class="c ng">×</td><td>②</td><td>1</td><td>光る。</td></tr>
+<tr><td class="c ng">×</td><td>⑤</td><td>左は2、右は0</td><td>右は光らないが、電流も流れていない。</td></tr>
+<tr><td class="c ng">×</td><td>⑦</td><td>まわりは2分の1、まん中は0</td><td>まん中は光らないが、電流も流れていない。</td></tr>
+<tr><td class="c ng">×</td><td>⑧</td><td>大きすぎる</td><td>フィラメントが切れて、電流が流れなくなる。</td></tr>
+<tr class="hit"><td class="c ok">○</td><td><b>⑨</b></td><td><b>8分の1</b>（1 ÷ 8）</td><td><b>流れているが、小さすぎて光らない。</b></td></tr></table>
+<h3>いっしょにおさえる知識：豆電球が光らない3つのわけ</h3>
+<table><tr><th style="width:30%">わけ</th><th style="width:16%">回路</th><th style="width:54%">電流</th></tr>
+<tr><td>回路に電流が流れない</td><td>①</td><td>0。乾電池が逆向きどうしで打ち消し合う。</td></tr>
+<tr><td>導線の近道にとびこされる</td><td>⑤の右</td><td>0。電流はとなりの導線を通る。</td></tr>
+<tr class="hit"><td><b>電流が小さすぎる</b></td><td><b>⑨</b></td><td><b>流れている</b>。でもフィラメントが光るほど熱くならない。</td></tr></table>
+<ul class="pt"><li>豆電球を直列に2個、3個…とふやすと、電流は2分の1、3分の1…と小さくなる。8個なら8分の1だよ。</li></ul>
+<div class="memo"><b class="t">ここに注意</b>　「光らない ＝ 電流が0」と決めつけないこと。問題文の「電流が流れているが」の一言で、①・⑤・⑦が外れるよ。</div>
+</section>
+
+<section class="card sg">
+<h2><span class="qid">確認4 (4)</span> フィラメントがとけて切れるもの <span class="type">記号選択</span></h2>
+<div class="ans">答え：⑧</div>
+<h3>図でたしかめよう</h3>
+<div class="kz"><img src="https://komaguchi-wq.github.io/science-daily-check-v2-images-04/kaisetsu/daily-check/H63-01/kz_z2_k4_kireru.jpg" alt="回路⑧で、はじめに大きな電流が流れ、フィラメントが切れたあとは電流が流れなくなることを表した図"><p class="cap">⑧は乾電池を8個も直列につないでいる。はじめに大きな電流が流れ、すぐにフィラメントが切れる。</p></div>
+<h3 class="sel">選択肢を1つずつ見ると</h3>
+<table><tr><th style="width:8%"></th><th style="width:10%">回路</th><th style="width:34%">豆電球1個に流れる電流（乾電池1個・豆電球1個のときを1とする）</th><th style="width:48%">どうなるか</th></tr>
+<tr><td class="c ng">×</td><td>①</td><td>0</td><td>はじめから電流が流れない。</td></tr>
+<tr><td class="c ng">×</td><td>②</td><td>1</td><td>乾電池1個のときと同じ明るさで光り続ける。</td></tr>
+<tr><td class="c ng">×</td><td>⑤</td><td>左は2</td><td>明るく光る。乾電池2個ぶんなので、⑧ほど大きくはない。</td></tr>
+<tr><td class="c ng">×</td><td>⑦</td><td>まわりは2分の1</td><td>暗く光り続ける。</td></tr>
+<tr class="hit"><td class="c ok">○</td><td><b>⑧</b></td><td><b>8</b>（乾電池8個が直列）</td><td><b>電流が大きすぎて、フィラメントがとけて切れる。</b></td></tr>
+<tr><td class="c ng">×</td><td>⑨</td><td>8分の1</td><td>電流が小さすぎるほうのまちがい。</td></tr></table>
+<h3>いっしょにおさえる知識：フィラメント</h3>
+<ul class="pt"><li><b>フィラメント</b>＝豆電球の中の細い線。電流が流れると高温になって光る。材料は、熱に強い<b>タングステン</b>という金属。</li>
+<li>それでも電流が大きすぎると、とけて切れる。切れた所で回路がとぎれるので、電流は流れなくなる。</li>
+<li>ガラス球の中は、フィラメントが燃えないように、真空にしたり、アルゴンなどの気体を入れたりしてあるよ。</li></ul>
+<div class="memo"><b class="t">ここに注意</b>　(1) のショート回路は「豆電球に電流が流れない」。⑧は「豆電球に電流が流れすぎる」。どちらも大きな電流だけれど、通る場所がちがうよ。</div>
+</section>
+
+<section class="card sg">
+<h2><span class="qid">確認5 (1)</span> 豆電球1個の道と2個の道が並列の回路 <span class="type">計算</span></h2>
+<div class="ans">答え：上の豆電球 2／まん中の豆電球 1・1／乾電池 3・3</div>
+<h3>図でたしかめよう</h3>
+<div class="kz"><img src="https://komaguchi-wq.github.io/science-daily-check-v2-images-04/kaisetsu/daily-check/H63-01/kz_z2_k5_1.jpg" alt="確認5(1)の回路に、上の道の電流2、まん中の道の電流1、乾電池の電流3を矢印でかき入れた図"></div>
+<h3>わかっていること</h3>
+<ul class="pt"><li>例：乾電池1個・豆電球1個で、電流は1。</li>
+<li>乾電池は2個が<b>直列</b>。</li>
+<li>豆電球の道は2本。上の道は1個、まん中の道は2個の直列。2本の道は<b>並列</b>。</li></ul>
+<h3 class="sel">式と考え方の順</h3>
+<ol class="st"><li>乾電池2個の直列。電流を流すはたらきは例の2倍。<span class="eq">1 × 2 ＝ 2</span></li>
+<li>上の道は豆電球1個。<span class="eq">2 ÷ 1 ＝ 2</span></li>
+<li>まん中の道は豆電球2個の直列。流れにくさが2倍。<span class="eq">2 ÷ 2 ＝ 1</span>　2個とも1だよ。</li>
+<li>乾電池には、2本の道の電流が合わさって流れる。<span class="eq">2 ＋ 1 ＝ 3</span>　直列の2個とも3。</li></ol>
+<h3>いっしょにおさえる知識：電流の出し方の決まり</h3>
+<table><tr><th style="width:30%">つなぎ方</th><th style="width:70%">電流の考え方</th></tr>
+<tr><td>乾電池の直列</td><td>電流を流すはたらきが、2個で2倍、3個で3倍。</td></tr>
+<tr><td>乾電池の並列</td><td>はたらきは1個のときと同じ。</td></tr>
+<tr><td>豆電球の直列</td><td>流れにくさが、2個で2倍、3個で3倍。電流は2分の1、3分の1。</td></tr>
+<tr><td>豆電球の並列</td><td>乾電池に直接つながる道は、道ごとに別々に計算する。</td></tr></table>
+<div class="memo"><b class="t">ここに注意</b>　乾電池の3を、2個で分けて1.5ずつにしないこと。直列につないだものには、どれにも同じ大きさの電流が流れるよ。</div>
+</section>
+
+<section class="card sg">
+<h2><span class="qid">確認5 (2)</span> 乾電池「2個直列」が2列ならぶ回路 <span class="type">計算</span></h2>
+<div class="ans">答え：豆電球 3分の2・3分の2・3分の2／まん中の乾電池 3分の1・3分の1／下の乾電池 3分の1・3分の1</div>
+<h3>図でたしかめよう</h3>
+<div class="kz"><img src="https://komaguchi-wq.github.io/science-daily-check-v2-images-04/kaisetsu/daily-check/H63-01/kz_z2_k5_2.jpg" alt="確認5(2)の回路に、豆電球の電流3分の2と、乾電池の列ごとの電流3分の1を矢印でかき入れた図"></div>
+<h3>わかっていること</h3>
+<ul class="pt"><li>豆電球は3個の<b>直列</b>。</li>
+<li>乾電池は「2個の直列」が2列。2列は<b>並列</b>（＋極の側どうし、−極の側どうしがつながる）。</li></ul>
+<h3 class="sel">式と考え方の順</h3>
+<ol class="st"><li>1列は乾電池2個の直列で、はたらきは2。同じ列を並列にしても、はたらきは2のまま。</li>
+<li>豆電球3個の直列に流れる電流。<span class="eq">2 ÷ 3 ＝ 3分の2</span>　3個とも同じ。</li>
+<li>この電流を、乾電池の2列が半分ずつ受け持つ。<span class="eq">3分の2 ÷ 2 ＝ 3分の1</span></li>
+<li>同じ列の2個は直列なので、4個とも3分の1。</li></ol>
+<h3>いっしょにおさえる知識：乾電池2個の直列と並列（豆電球1個につなぐ）</h3>
+<table><tr><th style="width:34%"></th><th style="width:33%">直列</th><th style="width:33%">並列</th></tr>
+<tr><td>豆電球に流れる電流</td><td>2（明るい）</td><td>1（1個のときと同じ）</td></tr>
+<tr><td>乾電池1個に流れる電流</td><td>2</td><td>2分の1</td></tr>
+<tr><td>乾電池のもち</td><td>短くなる</td><td>長くなる</td></tr></table>
+<ul class="pt"><li>並列の乾電池は、豆電球に流す電流を<b>等しく分け合う</b>。だから1個あたりの電流が小さくなり、長持ちするよ。</li></ul>
+<div class="memo"><b class="t">ここに注意</b>　乾電池が4個あっても、はたらきは4ではない。「直列の数」だけを数えよう。この回路は2だよ。</div>
+</section>
+
+<section class="card sg">
+<h2><span class="qid">確認6 (1)</span> 絵の回路（豆電球5個・乾電池3個） <span class="type">計算</span></h2>
+<div class="ans">答え：上の道の豆電球3個 1・1・1／下の道の豆電球2個 1と2分の1・1と2分の1／乾電池3個 どれも2と2分の1</div>
+<h3>図でたしかめよう</h3>
+<div class="kzrow"><div class="kz w50"><img src="https://komaguchi-wq.github.io/science-daily-check-v2-images-04/kaisetsu/daily-check/H63-01/kz_z2_k6_1p.jpg" alt="確認6(1)の絵に、導線が分かれる所と合流する所、上の道と下の道の番号を入れた図"></div>
+<div class="kt"><ol class="kn"><li>乾電池の＋極から来た導線が、ここで<b>2本に分かれる</b>。</li>
+<li>上の道。左上 → まん中上 → 右はし の豆電球3個を順に通る（直列）。</li>
+<li>下の道。下の段の豆電球2個を順に通る（直列）。</li>
+<li>ここで2本が<b>合流</b>して、乾電池の−極へもどる。</li></ol></div></div>
+<div class="kz"><img src="https://komaguchi-wq.github.io/science-daily-check-v2-images-04/kaisetsu/daily-check/H63-01/kz_z2_k6_1.jpg" alt="確認6(1)を回路図に直し、上の道の電流1、下の道の電流1と2分の1、乾電池の電流2と2分の1をかき入れた図"></div>
+<h3 class="sel">式と考え方の順</h3>
+<ol class="st"><li>乾電池は3個の直列。はたらきは3。</li>
+<li>上の道は豆電球3個の直列。<span class="eq">3 ÷ 3 ＝ 1</span></li>
+<li>下の道は豆電球2個の直列。<span class="eq">3 ÷ 2 ＝ 1と2分の1</span></li>
+<li>乾電池には2本の道の合計が流れる。<span class="eq">1 ＋ 1と2分の1 ＝ 2と2分の1</span>　3個とも同じ。</li></ol>
+<h3>いっしょにおさえる知識：絵の回路を回路図に直す</h3>
+<ul class="pt"><li>乾電池の＋極から、導線を指でなぞっていく。</li>
+<li>導線が<b>3本集まる所</b>が分かれ道。分かれてから合流するまでの道どうしが並列。とちゅうで分かれずに順につながる豆電球どうしが直列だよ。</li>
+<li>乾電池は、＋極と−極を順につなぐと直列。＋極どうし・−極どうしをまとめると並列。</li></ul>
+<div class="memo"><b class="t">ここに注意</b>　右はしの豆電球は、上の段と下の段の間の高さにあるね。でも導線をなぞると、上の段の2個と同じ道にある。置いてある場所ではなく、つながり方で決めよう。</div>
+</section>
+
+<section class="card sg">
+<h2><span class="qid">確認6 (2)</span> 絵の回路（豆電球3個・乾電池6個） <span class="type">計算</span></h2>
+<div class="ans">答え：豆電球3個 どれも3分の2／乾電池6個 どれも9分の2</div>
+<h3>図でたしかめよう</h3>
+<div class="kzrow"><div class="kz w40"><img src="https://komaguchi-wq.github.io/science-daily-check-v2-images-04/kaisetsu/daily-check/H63-01/kz_z2_k6_2p.jpg" alt="確認6(2)の絵に、豆電球の直列と、乾電池3列の＋極どうし・−極どうしがつながる所を示した図"></div>
+<div class="kt"><ol class="kn"><li>豆電球3個は、1本の道に順にならぶ（直列）。</li>
+<li>3つの列の<b>＋極</b>が、左側の導線で1つにつながる。</li>
+<li>3つの列の<b>−極</b>が、右側の導線で1つにつながる。</li></ol>
+<p>だから乾電池は、「2個の直列」が3列の並列だよ。</p></div></div>
+<div class="kz"><img src="https://komaguchi-wq.github.io/science-daily-check-v2-images-04/kaisetsu/daily-check/H63-01/kz_z2_k6_2.jpg" alt="確認6(2)を回路図に直し、豆電球の電流3分の2と、乾電池の列ごとの電流9分の2をかき入れた図"></div>
+<h3 class="sel">式と考え方の順</h3>
+<ol class="st"><li>1列は乾電池2個の直列で、はたらきは2。3列を並列にしても2のまま。</li>
+<li>豆電球3個の直列に流れる電流。<span class="eq">2 ÷ 3 ＝ 3分の2</span></li>
+<li>この電流を、乾電池の3列が等しく分け合う。<span class="eq">3分の2 ÷ 3 ＝ 9分の2</span></li>
+<li>同じ列の2個は直列なので、6個とも9分の2。</li></ol>
+<h3>いっしょにおさえる知識：乾電池の列をふやすと（この回路で）</h3>
+<table><tr><th style="width:30%">乾電池「2個直列」の列</th><th style="width:35%">豆電球に流れる電流</th><th style="width:35%">乾電池1個に流れる電流</th></tr>
+<tr><td>1列</td><td>3分の2</td><td>3分の2</td></tr>
+<tr><td>2列</td><td>3分の2</td><td>3分の1</td></tr>
+<tr class="hit"><td><b>3列</b></td><td>3分の2</td><td><b>9分の2</b></td></tr></table>
+<ul class="pt"><li>並列の列をふやしても、豆電球の明るさは<b>変わらない</b>。</li>
+<li>乾電池1個あたりの電流は小さくなるので、乾電池は<b>長持ち</b>する。</li></ul>
+<div class="memo"><b class="t">ここに注意</b>　3分の2 ÷ 3 は、分母に3をかけて 9分の2。たしかめは、9分の2 × 3列 ＝ 9分の6 ＝ 3分の2。豆電球の電流にもどればOKだよ。</div>
+</section>
+
+<section class="card sg">
+<h2><span class="qid">確認7 (1)</span> ①〜④の豆電球A〜Cに流れる電流 <span class="type">計算</span></h2>
+<div class="ans">答え：① A 3分の1・B 3分の1・C 3分の1　② A 3分の1・B 3分の1・C 3分の2　③ A 2分の1・B 2分の1・C 1　④ A 1・B 1・C 1</div>
+<h3>図でたしかめよう</h3>
+<div class="kz"><img src="https://komaguchi-wq.github.io/science-daily-check-v2-images-04/kaisetsu/daily-check/H63-01/kz_z2_k7_1.jpg" alt="確認7の回路①〜④に、豆電球A・B・Cと乾電池に流れる電流の大きさをかき入れた図"></div>
+<h3 class="sel">回路を1つずつ見ると</h3>
+<table><tr><th style="width:9%">回路</th><th style="width:31%">つなぎ方</th><th style="width:60%">電流の出し方</th></tr>
+<tr><td>①</td><td>A・B・Cの直列</td><td>流れにくさが3倍。1 ÷ 3 ＝ <b>3分の1</b>。3個とも同じ。</td></tr>
+<tr><td>②</td><td>「AとBの並列」とCが直列</td><td>下の順で出す。Cは<b>3分の2</b>、AとBは半分ずつで<b>3分の1</b>。</td></tr>
+<tr><td>③</td><td>「AとBの直列」とCが並列</td><td>上の道（A・B）は 1 ÷ 2 ＝ <b>2分の1</b>。下の道（C）は 1 ÷ 1 ＝ <b>1</b>。</td></tr>
+<tr><td>④</td><td>A・B・Cの並列</td><td>どの道も豆電球1個。1 ÷ 1 ＝ <b>1</b>。3個とも例と同じ。</td></tr></table>
+<h3 class="sel">②の式と考え方の順</h3>
+<ol class="st"><li>豆電球1個の流れにくさ（抵抗）を1とする。AとBの並列部分は、道が2本あるので流れにくさは半分。<span class="eq">1 ÷ 2 ＝ 2分の1</span></li>
+<li>そこにCが直列につながる。全体の流れにくさを出す。<span class="eq">2分の1 ＋ 1 ＝ 1と2分の1</span></li>
+<li>回路全体の電流。これがCに流れる。<span class="eq">1 ÷ 1と2分の1 ＝ 3分の2</span></li>
+<li>AとBは、この電流を半分ずつ分ける。<span class="eq">3分の2 ÷ 2 ＝ 3分の1</span></li></ol>
+<h3>いっしょにおさえる知識：流れにくさ（抵抗）のまとめ方</h3>
+<ul class="pt"><li>直列：流れにくさは<b>たし算</b>。同じ豆電球2個で2、3個で3。</li>
+<li>並列：同じ豆電球なら<b>個数で割る</b>。2個で2分の1、3個で3分の1。</li>
+<li>直列と並列がまざった回路は、<b>並列の部分を先に1つにまとめる</b>。それから直列のたし算をしよう。</li></ul>
+<div class="memo"><b class="t">ここに注意</b>　②のCには、AとBを通った電流が全部集まる。だからCはA・Bの2倍。③のCは、上の道と関係なく、乾電池1個・豆電球1個の例と同じ1になるよ。</div>
+</section>
+
+<section class="card sg">
+<h2><span class="qid">確認7 (2)</span> 豆電球Aが切れたとき、B・Cはどうなるか <span class="type">記号選択</span></h2>
+<div class="ans">答え：① B エ・C エ　② B ア・C ウ　③ B エ・C イ　④ B イ・C イ</div>
+<h3>図でたしかめよう</h3>
+<div class="kz"><img src="https://komaguchi-wq.github.io/science-daily-check-v2-images-04/kaisetsu/daily-check/H63-01/kz_z2_k7_2.jpg" alt="確認7の回路①〜④で豆電球Aが切れたとき、BとCに流れる電流が切れる前からどう変わるかを表した図"><p class="cap">赤い×＝切れたA。黄色＝ついている豆電球、灰色＝消えた豆電球。下の数字は「切れる前 → 切れたあと」の電流。</p></div>
+<h3 class="sel">回路を1つずつ見ると</h3>
+<table><tr><th style="width:9%">回路</th><th style="width:11%">豆電球</th><th style="width:16%">切れる前</th><th style="width:16%">切れたあと</th><th style="width:48%">答えとわけ</th></tr>
+<tr><td rowspan="2">①</td><td>B</td><td>3分の1</td><td>0</td><td><b>エ（消える）</b>。直列なので、1か所切れると全部に流れない。</td></tr>
+<tr><td>C</td><td>3分の1</td><td>0</td><td><b>エ（消える）</b>。Bと同じ。</td></tr>
+<tr><td rowspan="2">②</td><td>B</td><td>3分の1</td><td>2分の1</td><td><b>ア（明るくなる）</b>。BとCの直列になり、1 ÷ 2 ＝ 2分の1。</td></tr>
+<tr><td>C</td><td>3分の2</td><td>2分の1</td><td><b>ウ（暗くなる）</b>。全体の流れにくさが大きくなった。</td></tr>
+<tr><td rowspan="2">③</td><td>B</td><td>2分の1</td><td>0</td><td><b>エ（消える）</b>。Aと同じ道（直列）にある。</td></tr>
+<tr><td>C</td><td>1</td><td>1</td><td><b>イ（同じ明るさ）</b>。別の道（並列）なので変わらない。</td></tr>
+<tr><td rowspan="2">④</td><td>B</td><td>1</td><td>1</td><td><b>イ（同じ明るさ）</b>。Aとは別の道。</td></tr>
+<tr><td>C</td><td>1</td><td>1</td><td><b>イ（同じ明るさ）</b>。Aとは別の道。</td></tr></table>
+<h3>いっしょにおさえる知識：1個切れたときの直列と並列</h3>
+<ul class="pt"><li>切れた豆電球と<b>直列</b>（同じ道）の豆電球 → 道がとぎれるので<b>消える</b>。</li>
+<li>切れた豆電球と<b>並列</b>（別の道）で、乾電池と直接つながる豆電球 → <b>同じ明るさ</b>のまま。</li>
+<li>家の電気器具は並列つなぎ。だから1つのスイッチを切っても、ほかの器具は使えるよ。</li></ul>
+<div class="memo"><b class="t">ここに注意</b>　②がいちばんまちがえやすい。Aが切れると、乾電池から出る電流は 3分の2 → 2分の1 にへる。でもBは、Aと分け合わなくてよくなるので 3分の1 → 2分の1 にふえるよ。</div>
+</section>
+
+<section class="card sg">
+<h2><span class="qid">確認7 (3)</span> 乾電池が長持ちする順 <span class="type">記号選択</span></h2>
+<div class="ans">答え：①＞②＞③＞④</div>
+<h3>図でたしかめよう</h3>
+<div class="kz"><img src="https://komaguchi-wq.github.io/science-daily-check-v2-images-04/kaisetsu/daily-check/H63-01/kz_z2_k7_3.jpg" alt="回路①〜④の乾電池に流れる電流（3分の1、3分の2、1と2分の1、3）を棒の長さでくらべた図"><p class="cap">棒が短いほど、乾電池から出ていく電流が小さい＝長持ちする。</p></div>
+<h3>わかっていること</h3>
+<ul class="pt"><li>乾電池は、流れる電流が<b>小さいほど長持ち</b>する。</li>
+<li>乾電池に流れる電流は、(1) の豆電球の電流から出せる。</li></ul>
+<h3 class="sel">式と考え方の順</h3>
+<ol class="st"><li>①は1本道。豆電球と同じ電流が乾電池にも流れる。<span class="eq">3分の1</span></li>
+<li>②は、Cを通る電流がそのまま乾電池に流れる。<span class="eq">3分の2</span></li>
+<li>③は、上の道と下の道の合計。<span class="eq">2分の1 ＋ 1 ＝ 1と2分の1</span></li>
+<li>④は、3本の道の合計。<span class="eq">1 ＋ 1 ＋ 1 ＝ 3</span></li>
+<li>電流の小さい順にならべる。同じ大きさのものはないので、等号は使わない。<span class="eq">① ＞ ② ＞ ③ ＞ ④</span></li></ol>
+<h3>いっしょにおさえる知識：豆電球のつなぎ方と乾電池のもち（乾電池1個のとき）</h3>
+<ul class="pt"><li>豆電球2個を<b>直列</b>：1個ずつは暗い（電流2分の1）。乾電池は<b>長持ち</b>する。</li>
+<li>豆電球2個を<b>並列</b>：明るさは1個のときと同じ（電流1）。乾電池には合計の2が流れ、<b>早くへる</b>。</li>
+<li>乾電池のもちは、乾電池に流れる電流に反比例すると考える。電流が3倍なら、もちは3分の1だよ。</li></ul>
+<div class="memo"><b class="t">ここに注意</b>　「持ちの長い順」は、電流の<b>小さい</b>順。電流の大きい順（④＞③＞②＞①）に書くと、まるごと逆になるよ。不等号の開いた側に、長持ちするほうを書こう。</div>
+</section>
+</div>
+<div class="daimon" id="確認8-10"><h1 class="dtitle">H63-01 確認8〜10（豆電球の回路と電気抵抗・中の見えない箱・板を組み合わせる回路）</h1>
+<section class="card sg">
+<h2><span class="qid">確認8 (1)</span> 電流計カ・キの値 <span class="type">計算</span></h2>
+<div class="ans">答え：カ 240mA　キ 60mA</div>
+<h3>図でたしかめよう</h3>
+<div class="kz"><img src="https://komaguchi-wq.github.io/science-daily-check-v2-images-04/kaisetsu/daily-check/H63-01/kz_z3_k8_1.jpg" alt="ア・イ・ウの回路図。アは豆電球1個で120mA、イは並列2個でそれぞれ120mA、ウは直列2個でそれぞれ60mAが流れることを書きこんだ図"><p class="cap">問題の図1と同じ向き。赤い字は、豆電球1個を流れる電流だよ。</p></div>
+<h3>わかっていること</h3>
+<ul class="pt"><li>豆電球も乾電池も、全部同じもの。</li>
+<li>ア（豆電球1個）の電流計オは<b>120mA</b>。</li>
+<li>イは豆電球2個の<b>並列</b>、ウは豆電球2個の<b>直列</b>。</li></ul>
+<h3 class="sel">式と考え方の順</h3>
+<ol class="st"><li>イ（並列）：2個の豆電球は、どちらも乾電池にじかにつながっているのと同じ。1個に120mAずつ流れる。電流計カは、2つの流れが合わさった所にあるよ。<span class="eq">120 × 2 ＝ 240mA</span></li>
+<li>ウ（直列）：1本道に豆電球が2個。通りにくさが2倍になるので、電流は半分。<span class="eq">120 ÷ 2 ＝ 60mA</span></li></ol>
+<h3>いっしょにおさえる知識：豆電球のつなぎ方と電流（アを1とする）</h3>
+<table><tr><th style="width:31%"></th><th style="width:23%">1個（ア）</th><th style="width:23%">直列2個（ウ）</th><th style="width:23%">並列2個（イ）</th></tr>
+<tr><td>全体の通りにくさ</td><td>1</td><td><b>2</b></td><td><b>2分の1</b></td></tr>
+<tr><td>乾電池を流れる電流</td><td>1</td><td>2分の1</td><td>2</td></tr>
+<tr><td>豆電球1個を流れる電流</td><td>1</td><td>2分の1</td><td>1</td></tr>
+<tr><td>豆電球1個の明るさ</td><td>もとの明るさ</td><td>暗い</td><td>アと同じ</td></tr>
+</table>
+<div class="memo"><b class="t">ここに注意</b>　カを「イの豆電球1個分の120mA」と答えないこと。電流計は枝分かれの外にあるので、<b>2個分を足した</b>電流をはかっているよ。</div>
+</section>
+
+<section class="card sg">
+<h2><span class="qid">確認8 (2)</span> ア〜ウの通りにくさを大きい順に <span class="type">記号選択</span></h2>
+<div class="ans">答え：ウ・ア・イ</div>
+<h3>図でたしかめよう</h3>
+<div class="kz"><img src="https://komaguchi-wq.github.io/science-daily-check-v2-images-04/kaisetsu/daily-check/H63-01/kz_z3_k8_2.jpg" alt="左は通りにくさの棒グラフでウが2、アが1、イが2分の1。右は電流計の値の棒グラフでウが60mA、アが120mA、イが240mA"><p class="cap">左の棒が高い回路ほど、右の棒（電流）は低い。大小がちょうど逆になるね。</p></div>
+<h3 class="sel">考え方の順</h3>
+<ol class="st"><li>(1)から、電流は イ（240mA）＞ ア（120mA）＞ ウ（60mA）。</li>
+<li>乾電池は同じ。だから、<b>電流が小さい回路ほど、電流が通りにくい</b>。</li>
+<li>通りにくさの大きい順は、電流の小さい順と同じ。<b>ウ → ア → イ</b>。3つともちがうので、等号は使わないよ。</li></ol>
+<p class="def"><b>数で表すと</b>＝アの通りにくさを1とすると、電流が半分のウは2、電流が2倍のイは2分の1。</p>
+<h3>いっしょにおさえる知識：電熱線におきかえると</h3>
+<table><tr><th style="width:34%">電熱線</th><th style="width:28%">通りにくさ（電気抵抗）</th><th style="width:38%">豆電球でいうと</th></tr>
+<tr><td>長さを2倍にする</td><td><b>2倍</b></td><td>2個を直列につなぐ（ウ）</td></tr>
+<tr><td>太さ（断面積）を2倍にする</td><td><b>2分の1</b></td><td>2個を並列につなぐ（イ）</td></tr></table>
+<ul class="pt"><li>乾電池が同じなら、電流は通りにくさに<b>反比例</b>する。通りにくさが2倍 → 電流は2分の1。</li>
+<li>通りにくさが同じなら、電流は直列につないだ乾電池の数に<b>比例</b>する。</li></ul>
+<div class="memo"><b class="t">ここに注意</b>　聞かれているのは「電流」ではなく「<b>通りにくさ</b>」の大きい順。電流の大きい順（イ・ア・ウ）をそのまま書くと、ちょうど逆になってしまうよ。</div>
+</section>
+
+<section class="card sg">
+<h2><span class="qid">確認8 (3)</span> エの電気抵抗は、どれとどれの中間か <span class="type">記号選択</span></h2>
+<div class="ans">答え：アとウ</div>
+<h3>図でたしかめよう</h3>
+<div class="kz"><img src="https://komaguchi-wq.github.io/science-daily-check-v2-images-04/kaisetsu/daily-check/H63-01/kz_z3_k8_3.jpg" alt="左はエの回路図で、並列の部分に2分の1、右の1個に1と書きこんである。右は通りにくさの数直線で、イ2分の1、ア1、エ1と2分の1、ウ2がならぶ"><p class="cap">左＝エの回路を、並列のかたまりと1個に分けたもの。右＝ア〜エの通りにくさをならべた数直線。</p></div>
+<h3 class="sel">考え方の順</h3>
+<ol class="st"><li>エを2つのかたまりに分ける。左は<b>並列の2個</b>、右は<b>1個</b>。この2つが直列につながっているよ。</li>
+<li>並列の2個はイと同じなので、通りにくさは2分の1。右の1個はアと同じで1。</li>
+<li>直列は足し算。<span class="eq">2分の1 ＋ 1 ＝ 1と2分の1</span> これが、どの2つのまん中かをさがす。</li></ol>
+<h3 class="sel">組み合わせを1つずつ見ると</h3>
+<table><tr><th style="width:8%"></th><th style="width:24%">組み合わせ</th><th style="width:36%">まん中の値</th><th style="width:32%">エ（1と2分の1）と</th></tr>
+<tr><td class="c ng">×</td><td>アとイ</td><td>（1 ＋ 2分の1）÷ 2 ＝ 4分の3</td><td>合わない</td></tr>
+<tr class="hit"><td class="c ok">○</td><td><b>アとウ</b></td><td>（1 ＋ 2）÷ 2 ＝ <b>1と2分の1</b></td><td>同じ</td></tr>
+<tr><td class="c ng">×</td><td>イとウ</td><td>（2分の1 ＋ 2）÷ 2 ＝ 1と4分の1</td><td>合わない</td></tr></table>
+<h3>いっしょにおさえる知識：合わせた通りにくさの出し方</h3>
+<ul class="pt"><li><b>直列</b>は足す。1個 ＋ 1個 ＝ 2。</li>
+<li>同じ豆電球の<b>並列</b>は、個数で割る。2個なら2分の1、3個なら3分の1。</li>
+<li>直列と並列がまざった回路は、<b>並列のかたまりを先に1つの数にして</b>から、直列の足し算をする。</li></ul>
+<div class="memo"><b class="t">ここに注意</b>　エは豆電球が3個あるけれど、通りにくさは3ではないよ。個数ではなく、つなぎ方で数を決めよう。</div>
+</section>
+
+<section class="card sg">
+<h2><span class="qid">確認8 (4)</span> 電流計クの値 <span class="type">計算</span></h2>
+<div class="ans">答え：80mA</div>
+<h3>図でたしかめよう</h3>
+<div class="kzrow"><div class="kz w50"><img src="https://komaguchi-wq.github.io/science-daily-check-v2-images-04/kaisetsu/daily-check/H63-01/kz_z3_k8_4.jpg" alt="エの回路図。右の豆電球に80mA、並列の2個に40mAずつ流れ、乾電池と電流計には80mAが流れる"><p class="cap">問題の図1のエ。赤い矢印は電流の向き。</p></div>
+<div class="kt"><h3>わかっていること</h3>
+<ul class="pt"><li>ア：通りにくさ1で、120mA。</li>
+<li>エ：通りにくさは<b>1と2分の1</b>（(3)で出した）。</li>
+<li>乾電池が同じなら、電流は通りにくさに反比例する。</li></ul></div></div>
+<h3 class="sel">式と考え方の順</h3>
+<ol class="st"><li>通りにくさがアの1と2分の1倍（2分の3倍）だから、電流は3分の2倍になる。<span class="eq">120 ÷ 1と2分の1 ＝ 120 × 3分の2 ＝ 80mA</span></li>
+<li>この80mAは、右の豆電球を通ったあと、並列の2個に半分ずつ分かれる。<span class="eq">80 ÷ 2 ＝ 40mA</span></li></ol>
+<p class="def"><b>確かめ</b>＝同じ乾電池なら、「通りにくさ × 電流」はいつも同じ。ア：1 × 120 ＝ 120。エ：1と2分の1 × 80 ＝ 120。合っているね。</p>
+<h3>いっしょにおさえる知識：電流計の使い方</h3>
+<ul class="pt"><li>はかりたい所に、<b>直列</b>につなぐ。</li>
+<li>＋端子は乾電池の＋極の側、−端子は−極の側につなぐ。</li>
+<li>−端子は、はじめに<b>いちばん大きい5A</b>の端子を使う。針のふれが小さければ、500mA、50mAの順につなぎかえる。</li>
+<li>電流計だけを乾電池につないではいけない。大きな電流が流れて、こわれてしまうよ。</li>
+<li>1A ＝ 1000mA。80mA は 0.08A だよ。</li></ul>
+<div class="memo"><b class="t">ここに注意</b>　120 × 1と2分の1 ＝ 180mA としないこと。アより通りにくくなったのだから、電流は<b>120mAより小さく</b>なるはず。答えを出したら、大きさの見当と合うかを見よう。</div>
+</section>
+
+<section class="card sg">
+<h2><span class="qid">確認8 (5)</span> ケ・コ・サの電気抵抗（アを1とする） <span class="type">計算</span></h2>
+<div class="ans">答え：ケ 1　コ 2と2分の1　サ 2</div>
+<h3>図でたしかめよう</h3>
+<div class="kz"><img src="https://komaguchi-wq.github.io/science-daily-check-v2-images-04/kaisetsu/daily-check/H63-01/kz_z3_k8_5.jpg" alt="ケ・コ・サの回路図。並列のかたまりの上に2分の1、1個の豆電球の上に1と書きこみ、下に足し算の式がある"><p class="cap">問題の図2と同じ向き。四角の中の数は、かたまりごとの通りにくさ。</p></div>
+<h3 class="sel">式と考え方の順</h3>
+<ol class="st"><li>かたまりに分けて、数を書きこむ。<b>並列の2個は2分の1</b>、<b>1個は1</b>。</li>
+<li>かたまりどうしは直列なので、足す。</li></ol>
+<table><tr><th style="width:12%">回路</th><th style="width:40%">左からのならび</th><th style="width:48%">式</th></tr>
+<tr><td><b>ケ</b></td><td>並列・並列</td><td>2分の1 ＋ 2分の1 ＝ <b>1</b></td></tr>
+<tr><td><b>コ</b></td><td>1個・1個・並列</td><td>1 ＋ 1 ＋ 2分の1 ＝ <b>2と2分の1</b></td></tr>
+<tr><td><b>サ</b></td><td>並列・並列・1個</td><td>2分の1 ＋ 2分の1 ＋ 1 ＝ <b>2</b></td></tr></table>
+<h3>いっしょにおさえる知識：個数とならび順にまどわされない</h3>
+<ul class="pt"><li>ケは豆電球が4個もあるのに、通りにくさは1個のアと同じ<b>1</b>。「豆電球が多い ＝ 通りにくい」ではないよ。</li>
+<li>直列の足し算は、<b>ならぶ順を変えても同じ</b>。サの1個が左にあっても、まん中にあっても2。</li>
+<li>サは5個、コは4個。それでも、通りにくさはコのほうが大きい。1本道の豆電球（1がつく所）が多いほど、通りにくくなる。</li></ul>
+<div class="memo know"><b class="t">覚え方</b>　並列のかたまりを見つけたら、丸でかこんで「2分の1」と書く。残った1個ずつに「1」と書く。あとは全部足すだけだよ。</div>
+</section>
+
+<section class="card sg">
+<h2><span class="qid">確認8 (6)</span> 電流計シ・ス・セの値 <span class="type">計算</span></h2>
+<div class="ans">答え：シ 120mA　ス 48mA　セ 60mA</div>
+<h3>図でたしかめよう</h3>
+<div class="kz"><img src="https://komaguchi-wq.github.io/science-daily-check-v2-images-04/kaisetsu/daily-check/H63-01/kz_z3_k8_6.jpg" alt="ケ・コ・サの回路図に、豆電球1個ずつを流れる電流を書きこんだ図。ケはどれも60mA、コは48mAと24mA、サは30mAと60mA"><p class="cap">赤い字は、豆電球1個を流れる電流。並列のかたまりでは、半分ずつに分かれるよ。</p></div>
+<h3>わかっていること</h3>
+<ul class="pt"><li>通りにくさ1のアで、120mA。(5)から、通りにくさは ケ＝1、コ＝2と2分の1、サ＝2。</li>
+<li>乾電池が同じなら、電流は通りにくさに反比例する。</li></ul>
+<h3 class="sel">式と考え方の順</h3>
+<ol class="st"><li>シ：通りにくさがアと同じ。<span class="eq">120 ÷ 1 ＝ 120mA</span></li>
+<li>ス：2と2分の1 を 2分の5 に直してから割る。<span class="eq">120 ÷ 2分の5 ＝ 120 × 5分の2 ＝ 48mA</span></li>
+<li>セ：<span class="eq">120 ÷ 2 ＝ 60mA</span></li></ol>
+<h3>いっしょにおさえる知識：豆電球1個ずつの電流と明るさ</h3>
+<table><tr><th style="width:14%">回路</th><th style="width:24%">電流計</th><th style="width:31%">1本道にある豆電球</th><th style="width:31%">並列の中の豆電球</th></tr>
+<tr><td>ケ</td><td>120mA</td><td>（なし）</td><td>60mA</td></tr>
+<tr><td>コ</td><td>48mA</td><td>48mA</td><td>24mA</td></tr>
+<tr><td>サ</td><td>60mA</td><td>60mA</td><td>30mA</td></tr></table>
+<ul class="pt"><li>豆電球は、流れる電流が大きいほど明るい。いちばん暗いのは、コの並列の2個（24mA）。</li>
+<li>乾電池を流れる電流が小さいほど長もちする。いちばん長もちするのはコ（48mA）。</li></ul>
+<div class="memo"><b class="t">ここに注意</b>　帯分数で割るときは、まず仮分数に直す。120 ÷ 2と2分の1 を、120 ÷ 2 と 120 ÷ 2分の1 に分けて計算してはいけないよ。</div>
+</section>
+
+<section class="card sg">
+<h2><span class="qid">確認9 (1)</span> 端子CとDにつないだときの豆電球 <span class="type">記号選択</span></h2>
+<div class="ans">答え：ア</div>
+<h3>図でたしかめよう</h3>
+<div class="kz"><img src="https://komaguchi-wq.github.io/science-daily-check-v2-images-04/kaisetsu/daily-check/H63-01/kz_z3_k9_1.jpg" alt="左は箱の中のようす。端子AとCの間、端子CとDの間に乾電池が1個ずつあり、端子Bには何もつながっていない。右は【1】〜【5】の結果から分かることの整理"><p class="cap">左＝問題の図1と同じ向きの箱に、中の乾電池をかき入れたもの。右＝【1】〜【5】から分かること。</p></div>
+<h3 class="sel">考え方の順</h3>
+<ol class="st"><li>【1】【2】【3】は、どれも<b>B</b>を使っていて、全部光らない。Bには何もつながっていない。</li>
+<li>【4】A－Cで光る。A－Cの間に乾電池がある。</li>
+<li>【5】A－Dは【4】より明るい。A－Dの間には、乾電池が<b>2個直列</b>に入っている。</li>
+<li>乾電池は2個だけ。A－Cに1個あるのだから、もう1個は<b>C－D</b>の間。A → C → D と、同じ向きにつながっているよ。</li>
+<li>C－Dの間は乾電池1個。A－C（【4】）と同じ明るさになる。</li></ol>
+<h3 class="sel">選択肢を1つずつ見ると</h3>
+<table><tr><th style="width:8%"></th><th style="width:36%">選択肢</th><th style="width:56%">なぜか</th></tr>
+<tr class="hit"><td class="c ok">○</td><td><b>ア　【4】と同じ明るさ</b></td><td>C－Dの間も、A－Cの間も、乾電池は1個。</td></tr>
+<tr><td class="c ng">×</td><td>イ　【5】と同じ明るさ</td><td>【5】は乾電池2個の直列。C－Dの間には1個しかない。</td></tr>
+<tr><td class="c ng">×</td><td>ウ　【4】より暗く光る</td><td>乾電池1個より暗くなるつなぎ方は、この箱の中にはない。</td></tr>
+<tr><td class="c ng">×</td><td>エ　【4】と【5】の中間</td><td>乾電池は1個分か2個分のどちらか。その間の明るさにはならない。</td></tr>
+<tr><td class="c ng">×</td><td>オ　光らない</td><td>C－Dの間には乾電池がある。</td></tr>
+<tr><td class="c ng">×</td><td>カ　結果だけではわからない</td><td>【4】と【5】から、乾電池の場所は1通りに決まる。</td></tr></table>
+<h3>いっしょにおさえる知識：乾電池のつなぎ方と豆電球の明るさ</h3>
+<table><tr><th style="width:26%">乾電池</th><th style="width:40%">豆電球1個の明るさ</th><th style="width:34%">乾電池のもち</th></tr>
+<tr><td>1個</td><td>もとの明るさ</td><td>―</td></tr>
+<tr><td>2個を<b>直列</b></td><td><b>明るい</b>（電流が2倍）</td><td>1個のときより短い</td></tr>
+<tr><td>2個を<b>並列</b></td><td>1個のときと<b>同じ</b></td><td>1個のときより長い</td></tr></table>
+<div class="memo"><b class="t">ここに注意</b>　2個の乾電池がどちらもA－Cの間にあるとすると、Dには何もつながらない。それでは【5】（A－Dで光る）が起こらないね。「明るく光る ＝ 2個の直列を通る道がある」と読もう。</div>
+</section>
+
+<section class="card sg">
+<h2><span class="qid">確認9 (2)</span> 導線を1本つけ加えるつなぎ方は何通りか <span class="type">計算</span></h2>
+<div class="ans">答え：3通り</div>
+<h3>図でたしかめよう</h3>
+<div class="kz w70"><img src="https://komaguchi-wq.github.io/science-daily-check-v2-images-04/kaisetsu/daily-check/H63-01/kz_z3_k9_2.jpg" alt="箱の4つの端子のうち、AとB、BとC、BとDを結ぶ赤い線が数えるつなぎ方。AとDを結ぶ青い点線はショート回路。AとC、CとDは乾電池と同じ所"><p class="cap">赤い実線＝数えるつなぎ方。青い点線＝ショート回路になるつなぎ方。</p></div>
+<ol class="kn"><li><b>A－B</b>：Bには何もつながっていないので、ショートにならない。</li>
+<li><b>B－C</b>：同じ理由で、数える。</li>
+<li><b>B－D</b>：同じ理由で、数える。</li></ol>
+<h3 class="sel">式と考え方の順</h3>
+<ol class="st"><li>4つの端子から2つを選ぶ選び方を全部書く。<span class="eq">4 × 3 ÷ 2 ＝ 6通り</span></li>
+<li>乾電池と同じ所の <b>A－C</b>・<b>C－D</b> を除く。</li>
+<li><b>A－D</b> は、直列の乾電池2個の両はしを導線だけで結ぶ。ショート回路なので除く。</li>
+<li>残りを数える。<span class="eq">6 − 2 − 1 ＝ 3通り</span></li></ol>
+<p class="def"><b>ショート回路</b>＝乾電池の＋極と−極を、豆電球などを通さずに導線だけで結んだ回路。とても大きな電流が流れる。</p>
+<h3>いっしょにおさえる知識：ショート回路</h3>
+<ul class="pt"><li>導線や乾電池が<b>熱く</b>なって危険。乾電池もすぐに使えなくなる。</li>
+<li>豆電球と<b>並列に導線</b>をつなぐと、電流は通りやすい導線のほうだけを流れる。その豆電球は消えるよ。</li></ul>
+<div class="memo"><b class="t">ここに注意</b>　A－Dは「乾電池と同じ所」ではないけれど、ショート回路なので除く。答えを4通りにしないこと。6通りを全部書き出してから、1つずつ消していこう。</div>
+</section>
+
+<section class="card sg">
+<h2><span class="qid">確認9 (3)</span> 導線でつながれている端子 <span class="type">記号選択</span></h2>
+<div class="ans">答え：BとD</div>
+<h3>図でたしかめよう</h3>
+<div class="kz"><img src="https://komaguchi-wq.github.io/science-daily-check-v2-images-04/kaisetsu/daily-check/H63-01/kz_z3_k9_3.jpg" alt="導線をAとB、BとC、BとDにつけ加えた3つの場合の図。豆電球をAとBにつなぐと、AとBの導線では光らず、BとCでは乾電池1個分、BとDでは乾電池2個分の明るさで光る"><p class="cap">赤い太い線が、つけ加えた導線。豆電球は、どれも端子AとBにつないである。</p></div>
+<h3 class="sel">3通りを1つずつ見ると</h3>
+<table><tr><th style="width:8%"></th><th style="width:20%">導線の場所</th><th style="width:44%">AからBまでの道</th><th style="width:28%">豆電球</th></tr>
+<tr><td class="c ng">×</td><td>A－B</td><td>豆電球の両はしを導線で結んだだけ。乾電池を通らない。</td><td>光らない</td></tr>
+<tr><td class="c ng">×</td><td>B－C</td><td>A → 乾電池 → C → 導線 → B。乾電池は1個。</td><td>【4】と同じ明るさ</td></tr>
+<tr class="hit"><td class="c ok">○</td><td><b>B－D</b></td><td>A → 乾電池 → C → 乾電池 → D → 導線 → B。乾電池は<b>2個の直列</b>。</td><td><b>【5】と同じ明るさ</b></td></tr></table>
+<h3>いっしょにおさえる知識：中の見えない箱の解き方</h3>
+<ul class="pt"><li>導線の通りにくさは0と考える。<b>導線で結んだ2つの端子は、同じ1つの点</b>と思ってよい。BとDを結べば、「A－Bにつなぐ」は「A－Dにつなぐ」と同じになるよ。</li>
+<li>はじめに「光らない組」を見て、何もつながっていない端子をさがす。</li>
+<li>次に「明るさのちがい」を見て、間にある乾電池の数（1個か、2個の直列か）を決める。</li>
+<li>分かったことは、箱の図にすぐかき入れる。頭の中だけで考えない。</li></ul>
+<div class="memo know"><b class="t">覚え方</b>　「【5】と同じ明るさ」と言われたら、「乾電池を2個通る道」をさがす合図。Aから乾電池を2個通るとDに着く。だから、DとBを導線で結べばいいね。</div>
+</section>
+
+<section class="card sg">
+<h2><span class="qid">確認10 (1)</span> 図2と同じ明るさになる組み合わせ <span class="type">記号選択</span></h2>
+<div class="ans">答え：イ・エ・オ</div>
+<h3>図でたしかめよう</h3>
+<div class="kz"><img src="https://komaguchi-wq.github.io/science-daily-check-v2-images-04/kaisetsu/daily-check/H63-01/kz_z3_k10_1.jpg" alt="あ〜くの8枚の板を回路の記号でかき直した図。あは豆電球1個、いは並列2個、うとえは直列2個。おは乾電池1個、かは直列2個、きは並列2個、くは直列2個"><p class="cap">問題の図1を、回路の記号でかき直したもの（ならびは同じ）。</p></div>
+<h3>わかっていること</h3>
+<ul class="pt"><li>図2は、豆電球2個の直列（通りにくさ2）と、乾電池2個の直列（2個分）。</li>
+<li>電流は <span class="eq">2 ÷ 2 ＝ 1</span> 豆電球1個に、1の電流が流れている。これと同じになる組み合わせをさがす。</li></ul>
+<h3 class="sel">選択肢を1つずつ見ると</h3>
+<table><tr><th style="width:8%"></th><th style="width:20%">組み合わせ</th><th style="width:40%">乾電池 ÷ 通りにくさ ＝ 全体の電流</th><th style="width:32%">豆電球1個の電流</th></tr>
+<tr><td class="c ng">×</td><td>ア　「い」と「く」</td><td>2 ÷ 2分の1 ＝ 4</td><td>半分ずつで2。図2より明るい</td></tr>
+<tr class="hit"><td class="c ok">○</td><td><b>イ　「い」と「き」</b></td><td>1 ÷ 2分の1 ＝ 2</td><td>半分ずつで<b>1</b>。同じ</td></tr>
+<tr><td class="c ng">×</td><td>ウ　「う」と「き」</td><td>1 ÷ 2 ＝ 2分の1</td><td>2分の1。図2より暗い</td></tr>
+<tr class="hit"><td class="c ok">○</td><td><b>エ　「う」と「く」</b></td><td>2 ÷ 2 ＝ 1</td><td><b>1</b>。同じ</td></tr>
+<tr class="hit"><td class="c ok">○</td><td><b>オ　「え」と「か」</b></td><td>2 ÷ 2 ＝ 1</td><td><b>1</b>。同じ</td></tr></table>
+<h3>いっしょにおさえる知識：同じ明るさになる組み合わせ</h3>
+<ul class="pt"><li><b>直列の豆電球2個</b>には、<b>直列の乾電池2個</b>が要る（エ・オ）。</li>
+<li><b>並列の豆電球</b>は、乾電池1個分で足りる。乾電池の並列は、何個つないでも1個分のはたらきだよ（イ）。そのかわり長もちする。</li></ul>
+<div class="memo"><b class="t">ここに注意</b>　実物の絵は、見た目のならび方で決めない。導線を指でたどって、<b>分かれ道があれば並列、なければ直列</b>。「え」と「く」は、上下に2個ならんで見えるけれど、1本道なので直列だよ。</div>
+</section>
+
+<section class="card sg">
+<h2><span class="qid">確認10 (2)</span> 板を入れかえたときの豆電球 <span class="type">記号選択</span></h2>
+<div class="ans">答え：① エ　② エ</div>
+<h3>図でたしかめよう</h3>
+<div class="kz"><img src="https://komaguchi-wq.github.io/science-daily-check-v2-images-04/kaisetsu/daily-check/H63-01/kz_z3_k10_2a.jpg" alt="左は図2で、乾電池CとDが下の段にならび、電流は時計回り。右はAとCを入れかえた図で、Cは上の段、Dは下の段にあり、電流をおす向きが逆になってぶつかる"><p class="cap">①　板の向きは変えないので、乾電池はいつも左が＋極。</p></div>
+<h3 class="sel">① AとCを入れかえると</h3>
+<table><tr><th style="width:8%"></th><th style="width:28%">選択肢</th><th style="width:64%">なぜか</th></tr>
+<tr><td class="c ng">×</td><td>ア　明るくなる</td><td>乾電池のはたらきが大きくなるわけではない。</td></tr>
+<tr><td class="c ng">×</td><td>イ　暗くなる</td><td>少しだけ流れる、ということもない。</td></tr>
+<tr><td class="c ng">×</td><td>ウ　変わらない</td><td>乾電池Cの回る向きが変わっている。</td></tr>
+<tr class="hit"><td class="c ok">○</td><td><b>エ　消えてしまう</b></td><td>上の段のCは反時計回りに、下の段のDは時計回りに電流を流そうとする。同じ強さで<b>逆向き</b>なので打ち消し合い、電流は流れない。</td></tr></table>
+<div class="kz"><img src="https://komaguchi-wq.github.io/science-daily-check-v2-images-04/kaisetsu/daily-check/H63-01/kz_z3_k10_2b.jpg" alt="左は図2で電流は時計回り。右はAとC、BとDを入れかえた図で、乾電池2個が上の段、豆電球2個が下の段にならび、電流は反時計回り"><p class="cap">②　乾電池が2個とも上の段にうつる。</p></div>
+<h3 class="sel">② そのあとBとDも入れかえると</h3>
+<table><tr><th style="width:8%"></th><th style="width:38%">選択肢</th><th style="width:54%">なぜか</th></tr>
+<tr><td class="c ng">×</td><td>ア　片方は消え、もう片方は図2より明るい</td><td>1本道の回路。2個の豆電球には同じ電流が流れる。</td></tr>
+<tr><td class="c ng">×</td><td>イ　どちらも消えた状態</td><td>乾電池が2個とも同じ段にもどったので、同じ向きにおす。</td></tr>
+<tr><td class="c ng">×</td><td>ウ　同じ明るさで、電流の向きも変わらない</td><td>明るさは合っている。でも、向きは逆になる。</td></tr>
+<tr class="hit"><td class="c ok">○</td><td><b>エ　同じ明るさで、電流の向きが変わる</b></td><td>乾電池2個の直列と豆電球2個の直列で、図2と同じ。乾電池が上の段に来たので、電流は<b>反時計回り</b>になる。</td></tr></table>
+<h3>いっしょにおさえる知識：電流の向きを逆にすると</h3>
+<table><tr><th style="width:36%">つないだもの</th><th style="width:64%">電流の向きを逆にすると</th></tr>
+<tr><td>豆電球</td><td>明るさは<b>変わらない</b></td></tr>
+<tr><td>モーター</td><td>回る向きが逆になる</td></tr>
+<tr><td>電磁石</td><td>N極とS極が入れかわる</td></tr>
+<tr><td>発光ダイオード（LED）</td><td>光らなくなる</td></tr>
+<tr><td>検流計</td><td>針が逆にふれる</td></tr></table>
+<div class="memo"><b class="t">ここに注意</b>　乾電池は、どちらも「左が＋極」のまま。それでも、上の段と下の段では、輪を回る向きが逆になるよ。乾電池を上下の段に1個ずつ分けると、①のように打ち消し合う。</div>
+</section>
+
+<section class="card sg">
+<h2><span class="qid">確認10 (3)</span> 豆電球が最も明るくつく4枚 <span class="type">記号選択</span></h2>
+<div class="ans">答え：あ・い・か・く</div>
+<h3>図でたしかめよう</h3>
+<div class="kz"><img src="https://komaguchi-wq.github.io/science-daily-check-v2-images-04/kaisetsu/daily-check/H63-01/kz_z3_k10_3.jpg" alt="左は、上の段にあといの板、下の段にくとかの板を置いた回路。右は、豆電球の板の通りにくさと、乾電池の板のはたらきをならべ、あ・い・か・くに色をつけた図"><p class="cap">左＝問題の図2と同じ置き方で、4枚をならべた例。右＝8枚の板の数をくらべたもの。</p></div>
+<h3 class="sel">考え方の順</h3>
+<ol class="st"><li>明るくするには、電流を大きくする。<b>乾電池のはたらきは大きく</b>、<b>豆電球の通りにくさは小さく</b>したい。</li>
+<li>乾電池の板：お＝1個分、か＝2個分、き＝1個分（並列）、く＝2個分。大きい2枚は<b>か・く</b>。合わせて4個分。</li>
+<li>豆電球の板：あ＝1、い＝2分の1、う＝2、え＝2。小さい2枚は<b>あ・い</b>。合わせて1と2分の1。</li></ol>
+<h3>いっしょにおさえる知識：明るくする・長もちさせる</h3>
+<ul class="pt"><li>豆電球を<b>明るく</b>する：乾電池を直列にふやす。豆電球は直列にしない（並列か1個）。</li>
+<li>乾電池を<b>長もち</b>させる：乾電池を並列にする。または、流れる電流を小さくする。</li>
+<li>明るい回路ほど、乾電池は早く使えなくなる。明るさと長もちは、同時にはかなわないよ。</li></ul>
+<div class="memo"><b class="t">ここに注意</b>　同じ板は1回しか使えない。「か」を2枚、「い」を2枚は選べないよ。それから、ならべるときは乾電池の板2枚を<b>同じ段</b>に置くこと。上下に分けると、(2)①と同じで電流が流れなくなる。</div>
+</section>
+
+<section class="card sg">
+<h2><span class="qid">確認10 (4)</span> (3)の回路に流れる電流（図2を1とする） <span class="type">計算</span></h2>
+<div class="ans">答え：3分の8（8/3）</div>
+<h3>図でたしかめよう</h3>
+<div class="kz"><img src="https://komaguchi-wq.github.io/science-daily-check-v2-images-04/kaisetsu/daily-check/H63-01/kz_z3_k10_4.jpg" alt="左は図2の回路図で、乾電池2個と豆電球2個の直列、電流は1。右は(3)の回路図で、乾電池4個の直列に、豆電球1個と並列2個がつながり、電流は3分の8、並列の豆電球は3分の4ずつ"><p class="cap">回路図に直したもの。赤い数は電流、青い四角の数は通りにくさ。</p></div>
+<h3>わかっていること</h3>
+<ul class="pt"><li>図2：乾電池2個分、通りにくさ2。このときの電流を1とする。</li>
+<li>(3)：乾電池は か＋く で<b>4個分</b>。豆電球は あ＋い。</li></ul>
+<h3 class="sel">式と考え方の順</h3>
+<ol class="st"><li>図2の電流をたしかめる。<span class="eq">2 ÷ 2 ＝ 1</span> 「乾電池の数 ÷ 通りにくさ」が、そのまま電流の数になるね。</li>
+<li>(3)の通りにくさを出す。<span class="eq">1 ＋ 2分の1 ＝ 1と2分の1 ＝ 2分の3</span></li>
+<li>(3)の電流を出す。<span class="eq">4 ÷ 2分の3 ＝ 4 × 3分の2 ＝ 3分の8</span></li></ol>
+<p class="def"><b>確かめ</b>＝「あ」の豆電球には3分の8。「い」の2個には半分ずつで3分の4。3分の4 ＋ 3分の4 ＝ 3分の8。合うね。</p>
+<h3>いっしょにおさえる知識：電流を決める2つのもの</h3>
+<ul class="pt"><li>直列の乾電池の数が2倍 → 電流は<b>2倍</b>（比例）。</li>
+<li>通りにくさが2倍 → 電流は<b>2分の1</b>（反比例）。</li>
+<li>「回路に流れる電流」は、乾電池を流れる電流のこと。枝分かれする前の、全部合わせた電流を答える。</li></ul>
+<div class="memo"><b class="t">ここに注意</b>　「い」の豆電球1個分の3分の4を答えにしないこと。それから、4 ÷ 1と2分の1 は、帯分数を仮分数（2分の3）に直してから、ひっくり返してかけよう。</div>
+</section>
+</div>
+<div class="daimon" id="確認11"><h1 class="dtitle">H63-01 確認11（スイッチ9個と豆電球6個の回路）</h1>
+<section class="card sg">
+<h2><span class="qid">確認11 (1)</span> 電流を流すはたらきの名前 <span class="type">語句</span></h2>
+<div class="ans">答え：電圧</div>
+<h3>図でたしかめよう</h3>
+<div class="kz"><img src="https://komaguchi-wq.github.io/science-daily-check-v2-images-04/kaisetsu/daily-check/H63-01/kz_z4_denatsu.jpg" alt="乾電池1個・直列2個・並列2個のときの電圧と電流"><p class="cap">電圧が2倍になると、同じ豆電球に流れる電流も2倍になる。</p></div>
+<p class="def"><b>電圧</b>＝回路に電流を流そうとするはたらき。乾電池が電気をおし出す強さ、と考えるといいよ。</p>
+<h3>いっしょにおさえる知識：電圧・電流・抵抗</h3>
+<table><tr><th style="width:24%">言葉</th><th style="width:40%">意味</th><th style="width:36%">大きくなると</th></tr>
+<tr class="hit"><td><b>電圧</b></td><td>電流を流そうとするはたらき</td><td>電流が大きくなる</td></tr>
+<tr><td>電流</td><td>回路を流れる電気</td><td>豆電球が明るくなる</td></tr>
+<tr><td>抵抗（電気抵抗）</td><td>電流の流れにくさ</td><td>電流が小さくなる</td></tr></table>
+<ul class="pt"><li>3つの関係は <span class="eq">電流 ＝ 電圧 ÷ 抵抗</span>。この大問の計算は、全部この式でできるよ。</li>
+<li>乾電池を<b>直列</b>に2個つなぐと電圧は2倍。<b>並列</b>に2個つないでも、電圧は1個のときと同じ。</li>
+<li>電流は、乾電池の<b>＋極</b>から出て、−極にもどる。</li></ul>
+<div class="memo"><b class="t">ここに注意</b>　「流れている電気」が電流、「流そうとするはたらき」が電圧。漢字で答える問だから、「圧」の字も正しく書こう。</div>
+</section>
+
+<section class="card sg">
+<h2><span class="qid">確認11 (2)</span> 回路6の電池に流れる電流 <span class="type">計算</span></h2>
+<div class="ans">答え：1</div>
+<h3>図でたしかめよう</h3>
+<div class="kz"><img src="https://komaguchi-wq.github.io/science-daily-check-v2-images-04/kaisetsu/daily-check/H63-01/kz_z4_kairo16.jpg" alt="回路1と回路6で電流が通る道と、書き直した回路図"></div>
+<h3>わかっていること</h3>
+<ul class="pt"><li>表1の○はスイッチが<b>閉じている</b>（電流が通れる）。×は開いている（通れない）。</li>
+<li>回路1は b・d・g が○。d と g は導線だけの道。光るのは <b>B だけ</b>で、これを抵抗1・電流1とする。</li></ul>
+<h3 class="sel">式と考え方の順</h3>
+<ol class="st"><li>回路6は b・c・d・h・i が○。道は、B と C の並列 → d の導線 → H と I の並列。</li>
+<li>同じ豆電球2個の並列は、道が2本になるので抵抗は半分。<span class="eq">1 ÷ 2 ＝ 1/2</span></li>
+<li>全体の抵抗は、直列につながった分を足す。<span class="eq">1/2 ＋ 1/2 ＝ 1</span></li>
+<li>電池の電流を出す。<span class="eq">1 ÷ 1 ＝ 1</span></li></ol>
+<h3>いっしょにおさえる知識：スイッチの表から回路を読む</h3>
+<ul class="pt"><li>a・d・g の道には豆電球がない。ここが閉じると、そのまとまりの抵抗は<b>0</b>と考える。</li>
+<li>もし a と b が両方閉じると、電流は豆電球のない a の道だけを通り、B は光らない。</li>
+<li>3つのまとまりは直列。スイッチが全部開いているまとまりが1つでもあると、回路全体に電流が流れない。</li></ul>
+<div class="memo"><b class="t">ここに注意</b>　回路6は豆電球が4個も光るのに、電池の電流は回路1と同じ1。電池の電流は、光る豆電球の数ではなく<b>全体の抵抗</b>で決まるよ。</div>
+</section>
+
+<section class="card sg">
+<h2><span class="qid">確認11 (3)</span> 回路3と回路5の全体の抵抗 <span class="type">計算</span></h2>
+<div class="ans">答え：回路3…3　回路5…1と2分の1（1.5）</div>
+<h3>図でたしかめよう</h3>
+<div class="kz"><img src="https://komaguchi-wq.github.io/science-daily-check-v2-images-04/kaisetsu/daily-check/H63-01/kz_z4_kairo35.jpg" alt="回路3と回路5で電流が通る道と、まとまりごとの抵抗"><p class="cap">青い点線のまとまりごとに抵抗を出して、足す。</p></div>
+<h3 class="sel">式と考え方の順</h3>
+<ol class="st"><li>回路3は c・f・i が○。C → F → I の<b>3個の直列</b>。<span class="eq">1 ＋ 1 ＋ 1 ＝ 3</span></li>
+<li>回路5は b・e・f・g が○。B → E と F の並列 → g の導線。</li>
+<li>E と F の並列の抵抗を出す。<span class="eq">1 ÷ 2 ＝ 1/2</span></li>
+<li>B と足す。g の導線は0。<span class="eq">1 ＋ 1/2 ＝ 1と1/2</span></li></ol>
+<h3>いっしょにおさえる知識：豆電球のつなぎ方と抵抗・電流</h3>
+<table><tr><th style="width:28%">同じ豆電球のつなぎ方</th><th style="width:24%">全体の抵抗</th><th style="width:24%">電池の電流</th><th style="width:24%">豆電球1個の電流</th></tr>
+<tr><td>1個</td><td>1</td><td>1</td><td>1</td></tr>
+<tr><td>2個の直列</td><td>2</td><td>1/2</td><td>1/2</td></tr>
+<tr><td>3個の直列</td><td>3</td><td>1/3</td><td>1/3</td></tr>
+<tr><td>2個の並列</td><td>1/2</td><td>2</td><td>1</td></tr>
+<tr><td>3個の並列</td><td>1/3</td><td>3</td><td>1</td></tr></table>
+<ul class="pt"><li>直列は抵抗を<b>足す</b>。同じ豆電球の並列は <span class="eq">1 ÷ 個数</span>。</li>
+<li>直列と並列がまざった回路は、並列の所を先に1つにまとめてから足す。</li></ul>
+<div class="memo"><b class="t">ここに注意</b>　並列2個の抵抗は2ではなく <b>1/2</b>。道がふえると、電流は流れやすくなるよ。</div>
+</section>
+
+<section class="card sg">
+<h2><span class="qid">確認11 (4)</span> 1Bと同じ明るさの豆電球 <span class="type">記号選択</span></h2>
+<div class="ans">答え：4H・4I</div>
+<h3>図でたしかめよう</h3>
+<div class="kz"><img src="https://komaguchi-wq.github.io/science-daily-check-v2-images-04/kaisetsu/daily-check/H63-01/kz_z4_ichiran1.jpg" alt="回路1から7を書き直した回路図と、豆電球ごとの電流"></div>
+<h3 class="sel">考え方の順</h3>
+<ol class="st"><li>同じ明るさ＝同じ電流。1B の電流は<b>1</b>。ほかに電流が1の豆電球があるのは、回路4だけ。</li>
+<li>回路4は a・d・h・i が○。a と d は導線なので、H と I の並列だけになる。</li>
+<li>電池の電流は <span class="eq">1 ÷ 1/2 ＝ 2</span>。H と I に半分ずつで <span class="eq">2 ÷ 2 ＝ 1</span></li></ol>
+<h3>いっしょにおさえる知識：7つの回路のまとめ</h3>
+<table><tr><th style="width:8%">回路</th><th style="width:28%">電流が通る道</th><th style="width:14%">全体の抵抗</th><th style="width:14%">電池の電流</th><th style="width:36%">豆電球1個の電流</th></tr>
+<tr class="hit"><td>1</td><td>B</td><td>1</td><td>1</td><td><b>B＝1</b></td></tr>
+<tr><td>2</td><td>E → H</td><td>2</td><td>1/2</td><td>E・H＝1/2</td></tr>
+<tr><td>3</td><td>C → F → I</td><td>3</td><td>1/3</td><td>C・F・I＝1/3</td></tr>
+<tr class="hit"><td>4</td><td>（HとI）</td><td>1/2</td><td>2</td><td><b>H・I＝1</b></td></tr>
+<tr><td>5</td><td>B →（EとF）</td><td>1と1/2</td><td>2/3</td><td>B＝2/3、E・F＝1/3</td></tr>
+<tr><td>6</td><td>（BとC）→（HとI）</td><td>1</td><td>1</td><td>B・C・H・I＝1/2</td></tr>
+<tr><td>7</td><td>（BとC）→ E →（HとI）</td><td>2</td><td>1/2</td><td>E＝1/2、B・C・H・I＝1/4</td></tr></table>
+<ul class="pt"><li>表の（ ）は並列。(4)〜(9)は、この表を1回作れば全部答えられるよ。</li></ul>
+<div class="memo"><b class="t">ここに注意</b>　回路6は電池の電流が1でも、豆電球1個には1/2。「電池」と「豆電球1個」を分けて考えよう。</div>
+</section>
+
+<section class="card sg">
+<h2><span class="qid">確認11 (5)</span> 2Eと同じ明るさの豆電球の数 <span class="type">計算</span></h2>
+<div class="ans">答え：6個</div>
+<h3>図でたしかめよう</h3>
+<div class="kz"><img src="https://komaguchi-wq.github.io/science-daily-check-v2-images-04/kaisetsu/daily-check/H63-01/kz_z4_ichiran2.jpg" alt="回路1から7のうち、電流が2分の1の豆電球に印をつけた図"><p class="cap">赤い豆電球が、電流1/2のもの。2E をふくめて7個ある。</p></div>
+<h3 class="sel">考え方の順</h3>
+<ol class="st"><li>回路2は E と H の直列。抵抗は2だから、2E の電流は <span class="eq">1 ÷ 2 ＝ 1/2</span></li>
+<li>電流が1/2の豆電球を、回路ごとに拾う。回路2…<b>2H</b>。回路6…<b>6B・6C・6H・6I</b>。回路7…<b>7E</b>。</li>
+<li>数える。2E は入れない。<span class="eq">1 ＋ 4 ＋ 1 ＝ 6個</span></li></ol>
+<h3>いっしょにおさえる知識：電流が1/2になる3つの形</h3>
+<table><tr><th style="width:30%">形</th><th style="width:18%">回路</th><th style="width:52%">1/2になるわけ</th></tr>
+<tr><td>2個の直列</td><td>回路2</td><td>全体の抵抗が2。電池の電流1/2が、そのまま2個に流れる</td></tr>
+<tr><td>並列2個を2組、直列</td><td>回路6</td><td>電池の電流は1。分かれ道で半分ずつになる</td></tr>
+<tr><td>並列の間にはさまれた1個</td><td>回路7のE</td><td>全体の抵抗が2。電池の電流1/2が、全部 E を通る</td></tr></table>
+<ul class="pt"><li>直列の所は、どこも<b>同じ</b>大きさの電流が流れる。</li>
+<li>並列の分かれ道では、同じ豆電球なら<b>等分</b>される。合流すると、もとの大きさにもどる。</li></ul>
+<div class="memo"><b class="t">ここに注意</b>　同じ回路2の <b>2H</b> と、形のちがう回路7の <b>7E</b> が数えもれしやすい。問いは「2Eをふくめずに」だから、7個ではなく6個だよ。</div>
+</section>
+
+<section class="card sg">
+<h2><span class="qid">確認11 (6)</span> 3Cと同じ明るさの豆電球 <span class="type">記号選択</span></h2>
+<div class="ans">答え：3F・3I・5E・5F</div>
+<h3>図でたしかめよう</h3>
+<div class="kz"><img src="https://komaguchi-wq.github.io/science-daily-check-v2-images-04/kaisetsu/daily-check/H63-01/kz_z4_kairo35i.jpg" alt="回路3と回路5の電流の道と、豆電球ごとの電流"><p class="cap">回路3は3個とも1/3。回路5は、並列の E と F が1/3。</p></div>
+<h3 class="sel">考え方の順</h3>
+<ol class="st"><li>回路3は3個の直列で、抵抗は3。3C の電流は <span class="eq">1 ÷ 3 ＝ 1/3</span></li>
+<li>直列はどこも同じ電流。だから <b>3F・3I</b> も1/3。</li>
+<li>回路5の電池の電流を出す。抵抗は1と1/2だから <span class="eq">1 ÷ 1と1/2 ＝ 2/3</span></li>
+<li>E と F に半分ずつ分かれる。<span class="eq">2/3 ÷ 2 ＝ 1/3</span>　だから <b>5E・5F</b> も1/3。</li></ol>
+<h3>いっしょにおさえる知識：「直列の豆電球＋並列の豆電球」の形</h3>
+<table><tr><th style="width:34%">回路の形</th><th style="width:20%">全体の抵抗</th><th style="width:24%">直列の豆電球の電流</th><th style="width:22%">並列の1個の電流</th></tr>
+<tr class="hit"><td>1個 ＋ 並列2個（回路5）</td><td>1と1/2</td><td>2/3</td><td><b>1/3</b></td></tr>
+<tr><td>1個 ＋ 並列3個</td><td>1と1/3</td><td>3/4</td><td>1/4</td></tr>
+<tr><td>直列2個 ＋ 並列2個</td><td>2と1/2</td><td>2/5</td><td>1/5</td></tr></table>
+<ul class="pt"><li>直列の豆電球には、電池の電流がそのまま流れる。並列の豆電球には、それを等分した電流が流れる。</li>
+<li>同じ回路の中では、<b>分かれ道の豆電球のほうが暗い</b>。</li></ul>
+<div class="memo"><b class="t">ここに注意</b>　5B は2/3で、3C の2倍の電流が流れる。同じ回路5の中でも、5B は答えに入れないよ。</div>
+</section>
+
+<section class="card sg">
+<h2><span class="qid">確認11 (7)</span> 最も明るくつく豆電球 <span class="type">記号選択</span></h2>
+<div class="ans">答え：1B・4H・4I</div>
+<h3>図でたしかめよう</h3>
+<div class="kz"><img src="https://komaguchi-wq.github.io/science-daily-check-v2-images-04/kaisetsu/daily-check/H63-01/kz_z4_akarusa.jpg" alt="光っている20個の豆電球を、流れる電流の大きさごとに分けたグラフ"><p class="cap">7つの回路で光る豆電球20個を、電流の大きい順にならべた。</p></div>
+<h3 class="sel">考え方の順</h3>
+<ol class="st"><li>明るさは、その豆電球に流れる電流でくらべる。</li>
+<li>電流は大きい順に 1、2/3、1/2、1/3、1/4 の5通り。</li>
+<li>いちばん大きい<b>1</b>が流れるのは、1B と、(4)で求めた 4H・4I。</li></ol>
+<h3>いっしょにおさえる知識：豆電球の明るさを決めるもの</h3>
+<ul class="pt"><li>豆電球が電池に<b>直接</b>つながっている（1個だけ、または並列だけ）とき、電流は1でいちばん明るい。</li>
+<li>とちゅうに別の豆電球が<b>直列</b>に入ると、全体の抵抗がふえて暗くなる。</li>
+<li>乾電池を直列にふやすと明るくなる。並列にふやしても明るさは変わらない。</li></ul>
+<div class="memo"><b class="t">ここに注意</b>　電池の電流がいちばん大きいのは回路4（2）。でも豆電球1個には1ずつで、1B と同じ明るさ。「すべて選び」だから、1B を書き忘れないようにしよう。</div>
+</section>
+
+<section class="card sg">
+<h2><span class="qid">確認11 (8)</span> 最も暗くつく豆電球 <span class="type">記号選択</span></h2>
+<div class="ans">答え：7B・7C・7H・7I</div>
+<h3>図でたしかめよう</h3>
+<div class="kz"><img src="https://komaguchi-wq.github.io/science-daily-check-v2-images-04/kaisetsu/daily-check/H63-01/kz_z4_kairo7.jpg" alt="回路7の電流の道と、豆電球ごとの電流"></div>
+<ol class="kn"><li>電池から来た1/2の電流が、B と C に<b>1/4ずつ</b>分かれる。</li>
+<li>合流して1/2にもどり、全部が E を通る。</li>
+<li>もう一度、H と I に<b>1/4ずつ</b>分かれる。</li></ol>
+<h3 class="sel">式と考え方の順</h3>
+<ol class="st"><li>回路7は b・c・e・h・i が○。全体の抵抗は <span class="eq">1/2 ＋ 1 ＋ 1/2 ＝ 2</span></li>
+<li>電池の電流を出す。<span class="eq">1 ÷ 2 ＝ 1/2</span></li>
+<li>並列の所で半分になる。<span class="eq">1/2 ÷ 2 ＝ 1/4</span></li>
+<li>ほかの回路でいちばん小さいのは1/3（回路3と、回路5の E・F）。1/4のほうが小さいから、7B・7C・7H・7I が最も暗い。</li></ol>
+<h3>いっしょにおさえる知識：暗くなる2つのわけ</h3>
+<ul class="pt"><li><b>直列</b>につながるものが多い → 全体の抵抗が大きい → 電池の電流が小さい。</li>
+<li>その小さい電流が、<b>並列</b>の所でさらに分けられる。</li>
+<li>回路7はこの2つが重なった回路。7E には、7B の2倍の電流が流れるよ。</li></ul>
+<div class="memo"><b class="t">ここに注意</b>　「ついていないものは除きます」とある。回路7の F のように、スイッチが開いていて電流が0の豆電球は答えない。光っている中でいちばん暗いものを選ぼう。</div>
+</section>
+
+<section class="card sg">
+<h2><span class="qid">確認11 (9)</span> 電池が最も長持ちする回路 <span class="type">記号選択</span></h2>
+<div class="ans">答え：3（回路3）</div>
+<h3>図でたしかめよう</h3>
+<div class="kz"><img src="https://komaguchi-wq.github.io/science-daily-check-v2-images-04/kaisetsu/daily-check/H63-01/kz_z4_denchi.jpg" alt="回路1から7の、電池から流れ出る電流のグラフ"></div>
+<h3 class="sel">考え方の順</h3>
+<ol class="st"><li>電池は、流れ出る電流が<b>小さい</b>ほど長持ちする。</li>
+<li>電池の電流は <span class="eq">1 ÷ 全体の抵抗</span>。全体の抵抗がいちばん大きい回路をさがす。</li>
+<li>回路3は豆電球3個の直列で、抵抗は3。電池の電流は <span class="eq">1 ÷ 3 ＝ 1/3</span>　これが7つの中でいちばん小さい。</li></ol>
+<h3>いっしょにおさえる知識：つなぎ方と電池の持ち</h3>
+<table><tr><th style="width:36%">つなぎ方</th><th style="width:36%">電池1個から流れ出る電流</th><th style="width:28%">電池の持ち</th></tr>
+<tr class="hit"><td>豆電球を<b>直列</b>にふやす</td><td>小さくなる</td><td><b>長持ちする</b></td></tr>
+<tr><td>豆電球を並列にふやす</td><td>大きくなる</td><td>早くなくなる</td></tr>
+<tr><td>乾電池を直列にふやす</td><td>大きくなる</td><td>早くなくなる</td></tr>
+<tr><td>乾電池を並列にふやす</td><td>小さくなる（2個なら半分ずつ）</td><td>長持ちする</td></tr></table>
+<ul class="pt"><li>いちばん早くなくなるのは、電池の電流が2の回路4。回路3の6倍の電流が流れているよ。</li>
+<li>回路1と回路6、回路2と回路7は、電池の電流が同じ。だから電池の持ちも同じ。</li></ul>
+<div class="memo"><b class="t">ここに注意</b>　光る豆電球がいちばん少ない回路1（1個）が長持ち、ではないよ。回路3は3個光るけれど、直列だから電流は1/3。豆電球の数ではなく、<b>電池の電流</b>でくらべよう。</div>
+</section>
+</div>
+<div class="daimon" id="確認12-14"><h1 class="dtitle">H63-01 確認12〜14（電流計と回路の電流・ダイオード・LED）</h1>
+<section class="card sg">
+<h2><span class="qid">確認12 (1)</span> 電流計のつなぎ方と目もりの読み方 <span class="type">記号選択・計算</span></h2>
+<div class="ans">答え：① ア　② 240mA</div>
+<h3>図でたしかめよう</h3>
+<div class="kz"><img src="https://komaguchi-wq.github.io/science-daily-check-v2-images-04/kaisetsu/daily-check/H63-01/kz_z5_k12_tsunagi.jpg" alt="ア〜エのつなぎ方を回路図に直した図。アだけが直列で、電流計の＋端子が乾電池の＋極側"><p class="cap">ア〜エの絵を、同じならびのまま回路図に直したもの（左＝電流計、上＝豆電球とスイッチ、下＝乾電池）。</p></div>
+<h3 class="sel">① 選択肢を1つずつ見ると</h3>
+<table><tr><th style="width:8%"></th><th style="width:28%">つなぎ方</th><th style="width:64%">なぜ○か・どこがちがうか</th></tr>
+<tr class="hit"><td class="c ok">○</td><td><b>ア</b>　直列・＋端子が＋極側</td><td>電流計・豆電球・スイッチ・乾電池が<b>1つの輪</b>になっている。電流計の＋端子は乾電池の＋極側、−端子は−極側。</td></tr>
+<tr><td class="c ng">×</td><td>イ　直列・乾電池が逆向き</td><td>つなぎ方はアと同じ。でも乾電池の向きが逆で、＋端子が−極側につながっている。針が逆（左）にふれてしまう。</td></tr>
+<tr><td class="c ng">×</td><td>ウ　豆電球と並列</td><td>豆電球の両はしを、電流計の2つの端子につないでいる。電流計は電流をとても通しやすい。乾電池から電流計へ大きな電流が流れて、こわれることがある。</td></tr>
+<tr><td class="c ng">×</td><td>エ　豆電球と並列・乾電池が逆向き</td><td>ウと同じ並列つなぎ。そのうえ乾電池の向きも逆。</td></tr></table>
+<h3 class="sel">② 目もりの読み方</h3>
+<div class="kzrow"><div class="kz w50"><img src="https://komaguchi-wq.github.io/science-daily-check-v2-images-04/kaisetsu/daily-check/H63-01/kz_z5_k12_meter.jpg" alt="電流計の目もり。500mAの端子のときは、いちばん下の0〜500の列を読む。針は200から4目もり先"></div>
+<div class="kt"><ol class="st"><li>使ったのは 500mA の−端子。針がいちばん右までふれたときが 500mA。いちばん下の列（0〜500）を読む。</li>
+<li>1目もりの大きさを出す。100 から 200 の間が10目もり。<span class="eq">100 ÷ 10 ＝ 10mA</span></li>
+<li>針は 200 から4目もり先。<span class="eq">200 ＋ 10 × 4 ＝ 240mA</span></li></ol></div></div>
+<h3>いっしょにおさえる知識：電流計の使い方</h3>
+<table><tr><th style="width:30%">つなぐ−端子</th><th style="width:38%">針がいちばん右のとき</th><th style="width:32%">この電流計の1目もり</th></tr>
+<tr><td>5A</td><td>5A</td><td>0.1A</td></tr>
+<tr class="hit"><td><b>500mA</b></td><td>500mA</td><td><b>10mA</b></td></tr>
+<tr><td>50mA</td><td>50mA</td><td>1mA</td></tr></table>
+<ul class="pt"><li>電流の大きさの見当がつかないときは、いちばん大きい <b>5A</b> の−端子からつなぐ。針のふれが小さければ、500mA → 50mA とかえていく。</li>
+<li>電流計は、はかりたい所に<b>直列</b>につなぐ。豆電球などを入れずに、乾電池だけに直接つないではいけない。</li>
+<li>電圧計は、はかりたい部分に<b>並列</b>につなぐ。電流計と逆だよ。</li>
+<li>1A ＝ 1000mA。240mA は 0.24A。</li></ul>
+<div class="memo"><b class="t">ここに注意</b>　上の列で「2.4」、まん中の列で「24」と読まないこと。つないだ端子の数字（500）で終わる列を読もう。</div>
+</section>
+
+<section class="card sg">
+<h2><span class="qid">確認12 (2)</span> 最も暗く光る豆電球をふくむ回路 <span class="type">記号選択</span></h2>
+<div class="ans">答え：図3</div>
+<h3>図でたしかめよう</h3>
+<div class="kz"><img src="https://komaguchi-wq.github.io/science-daily-check-v2-images-04/kaisetsu/daily-check/H63-01/kz_z5_k12_akarusa.jpg" alt="図1〜図6の回路と、豆電球1個に流れる電流。図3の豆電球が2分の1でいちばん小さい"><p class="cap">問題と同じ向き（乾電池の＋極は左）。太い線は電流の通り道。</p></div>
+<h3 class="sel">図を1つずつ見ると</h3>
+<table><tr><th style="width:10%">図</th><th style="width:27%">乾電池（電圧）</th><th style="width:27%">豆電球</th><th style="width:36%">豆電球1個に流れる電流</th></tr>
+<tr><td>図1</td><td>1個（電圧1）</td><td>1個</td><td>1</td></tr>
+<tr><td>図2</td><td>1個（電圧1）</td><td>1個。導線でショート</td><td>0（光らない）</td></tr>
+<tr class="hit"><td><b>図3</b></td><td>2個並列（電圧1）</td><td>2個直列（抵抗2）</td><td><b>1 ÷ 2 ＝ 1/2</b></td></tr>
+<tr><td>図4</td><td>2個直列（電圧2）</td><td>2個直列（抵抗2）</td><td>2 ÷ 2 ＝ 1</td></tr>
+<tr><td>図5</td><td>3個並列（電圧1）</td><td>2個並列</td><td>どちらも 1</td></tr>
+<tr><td>図6</td><td>2個直列（電圧2）</td><td>上1個と、下2個直列の並列</td><td>上は 2、下は 1 ずつ</td></tr></table>
+<h3>いっしょにおさえる知識：つなぎ方と電流</h3>
+<table><tr><th style="width:34%">つなぎ方</th><th style="width:66%">どうなるか</th></tr>
+<tr><td>乾電池2個の<b>直列</b></td><td>電圧が2倍。同じ豆電球に流れる電流も2倍</td></tr>
+<tr><td>乾電池の<b>並列</b></td><td>何個つないでも、電圧は1個のときと同じ</td></tr>
+<tr><td>豆電球2個の<b>直列</b></td><td>抵抗が2倍。流れる電流は半分</td></tr>
+<tr><td>豆電球の<b>並列</b></td><td>乾電池に直接つなぐと、どの豆電球にも、1個だけのときと同じ電流が流れる</td></tr></table>
+<ul class="pt"><li>豆電球の明るさは、流れる電流で決まる。電流が大きいほど明るい。</li>
+<li>式は <span class="eq">電流 ＝ 電圧 ÷ 抵抗</span>。豆電球の直列の個数を抵抗、乾電池の直列の個数を電圧と考えよう。</li></ul>
+<div class="memo"><b class="t">ここに注意</b>　図2の豆電球は光っていない。聞かれているのは「暗く<b>光る</b>豆電球」だから、光っている豆電球の中でくらべるよ。</div>
+</section>
+
+<section class="card sg">
+<h2><span class="qid">確認12 (3)</span> 最も長い時間光る豆電球をふくむ回路 <span class="type">記号選択</span></h2>
+<div class="ans">答え：図3</div>
+<h3>図でたしかめよう</h3>
+<div class="kz"><img src="https://komaguchi-wq.github.io/science-daily-check-v2-images-04/kaisetsu/daily-check/H63-01/kz_z5_k12_denchi.jpg" alt="左は図3で電流が2個の乾電池に4分の1ずつ分かれる図。右は乾電池1個から流れ出る電流の棒グラフで、図3がいちばん小さい"></div>
+<p class="def"><b>長もちのきまり</b>＝乾電池1個から流れ出る電流が小さいほど、乾電池は長もちする。豆電球も長い時間光る。</p>
+<h3 class="sel">図を1つずつ見ると</h3>
+<table><tr><th style="width:10%">図</th><th style="width:26%">回路全体の電流</th><th style="width:32%">乾電池のつなぎ方</th><th style="width:32%">乾電池1個の電流</th></tr>
+<tr><td>図1</td><td>1</td><td>1個</td><td>1</td></tr>
+<tr class="hit"><td><b>図3</b></td><td>1/2</td><td>2個並列 → 2つに分かれる</td><td><b>1/2 ÷ 2 ＝ 1/4</b></td></tr>
+<tr><td>図4</td><td>1</td><td>2個直列 → そのまま通る</td><td>1</td></tr>
+<tr><td>図5</td><td>2</td><td>3個並列 → 3つに分かれる</td><td>2 ÷ 3 ＝ 2/3</td></tr>
+<tr><td>図6</td><td>3</td><td>2個直列 → そのまま通る</td><td>3</td></tr></table>
+<p>図2は豆電球が光らないので、くらべる中に入れないよ。</p>
+<h3>いっしょにおさえる知識：乾電池の長もち</h3>
+<ul class="pt"><li><b>並列</b>の乾電池は、回路全体の電流を等分して受け持つ。2個なら半分ずつ、3個なら 1/3 ずつ。</li>
+<li><b>直列</b>の乾電池は、回路全体の電流がそのまま1個1個を通る。明るくなるけれど、早く使えなくなる。</li>
+<li>乾電池を並列にふやしても、豆電球の明るさは変わらない。変わるのは光る時間だよ。</li></ul>
+<div class="memo know"><b class="t">つながる知識</b>　(2)と(3)の答えは同じ図3。豆電球が暗い（電流が小さい）うえに、その小さい電流を2個の乾電池で分けているからだよ。</div>
+</section>
+
+<section class="card sg">
+<h2><span class="qid">確認12 (4)</span> 光らない豆電球がある回路 <span class="type">記号選択</span></h2>
+<div class="ans">答え：図2</div>
+<h3>図でたしかめよう</h3>
+<div class="kzrow"><div class="kz w50"><img src="https://komaguchi-wq.github.io/science-daily-check-v2-images-04/kaisetsu/daily-check/H63-01/kz_z5_k12_short.jpg" alt="図2の回路。電流は豆電球を通らず、下の導線だけの道を通る"></div>
+<div class="kt"><ol class="kn"><li>分かれ目から、<b>導線だけの道</b>がのびている。電流は全部こちらを通る。</li>
+<li>豆電球のある道には電流が流れない。だから豆電球は<b>光らない</b>。</li></ol>
+<p>豆電球には抵抗（流れにくさ）がある。導線にはほとんどない。となり合った2本の道では、電流は流れやすい導線のほうを通るよ。</p></div></div>
+<p class="def"><b>ショート（ショート回路）</b>＝乾電池の＋極と−極が、豆電球などを通らずに導線だけでつながること。</p>
+<h3>いっしょにおさえる知識：ショート</h3>
+<ul class="pt"><li>ショートすると、とても<b>大きな電流</b>が流れる。導線や乾電池が熱くなって危ない。乾電池もすぐに使えなくなる。</li>
+<li>見つけ方：豆電球の両はしが、<b>導線だけ</b>で結ばれていないかを指でなぞる。</li>
+<li>図2では電流計にも大きな電流が流れる。実験でつくってはいけない回路だよ。</li></ul>
+<div class="memo"><b class="t">ここに注意</b>　図5・図6にも枝分かれがある。でも、どの枝にも豆電球がある。枝分かれがあるだけではショートにならない。「豆電球のない枝」があるかどうかを見よう。</div>
+</section>
+
+<section class="card sg">
+<h2><span class="qid">確認12 (5)</span> 電流計の値が最も大きい回路 <span class="type">記号選択</span></h2>
+<div class="ans">答え：図6</div>
+<h3>図でたしかめよう</h3>
+<div class="kz"><img src="https://komaguchi-wq.github.io/science-daily-check-v2-images-04/kaisetsu/daily-check/H63-01/kz_z5_k12_denryukei.jpg" alt="図4・図5・図6の回路と電流。電流計の値は図4が1、図5が2、図6が3"><p class="cap">赤い数字は、図1の電流を1としたときの電流。</p></div>
+<h3 class="sel">図を1つずつ見ると</h3>
+<table><tr><th style="width:10%">図</th><th style="width:22%">電流計の値</th><th style="width:68%">求め方</th></tr>
+<tr><td>図1</td><td>1</td><td>電圧1 ÷ 抵抗1</td></tr>
+<tr><td>図3</td><td>1/2</td><td>電圧1（並列の乾電池）÷ 抵抗2（2個直列）</td></tr>
+<tr><td>図4</td><td>1</td><td>電圧2（直列の乾電池）÷ 抵抗2（2個直列）</td></tr>
+<tr><td>図5</td><td>2</td><td>電圧は1。2個の豆電球に 1 ずつ流れ、合わせて 1 ＋ 1</td></tr>
+<tr class="hit"><td><b>図6</b></td><td><b>3</b></td><td>電圧は2。上の道に 2 ÷ 1 ＝ 2、下の道に 2 ÷ 2 ＝ 1。合わせて <b>2 ＋ 1</b></td></tr></table>
+<p>図2はショートしていて豆電球が光らない。「豆電球が光る回路の中で」という条件に合わないので外すよ。</p>
+<h3>いっしょにおさえる知識：枝分かれと電流</h3>
+<ul class="pt"><li>並列回路では、<span class="eq">分かれる前の電流 ＝ それぞれの枝の電流の和</span>。合流したあとも同じ大きさにもどる。</li>
+<li>直列回路では、どこではかっても電流は同じ。</li>
+<li>図1〜図6の電流計は、どれも枝分かれの外にある。だから回路全体の電流をはかっているよ。</li></ul>
+<div class="memo"><b class="t">ここに注意</b>　図5は乾電池が3個もある。でも並列だから、電圧は1個分。乾電池の数が多い図を、そのまま選ばないこと。</div>
+</section>
+
+<section class="card sg">
+<h2><span class="qid">確認12 (6)</span> 表のX（図10）とY（図11）の値 <span class="type">計算</span></h2>
+<div class="ans">答え：X 480　Y 160</div>
+<h3>図でたしかめよう</h3>
+<div class="kz"><img src="https://komaguchi-wq.github.io/science-daily-check-v2-images-04/kaisetsu/daily-check/H63-01/kz_z5_k12_xy.jpg" alt="図7〜図11の回路。点線のわくは豆電球のまとまりの抵抗。電流計は図7が240mA、図8が120mA、図9が480mA、図10が480mA、図11が160mA"><p class="cap">青い点線のわく＝まとまりの抵抗（豆電球1個を1とした）。</p></div>
+<h3>わかっていること</h3>
+<ul class="pt"><li>図7（豆電球1個・乾電池1個）は 240mA。</li>
+<li>図8（2個直列）は 120mA で半分。図9（2個並列）は 480mA で2倍。</li>
+<li>図11の電流計オは 80mA。</li></ul>
+<h3 class="sel">式と考え方の順</h3>
+<ol class="st"><li>X：図10の豆電球は、2個直列（抵抗2）が2列ならんだ並列。道が2本なので抵抗は半分。<span class="eq">2 ÷ 2 ＝ 1</span></li>
+<li>抵抗は図7と同じ1。乾電池は2個直列で電圧が2倍。<span class="eq">240 × 2 ＝ 480mA</span></li>
+<li>Y：図11の並列部分は、同じ豆電球が1個ずつ。上の道（オ）が 80mA なら、下の道も 80mA。</li>
+<li>電流計カは、合流したあとの電流をはかる。<span class="eq">80 ＋ 80 ＝ 160mA</span></li></ol>
+<p class="def"><b>確かめ</b>＝図11の全体の抵抗は 1 ＋ 1/2 ＝ 3/2。240 ÷ 3/2 ＝ 160mA。同じになるね。</p>
+<h3>いっしょにおさえる知識：豆電球のまとまりの抵抗</h3>
+<table><tr><th style="width:34%">同じ豆電球を</th><th style="width:28%">まとまりの抵抗</th><th style="width:38%">乾電池1個での電流</th></tr>
+<tr><td>1個</td><td>1</td><td>240mA</td></tr>
+<tr><td>2個直列</td><td>2</td><td>120mA</td></tr>
+<tr><td>2個並列</td><td>1/2</td><td>480mA</td></tr>
+<tr><td>3個直列</td><td>3</td><td>240 ÷ 3 ＝ 80mA</td></tr>
+<tr><td>3個並列</td><td>1/3</td><td>240 × 3 ＝ 720mA</td></tr></table>
+<ul class="pt"><li>電圧が同じなら、電流は抵抗に<b>反比例</b>する。抵抗が2倍なら電流は半分。</li></ul>
+<div class="memo"><b class="t">ここに注意</b>　図11の電流計オは、枝の1本だけをはかっている。カは回路全体。電流計が枝の中にあるのか外にあるのかを、先に確かめよう。</div>
+</section>
+
+<section class="card sg">
+<h2><span class="qid">確認12 (7)</span> 図12の電流計キの値（表のZ）の求め方 <span class="type">計算</span></h2>
+<div class="ans">答え：① 2　② 1/2　③ 2 1/2（2と2分の1）　④ 96</div>
+<h3>図でたしかめよう</h3>
+<div class="kz"><img src="https://komaguchi-wq.github.io/science-daily-check-v2-images-04/kaisetsu/daily-check/H63-01/kz_z5_k12_z.jpg" alt="図12の回路。豆電球1個、1個、並列部分2分の1を足して、全体は豆電球2と2分の1個分。電流計キは96mA"></div>
+<h3 class="sel">空らんを1つずつ見ると</h3>
+<table><tr><th style="width:12%">空らん</th><th style="width:20%">答え</th><th style="width:68%">なぜか</th></tr>
+<tr><td>①</td><td><b>2</b></td><td>図9は 480mA、図7は 240mA。<span class="eq">480 ÷ 240 ＝ 2倍</span></td></tr>
+<tr><td>②</td><td><b>1/2</b></td><td>電流が2倍なら、抵抗は半分（反比例）。2個並列は、豆電球 1/2 個分。</td></tr>
+<tr><td>③</td><td><b>2 1/2</b></td><td>図12は、豆電球1個・1個・並列部分が直列。<span class="eq">1 ＋ 1 ＋ 1/2 ＝ 2 1/2</span></td></tr>
+<tr><td>④</td><td><b>96</b></td><td>図7の電流を、抵抗の倍率でわる。<span class="eq">240 ÷ 2 1/2 ＝ 240 × 2/5 ＝ 96mA</span></td></tr></table>
+<h3>いっしょにおさえる知識：まとめて「豆電球何個分」と考える</h3>
+<ul class="pt"><li>並列の部分を先に1つにまとめる。同じ豆電球2個の並列は 1/2 個分、3個の並列は 1/3 個分。</li>
+<li>直列につながった分は、たし算でまとめる。</li>
+<li>全体の電流が出たら、中の豆電球にもどす。図12では、直列の2個に 96mA ずつ。並列の2個には半分の 48mA ずつ流れるよ。</li></ul>
+<div class="memo know"><b class="t">確かめ</b>　図8は豆電球2個分で 120mA。図12は 2 1/2 個分だから、120mA より少し小さくなるはず。96mA は合っているね。</div>
+</section>
+
+<section class="card sg">
+<h2><span class="qid">確認13 (1)</span> ダイオードのある回路で光る電球 <span class="type">記号選択</span></h2>
+<div class="ans">答え：ア ×　イ C　ウ A・B・C・D　エ D</div>
+<h3>図でたしかめよう</h3>
+<div class="kzrow"><div class="kz w40"><img src="https://komaguchi-wq.github.io/science-daily-check-v2-images-04/kaisetsu/daily-check/H63-01/kz_z5_k13_diode.jpg" alt="ダイオードの記号。三角の先の向き（XからY）には電流が流れ、逆向きには流れない"></div>
+<div class="kt"><ul class="pt"><li>ダイオードは、<b>三角の先の向き</b>にだけ電流を通す。通すときは導線と同じ。</li>
+<li>乾電池の記号は、長い線が＋極。図3の乾電池は、どれも<b>右が＋極</b>。</li>
+<li>電流は右側から出て、左側へ帰ってくる。</li></ul></div></div>
+<div class="kz"><img src="https://komaguchi-wq.github.io/science-daily-check-v2-images-04/kaisetsu/daily-check/H63-01/kz_z5_k13_1.jpg" alt="図3のア〜エで電流が通る道。アは流れない。イはCだけ、ウはA・B・C・D、エはDだけが光る"><p class="cap">太い線＝電流の通り道。黄色い電球が光る電球。</p></div>
+<h3 class="sel">回路を1つずつ見ると</h3>
+<table><tr><th style="width:8%">回路</th><th style="width:20%">光る電球</th><th style="width:72%">電流の道すじ</th></tr>
+<tr><td>ア</td><td><b>×</b>（なし）</td><td>上の段は、Bの横のダイオードが逆向き。下の段は、Dは通れてもCの横のダイオードが逆向き。まん中の段は左向きのダイオードを通れる。でも中央の点から先は、上・左・下の3つとも逆向きで行き止まり。</td></tr>
+<tr><td>イ</td><td><b>C</b></td><td>右 → まん中の段（左向き）→ 中央 → 下向き → C → 左下 → 乾電池。Dは横のダイオードが逆向き。A・Bへは、Bの横のダイオードが逆向きで入れない。</td></tr>
+<tr><td>ウ</td><td><b>A・B・C・D</b></td><td>上の段は B → A。ダイオードがないので通れる。下の段は D →（左向き）→ C。まん中の十字のダイオードは、右からは入れないので使われない。</td></tr>
+<tr><td>エ</td><td><b>D</b></td><td>右下 → D → 下の点 → 上向き → 中央 → 左向き → 左側 → 乾電池。右のたてのダイオードが下向きなので、上の段（B・A）へ上がれない。Cは横のダイオードが逆向き。</td></tr></table>
+<h3>いっしょにおさえる知識：ダイオードの回路のたどり方</h3>
+<ul class="pt"><li>＋極から出発する。ダイオードに出会ったら、「進む向き＝三角の先の向き」かを確かめる。</li>
+<li>−極まで行き着けた道だけに色をつける。その道の上の電球が光る。</li>
+<li>光を出すダイオードが <b>LED</b>（発光ダイオード）。LEDも、決まった向きにしか電流を通さないよ。</li></ul>
+<div class="memo"><b class="t">ここに注意</b>　アのまん中の段のように、途中まで進めても行き止まりになる道がある。−極まで行けない道には、電流は流れないよ。</div>
+</section>
+
+<section class="card sg">
+<h2><span class="qid">確認13 (2)</span> 乾電池を逆向きにして電球が4つつく回路 <span class="type">記号選択</span></h2>
+<div class="ans">答え：ア・エ</div>
+<h3>図でたしかめよう</h3>
+<div class="kz"><img src="https://komaguchi-wq.github.io/science-daily-check-v2-images-04/kaisetsu/daily-check/H63-01/kz_z5_k13_2.jpg" alt="乾電池を逆向きにしたときの電流の道。アとエは4つとも光る。イはCとD、ウはAとBだけが光る"><p class="cap">乾電池を逆にしたので、左が＋極。電流は左側から出て、右側へ帰る。</p></div>
+<h3 class="sel">選択肢を1つずつ見ると</h3>
+<table><tr><th style="width:8%"></th><th style="width:24%">回路と光る電球</th><th style="width:68%">電流の道すじ</th></tr>
+<tr class="hit"><td class="c ok">○</td><td><b>ア</b>　A・B・C・D</td><td>上の段は A →（右向き）→ B。下の段は C →（右向き）→ D。どちらも通れる。</td></tr>
+<tr><td class="c ng">×</td><td>イ　C・D</td><td>通れるのは下の段の C →（右向き）→ D だけ。左のたてのダイオードが下向きで、上の段へ上がれない。</td></tr>
+<tr><td class="c ng">×</td><td>ウ　A・B</td><td>上の段の A → B は通れる。下の段は、Dの横のダイオードが左向きで逆。</td></tr>
+<tr class="hit"><td class="c ok">○</td><td><b>エ</b>　A・B・C・D</td><td>上の段は A → B → 右のたてのダイオード（下向き）。下の段は C →（右向き）→ D。どちらも通れる。</td></tr></table>
+<h3>いっしょにおさえる知識：乾電池を逆向きにすると</h3>
+<table><tr><th style="width:34%">つないだもの</th><th style="width:66%">乾電池を逆向きにしたとき</th></tr>
+<tr><td>豆電球</td><td>同じ明るさで光る</td></tr>
+<tr><td>モーター</td><td>回る向きが逆になる</td></tr>
+<tr><td>電磁石</td><td>N極とS極が入れかわる</td></tr>
+<tr><td>導線のそばの方位磁針</td><td>針のふれる向きが逆になる</td></tr>
+<tr class="hit"><td><b>ダイオード・LED</b></td><td>電流の向きが三角の先の向きと合うときだけ通す</td></tr></table>
+<div class="memo"><b class="t">ここに注意</b>　(1)の答えをひっくり返しても出せないよ。(1)で1つも光らなかったアが、(2)では4つ全部光る。向きを変えたら、もう一度＋極からたどり直そう。</div>
+</section>
+
+<section class="card sg">
+<h2><span class="qid">確認14 (1)</span> 図2〜図4で点灯するLED <span class="type">記号選択</span></h2>
+<div class="ans">答え：図2 A・C　図3 C・D　図4 A・C・E</div>
+<h3>図でたしかめよう</h3>
+<div class="kz"><img src="https://komaguchi-wq.github.io/science-daily-check-v2-images-04/kaisetsu/daily-check/H63-01/kz_z5_k14_1.jpg" alt="図2〜図4で電流が通る道。図2はAとC、図3はCとD、図4はAとCとEが点灯する"><p class="cap">太い線＝電流の通り道。黄色いLEDが点灯する。</p></div>
+<h3 class="sel">図を1つずつ見ると</h3>
+<table><tr><th style="width:9%">図</th><th style="width:11%">＋極</th><th style="width:18%">点灯</th><th style="width:62%">電流の道すじと、ほかが光らないわけ</th></tr>
+<tr><td>図2</td><td>左</td><td><b>A・C</b></td><td>左 → A → 分かれ目 → C → 右。Bは左向きで逆。D・Eの段は、入口のDが左向きで逆なので入れない。</td></tr>
+<tr><td>図3</td><td><b>右</b></td><td><b>C・D</b></td><td>右 → D → まん中の点 → C → 左。上の段は、Bは通れてもAが逆向き。Eは右向きで逆。</td></tr>
+<tr><td>図4</td><td>左</td><td><b>A・C・E</b></td><td>左 → A → 上の点 → C（下向き）→ 下の点 → E → 右。Bは左向きで逆。Dも左向きで、左から来る電流には逆。</td></tr></table>
+<h3>いっしょにおさえる知識：LEDと豆電球</h3>
+<table><tr><th style="width:24%"></th><th style="width:38%">豆電球</th><th style="width:38%">LED（発光ダイオード）</th></tr>
+<tr><td>電流の向き</td><td>どちら向きでも光る</td><td><b>決まった向き</b>のときだけ光る</td></tr>
+<tr><td>光るしくみ</td><td>フィラメントが熱くなって光る</td><td>電気を直接、光にかえる</td></tr>
+<tr><td>出る熱</td><td>多い</td><td>少ない</td></tr>
+<tr><td>使う電気</td><td>多い</td><td>少ない。乾電池が長もちする</td></tr></table>
+<ul class="pt"><li>LEDの記号も、三角の先の向きにだけ電流を通す。図1の矢印の向きだよ。</li>
+<li>LEDは信号機や照明に使われている。青色LEDを発明した日本の研究者は、ノーベル物理学賞を受賞した。</li></ul>
+<div class="memo"><b class="t">ここに注意</b>　図3だけ、乾電池の向きが逆（右が＋極）。たどり始める前に、長い線がどちら側かを必ず見よう。</div>
+</section>
+
+<section class="card sg">
+<h2><span class="qid">確認14 (2)</span> 乾電池がどちら向きでもYが点灯する回路 <span class="type">記号選択</span></h2>
+<div class="ans">答え：イ</div>
+<h3>図でたしかめよう</h3>
+<div class="kz"><img src="https://komaguchi-wq.github.io/science-daily-check-v2-images-04/kaisetsu/daily-check/H63-01/kz_z5_k14_2.jpg" alt="ア〜エの回路で、Xの乾電池の上を＋にしたときと下を＋にしたときの電流の道。どちらでもYが光るのはイだけ"><p class="cap">上の段＝Xの上側を＋極にしたとき。下の段＝下側を＋極にしたとき。</p></div>
+<h3 class="sel">選択肢を1つずつ見ると</h3>
+<table><tr><th style="width:8%"></th><th style="width:8%"></th><th style="width:42%">上側が＋極のとき</th><th style="width:42%">下側が＋極のとき</th></tr>
+<tr><td class="c ng">×</td><td>ア</td><td>上のLEDも左たてのLEDも逆向き。電流が流れない。</td><td>電流は流れる。でも通るのは、Yを通らない2本の道だけ。</td></tr>
+<tr class="hit"><td class="c ok">○</td><td><b>イ</b></td><td>上のLED → <b>Y</b> → 下のLED と流れる。</td><td>右たてのLED → <b>Y</b> → 左たてのLED と流れる。</td></tr>
+<tr><td class="c ng">×</td><td>ウ</td><td>上のLEDは逆向き。左たてのLEDは通れても、その先はYも下のLEDも逆向きで行き止まり。</td><td>右たてのLEDは逆向き。下のLEDは通れても、その先はYも左たてのLEDも逆向きで行き止まり。</td></tr>
+<tr><td class="c ng">×</td><td>エ</td><td>電流は流れる。でも通るのは、Yを通らない2本の道だけ。</td><td>右たてのLEDも下のLEDも逆向き。電流が流れない。</td></tr></table>
+<p>ア（下が＋）とエ（上が＋）では、Yの両はしが、どちらも「＋極からLEDを1個通った所」になる。両はしの条件が同じなので、Yには電流が流れないよ。</p>
+<h3>いっしょにおさえる知識：向きが変わっても同じ向きに流すしくみ</h3>
+<ul class="pt"><li>Yは右から左へしか通さない。だから、乾電池がどちら向きでも、<b>Yの右はしに電流が入ってくる</b>つなぎ方が要る。</li>
+<li>イでは、Yの右はしへ向かうLEDが2つ（上・右たて）、Yの左はしから出ていくLEDが2つ（下・左たて）ある。乾電池の向きで、使う組が入れかわるよ。</li>
+<li>乾電池の電流のように、向きが変わらない電流を<b>直流</b>という。家のコンセントの電流は、向きがたえず入れかわる<b>交流</b>だよ。</li></ul>
+<div class="memo"><b class="t">ここに注意</b>　「電流が流れる」と「Yが光る」は別のこと。Yを通る道が、＋極から−極までつながっているかを確かめよう。</div>
+</section>
+
+<section class="card sg">
+<h2><span class="qid">確認14 (3)</span> スイッチがどちらでもZが点灯するLEDの向き <span class="type">記号選択</span></h2>
+<div class="ans">答え：① イ　② ア　③ ア　④ イ</div>
+<h3>図でたしかめよう</h3>
+<div class="kz"><img src="https://komaguchi-wq.github.io/science-daily-check-v2-images-04/kaisetsu/daily-check/H63-01/kz_z5_k14_3.jpg" alt="図5でスイッチを接点1につないだときは①からZを通って④へ、接点2につないだときは③からZを通って②へ電流が流れる"><p class="cap">太い線＝電流の通り道。接点1の乾電池は上が＋極、接点2の乾電池は下が＋極。</p></div>
+<h3 class="sel">考え方の順</h3>
+<ol class="st"><li>Zは右向き。光らせるには、いつも<b>左の角から入って右の角へ出る</b>電流にする。</li>
+<li>接点1につなぐと、電流はひし形の<b>上の角</b>へ来る。上の角 → ① → 左の角 → Z → 右の角 → ④ → 下の角 と流したい。</li>
+<li>接点2につなぐと、電流はひし形の<b>下の角</b>へ来る。下の角 → ③ → 左の角 → Z → 右の角 → ② → 上の角 と流したい。</li>
+<li>それぞれの場所で、この向きに通す記号を選ぶ。</li></ol>
+<table><tr><th style="width:14%">場所</th><th style="width:14%">答え</th><th style="width:40%">通す向き</th><th style="width:32%">使うとき</th></tr>
+<tr><td>①</td><td><b>イ</b></td><td>上の角 → 左の角（下向き）</td><td>接点1</td></tr>
+<tr><td>②</td><td><b>ア</b></td><td>右の角 → 上の角（上向き）</td><td>接点2</td></tr>
+<tr><td>③</td><td><b>ア</b></td><td>下の角 → 左の角（上向き）</td><td>接点2</td></tr>
+<tr><td>④</td><td><b>イ</b></td><td>右の角 → 下の角（下向き）</td><td>接点1</td></tr></table>
+<h3>いっしょにおさえる知識：(2)のイと同じしくみ</h3>
+<ul class="pt"><li>図5は、(2)のイの回路をひし形にかき直したもの。Zの入口（左の角）へ向かうLEDが2つ（①・③）、出口（右の角）から出ていくLEDが2つ（②・④）ある。</li>
+<li>接点1のとき、②と③は逆向きで電流を通さない。だから、電流がZを通らずに近道することはないよ。</li>
+<li>1回に点灯するのは、4つのうちの2つとZ。接点1では①・④・Z、接点2では②・③・Z。</li></ul>
+<div class="memo know"><b class="t">覚え方</b>　この図では、イが「上から下へ通す向き」、アが「下から上へ通す向き」。接点1（上から下へ流れる）で使う①・④がイ、接点2（下から上へ流れる）で使う②・③がア、とまとまるよ。</div>
+</section>
+</div>
+<div class="daimon" id="発展1-2"><h1 class="dtitle">H63-01 発展1・発展2（豆電球の回路の書きかえ・3Pスイッチ）</h1>
+<section class="card sg">
+<h2><span class="qid">発展1 (1)</span> つかない豆電球を全部えらぶ <span class="type">記号選択</span></h2>
+<div class="ans">答え：F・I・K</div>
+<h3>図でたしかめよう</h3>
+<div class="kz"><img src="https://komaguchi-wq.github.io/science-daily-check-v2-images-04/kaisetsu/daily-check/H63-01/kz_z6_h11.jpg" alt="図1と図2で、電流の道すじを＋極からたどった図"><p class="cap">問題の図と同じ形。＋極から出た電流が−極にもどれる道だけに、赤い矢印を入れたよ。</p></div>
+<ol class="kn">
+<li><b>A</b>は、電池の＋極と−極の間に1個だけでつながっている。いちばん近道だよ。</li>
+<li><b>C → E</b> と <b>B → D</b> は、どちらも豆電球2個の直列の道。</li>
+<li><b>F</b>は、2つの道のまん中どうしをつないでいる。両はしの「電流をおし出す強さ」が同じなので、流れない。</li>
+<li>図2の<b>I</b>と<b>K</b>は、先がスイッチ1・スイッチ2で切れている。行き止まりの道には流れない。</li>
+</ol>
+<h3 class="sel">豆電球を1つずつ見ると</h3>
+<table><tr><th style="width:8%"></th><th style="width:20%">豆電球</th><th style="width:72%">つくか・なぜか</th></tr>
+<tr><td class="c ok">つく</td><td>A</td><td>＋極 → A → −極。1個だけの道。</td></tr>
+<tr><td class="c ok">つく</td><td>B・D／C・E</td><td>＋極 → B → D → −極、＋極 → C → E → −極。どちらも2個の直列。</td></tr>
+<tr class="hit"><td class="c ng">×</td><td><b>F</b></td><td>BとDの間、CとEの間をつなぐ橋。両はしが同じ強さなので<b>流れない</b>。</td></tr>
+<tr><td class="c ok">つく</td><td>G</td><td>電池に1個だけでつながっている。スイッチに関係なく、いつもつく。</td></tr>
+<tr><td class="c ok">つく</td><td>H・J</td><td>＋極 → H → J → −極。2個の直列。</td></tr>
+<tr class="hit"><td class="c ng">×</td><td><b>I</b></td><td>Iの先（左下の点）は、スイッチ1もスイッチ2も切れていて<b>行き止まり</b>。</td></tr>
+<tr class="hit"><td class="c ng">×</td><td><b>K</b></td><td>スイッチ1が切れている。左下の点にも電流が来ない。</td></tr></table>
+<h3>いっしょにおさえる知識：豆電球がつかない3つの形</h3>
+<table><tr><th style="width:24%">形</th><th style="width:38%">どうなっているか</th><th style="width:38%">見つけ方</th></tr>
+<tr><td>行き止まり</td><td>道のとちゅうが切れていて、−極までもどれない</td><td>＋極から指でたどって、−極に着くか</td></tr>
+<tr><td>同じ強さの点をつなぐ（橋）</td><td>両はしの条件が同じで、どちらへも流れない</td><td>橋の左右の道が、同じ豆電球のならびか</td></tr>
+<tr><td>ショート</td><td>豆電球と並列に、導線だけの道がある。電流は導線だけを通る</td><td>豆電球の両はしが導線でつながっていないか</td></tr></table>
+<ul class="pt"><li>電流は、＋極から出て−極にもどる「ひと回りの道」があるときだけ流れる。</li>
+<li>ショートすると、電池から大きな電流が流れて熱くなる。あぶないつなぎ方だよ。</li></ul>
+<div class="memo"><b class="t">ここに注意</b>　図1のDの線は、Cの線を<b>またいでいる</b>（半円の印）。つながっていないよ。交わる所に黒い点があるときだけ、つながっている。</div>
+</section>
+
+<section class="card sg">
+<h2><span class="qid">発展1 (2)</span> 図1でいちばん明るい豆電球 <span class="type">記号選択</span></h2>
+<div class="ans">答え：A</div>
+<h3>図でたしかめよう</h3>
+<div class="kzrow"><div class="kz w50"><img src="https://komaguchi-wq.github.io/science-daily-check-v2-images-04/kaisetsu/daily-check/H63-01/kz_z6_h12.jpg" alt="図1をたてと横の線だけで書きかえ、電流の大きさを入れた図"><p class="cap">豆電球1個を電池1個につないだときの電流を1とした数。</p></div>
+<div class="kt"><ol class="st">
+<li>図1を、たてと横の線だけで書きかえる。電池の両はしの点（左下と上）を、下の線と上の線にするよ。</li>
+<li>Aは1個だけの道。電流は <b>1</b>。</li>
+<li>B → D、C → E は2個の直列。抵抗（流れにくさ）が2倍になるので、電流は <b>1/2</b>。</li>
+<li>Fは流れないので <b>0</b>。</li>
+</ol>
+<p class="def"><b>明るさ</b>＝流れる電流が大きい豆電球ほど明るい。いちばん大きいのは A だけだね。</p></div></div>
+<h3 class="sel">豆電球を1つずつ見ると</h3>
+<table><tr><th style="width:8%"></th><th style="width:22%">豆電球</th><th style="width:20%">電流</th><th style="width:50%">つなぎ方</th></tr>
+<tr class="hit"><td class="c ok">○</td><td><b>A</b></td><td><b>1</b></td><td>電池に1個だけでつながる</td></tr>
+<tr><td class="c ng">×</td><td>B・C・D・E</td><td>1/2</td><td>2個の直列が2組</td></tr>
+<tr><td class="c ng">×</td><td>F</td><td>0</td><td>つかない</td></tr></table>
+<h3>いっしょにおさえる知識：豆電球のつなぎ方と電流（電池1個）</h3>
+<table><tr><th style="width:28%">つなぎ方</th><th style="width:24%">1個に流れる電流</th><th style="width:24%">電池から出る電流</th><th style="width:24%">明るさ</th></tr>
+<tr><td>1個だけ</td><td>1</td><td>1</td><td>もとの明るさ</td></tr>
+<tr><td>2個の直列</td><td>1/2</td><td>1/2</td><td>暗い</td></tr>
+<tr><td>2個の並列</td><td>1</td><td>2</td><td>もとと同じ</td></tr></table>
+<ul class="pt"><li>並列の道は、たがいにじゃまをしない。Aの電流は、ほかの道があっても 1 のままだよ。</li>
+<li>電池から出る電流は、それぞれの道の合計。図1では 1 ＋ 1/2 ＋ 1/2 ＝ <b>2</b>。</li>
+<li>電池から出る電流が大きいほど、電池は早く使えなくなる。</li></ul>
+<div class="memo know"><b class="t">覚え方</b>　ななめの線が多い回路は、まず「電池の＋極につながる点」と「−極につながる点」に印をつけよう。その2点を上下の線にして書きかえると、直列と並列が見えてくる。</div>
+</section>
+
+<section class="card sg">
+<h2><span class="qid">発展1 (3)</span> スイッチ1だけ入れたときの明るい順 <span class="type">記号選択</span></h2>
+<div class="ans">答え：G＞H＞J＞I＝K</div>
+<h3>図でたしかめよう</h3>
+<div class="kz"><img src="https://komaguchi-wq.github.io/science-daily-check-v2-images-04/kaisetsu/daily-check/H63-01/kz_z6_h13.jpg" alt="図2でスイッチ1だけ入れたときの電流と、書きかえた図"><p class="cap">左＝問題の図。右＝同じ回路を書きかえた図。赤い数は電流（Gを1とする）。</p></div>
+<h3>わかっていること</h3>
+<ul class="pt"><li>スイッチ1を入れると、Kの右がわが−極につながる。IとKが<b>直列</b>の道になる。</li>
+<li>Hを出た電流は、まん中の点で「J」と「I → K」の2つに分かれる。</li>
+<li>Gは電池に1個だけでつながっているので、電流は 1。</li></ul>
+<h3 class="sel">式と考え方の順</h3>
+<ol class="st">
+<li>I と K の直列の抵抗。<span class="eq">1 ＋ 1 ＝ 2</span></li>
+<li>J（抵抗1）と I・K（抵抗2）に分かれる電流の比。抵抗の逆の比になる。<span class="eq">J：I・K ＝ 2：1</span></li>
+<li>I・K の電流を①とすると、J は②、H は合わせて③。</li>
+<li>H と J を通る道で考える。電池1個ぶんが「H の③ ＋ J の②」に当たる。<span class="eq">③ ＋ ② ＝ ⑤ ＝ 1　→　① ＝ 1/5</span></li>
+<li>電流をならべる。<span class="eq">G 1 ＞ H 3/5 ＞ J 2/5 ＞ I ＝ K 1/5</span></li>
+</ol>
+<p class="def"><b>確かめ</b>＝J と I・K を合わせた抵抗は 2/3。H と合わせて 1 ＋ 2/3 ＝ 5/3。H の電流は 1 ÷ 5/3 ＝ 3/5 で、同じになるね。</p>
+<h3>いっしょにおさえる知識：合わせた抵抗の出し方</h3>
+<table><tr><th style="width:30%">つなぎ方</th><th style="width:30%">合わせた抵抗</th><th style="width:40%">電流</th></tr>
+<tr><td>直列（抵抗1と1）</td><td>足す。1 ＋ 1 ＝ 2</td><td>どこも同じ大きさ</td></tr>
+<tr><td>並列（抵抗1と1）</td><td>半分。1/2</td><td>同じ大きさに分かれる</td></tr>
+<tr><td>並列（抵抗1と2）</td><td>2/3</td><td>抵抗の逆の比 2：1 に分かれる</td></tr></table>
+<ul class="pt"><li>電流 ＝ 電池の数 ÷ 合わせた抵抗。抵抗が2倍なら、電流は半分だよ。</li>
+</ul>
+<div class="memo"><b class="t">ここに注意</b>　I と K は同じ1本の道にあるので、明るさは同じ。答えは「I＝K」と等号でつなごう。例の書き方（A＝B＞C）に合わせるよ。</div>
+</section>
+
+<section class="card sg">
+<h2><span class="qid">発展1 (4)</span> スイッチ2だけ入れたとき、いちばん明るい電球は暗い電球の何倍 <span class="type">計算</span></h2>
+<div class="ans">答え：3倍</div>
+<h3>図でたしかめよう</h3>
+<div class="kz"><img src="https://komaguchi-wq.github.io/science-daily-check-v2-images-04/kaisetsu/daily-check/H63-01/kz_z6_h14.jpg" alt="図2でスイッチ2だけ入れたときの電流と、書きかえた図"><p class="cap">スイッチ2を入れると、左下の点が＋極と同じ点になる。HとIが並列になるよ。</p></div>
+<h3>わかっていること</h3>
+<ul class="pt"><li>スイッチ2で、I の左下のはしが＋極につながる。H も I も「＋極 → まん中の点」の道。だから<b>並列</b>。</li>
+<li>H・I を出た電流は、合わさって J を通り、−極へもどる。</li>
+<li>スイッチ1は切れているので、K はつかない。「ついている豆電球」には入れない。</li></ul>
+<h3 class="sel">式と考え方の順</h3>
+<ol class="st">
+<li>H と I の並列を合わせた抵抗。<span class="eq">1 ÷ 2 ＝ 1/2</span></li>
+<li>J と合わせた抵抗。<span class="eq">1/2 ＋ 1 ＝ 3/2</span></li>
+<li>J に流れる電流。<span class="eq">1 ÷ 3/2 ＝ 2/3</span></li>
+<li>H と I には半分ずつ。<span class="eq">2/3 ÷ 2 ＝ 1/3</span></li>
+<li>いちばん明るいのは G（1）、いちばん暗いのは H・I（1/3）。<span class="eq">1 ÷ 1/3 ＝ 3倍</span></li>
+</ol>
+<h3>いっしょにおさえる知識：スイッチを入れると何が変わるか</h3>
+<table><tr><th style="width:26%">入れるスイッチ</th><th style="width:37%">つながる所</th><th style="width:37%">回路の形</th></tr>
+<tr><td>なし</td><td>左下の点はどこにもつながらない</td><td>H → J の直列。I・K はつかない</td></tr>
+<tr><td>スイッチ1だけ</td><td>K の右が−極へ</td><td>H →（J と I・K の並列）</td></tr>
+<tr class="hit"><td><b>スイッチ2だけ</b></td><td>左下の点が＋極へ</td><td>（H と I の並列）→ J。K はつかない</td></tr>
+<tr><td>両方</td><td>上の2つとも</td><td>（H と I の並列）→ J。K は電池に1個だけでつながる</td></tr></table>
+<ul class="pt"><li>入れたスイッチは、ただの導線と同じ。導線でつながった点どうしは「同じ点」と考えてよい。</li></ul>
+<div class="memo"><b class="t">ここに注意</b>　いちばん明るいのは J（2/3）ではなく G（1）。G は図の上にはなれているので、くらべ忘れやすいよ。つかない K（0）を「いちばん暗い」にしないことも大事。</div>
+</section>
+
+<section class="card sg">
+<h2><span class="qid">発展1 (5)</span> スイッチを両方入れたときの H・I・J・K の電流 <span class="type">計算</span></h2>
+<div class="ans">答え：H 1/3　I 1/3　J 2/3　K 1</div>
+<h3>図でたしかめよう</h3>
+<div class="kz"><img src="https://komaguchi-wq.github.io/science-daily-check-v2-images-04/kaisetsu/daily-check/H63-01/kz_z6_h15.jpg" alt="図2でスイッチを両方入れたときの電流と、書きかえた図"><p class="cap">(4) の回路に、K の道が1本ふえただけ。</p></div>
+<h3>わかっていること</h3>
+<ul class="pt"><li>スイッチ2で、左下の点は＋極と同じ点になる。</li>
+<li>スイッチ1で、K の右がわは−極につながる。</li>
+<li>だから K は、G と同じように電池に1個だけでつながる。</li>
+<li>H・I・J の部分は (4) と同じ形。(4) で出した電流が、そのまま使える。</li></ul>
+<h3 class="sel">式と考え方の順</h3>
+<ol class="st">
+<li>K は電池に1個だけ。<span class="eq">K ＝ 1</span></li>
+<li>H と I の並列（抵抗 1/2）と J（抵抗 1）の直列。<span class="eq">1 ÷（1/2 ＋ 1）＝ 2/3　→　J ＝ 2/3</span></li>
+<li>H と I に半分ずつ分かれる。<span class="eq">2/3 ÷ 2 ＝ 1/3　→　H ＝ I ＝ 1/3</span></li>
+</ol>
+<p class="def"><b>確かめ</b>＝H の 1/3 ＋ I の 1/3 ＝ J の 2/3。合わさる前の合計と、合わさったあとが同じになっているね。</p>
+<h3>いっしょにおさえる知識：並列の道をふやしても、ほかの道は変わらない</h3>
+<table><tr><th style="width:28%"></th><th style="width:12%">G</th><th style="width:12%">H</th><th style="width:12%">I</th><th style="width:12%">J</th><th style="width:12%">K</th><th style="width:12%">電池から</th></tr>
+<tr><td>スイッチなし</td><td>1</td><td>1/2</td><td>0</td><td>1/2</td><td>0</td><td>3/2</td></tr>
+<tr><td>スイッチ1だけ</td><td>1</td><td>3/5</td><td>1/5</td><td>2/5</td><td>1/5</td><td>8/5</td></tr>
+<tr><td>スイッチ2だけ</td><td>1</td><td>1/3</td><td>1/3</td><td>2/3</td><td>0</td><td>5/3</td></tr>
+<tr class="hit"><td><b>両方</b></td><td>1</td><td><b>1/3</b></td><td><b>1/3</b></td><td><b>2/3</b></td><td><b>1</b></td><td>8/3</td></tr></table>
+<ul class="pt"><li>G は、どのときも 1。電池の両はしに直接つながる道は、ほかの道のえいきょうを受けない。</li>
+<li>電池から出る電流は、道の合計。両方入れたときは 1 ＋ 2/3 ＋ 1 ＝ 8/3 で、いちばん大きい。電池がいちばん早くなくなるよ。</li></ul>
+<div class="memo"><b class="t">ここに注意</b>　「K の道がふえたから、H や J の電流がへる」と考えないこと。電池につながる並列の道は、1本ずつ別べつに計算しよう。</div>
+</section>
+
+<section class="card sg">
+<h2><span class="qid">発展2 (1)</span> 3Pスイッチを切りかえたときの豆電球Ⅲ・Ⅳ <span class="type">記号選択</span></h2>
+<div class="ans">答え：Ⅲ （オ）　Ⅳ （ウ）</div>
+<h3>図でたしかめよう</h3>
+<div class="kz"><img src="https://komaguchi-wq.github.io/science-daily-check-v2-images-04/kaisetsu/daily-check/H63-01/kz_z6_h21.jpg" alt="図Cで3Pスイッチが上のときと下のときの電流の道すじ"><p class="cap">図Cと同じ形。赤い矢印＝電流の道すじ。数は、例の豆電球の電流を1としたもの。</p></div>
+<ol class="kn">
+<li>スイッチが上。電流は ＋極 → Ⅳ → ⅢとⅣの間の点 → スイッチ → −極。Ⅳだけの回路で、例と同じ<b>○</b>。Ⅲの先は行き止まりなので<b>×</b>。</li>
+<li>スイッチが下。電流は ＋極 → Ⅳ → Ⅲ → スイッチ → −極。2個の<b>直列</b>なので、どちらも電流が 1/2 で<b>△</b>。</li>
+</ol>
+<h3 class="sel">選択肢を1つずつ見ると</h3>
+<table><tr><th style="width:8%"></th><th style="width:22%">選択肢</th><th style="width:70%">当てはまる豆電球</th></tr>
+<tr><td class="c ng">×</td><td>（ア）◎と○</td><td>なし。◎になるには、電池2個の直列がいる。電池は1個だけ。</td></tr>
+<tr><td class="c ng">×</td><td>（イ）◎と△</td><td>なし。同じ理由。</td></tr>
+<tr class="hit"><td class="c ok">○</td><td><b>（ウ）○と△</b></td><td><b>Ⅳ</b>。上のとき1個だけで○、下のとき直列で△。</td></tr>
+<tr><td class="c ng">×</td><td>（エ）○と×</td><td>なし。Ⅲは、つくときはいつもⅣと直列なので、○にはならない。</td></tr>
+<tr class="hit"><td class="c ok">○</td><td><b>（オ）△と×</b></td><td><b>Ⅲ</b>。上のとき行き止まりで×、下のとき直列で△。</td></tr>
+<tr><td class="c ng">×</td><td>（カ）常に○</td><td>なし。Ⅳは下のとき△になる。</td></tr>
+<tr><td class="c ng">×</td><td>（キ）常に△</td><td>なし。Ⅳは上のとき○になる。</td></tr></table>
+<h3>いっしょにおさえる知識：◎○△×になるつなぎ方（同じ豆電球・同じ電池）</h3>
+<table><tr><th style="width:14%">明るさ</th><th style="width:22%">豆電球の電流</th><th style="width:64%">つなぎ方の例</th></tr>
+<tr><td>◎</td><td>2</td><td>電池2個の直列に、豆電球1個</td></tr>
+<tr><td>○</td><td>1</td><td>電池1個に豆電球1個。電池2個の並列に1個。電池1個に豆電球2個の並列</td></tr>
+<tr><td>△</td><td>1/2</td><td>電池1個に、豆電球2個の直列</td></tr>
+<tr><td>×</td><td>0</td><td>行き止まり。ショート</td></tr></table>
+<ul class="pt"><li><b>3Pスイッチ</b>は、1本の側の端子を、2つの端子のどちらかにつなぎかえるスイッチ。「切る」のではなく「道をえらぶ」スイッチだよ。</li>
+<li>図A・図Bでは、ⅠかⅡのどちらか1個だけが電池につながる。だからどちらも例と同じ明るさ。</li></ul>
+<div class="memo"><b class="t">ここに注意</b>　ⅢとⅣの間の黒い点から下へのびる線を見落とさないこと。スイッチが上のとき、電流はこの線を通ってⅢを通らずにもどる。</div>
+</section>
+
+<section class="card sg">
+<h2><span class="qid">発展2 (2)</span> 階段の電気の回路図をかく <span class="type">作図</span></h2>
+<div class="ans">答え：解答らんの3Pスイッチと向かい合わせに、3Pスイッチをもう1つ左にかき足し、もとからある2本の導線につなぐ。かき足したスイッチの1本の側の端子を、導線で電池につなぐ（下の図）。</div>
+<h3>図でたしかめよう</h3>
+<div class="kzrow"><div class="kz w50"><img src="https://komaguchi-wq.github.io/science-daily-check-v2-images-04/kaisetsu/daily-check/H63-01/kz_z6_h22a.jpg" alt="階段の電気の回路図の答え。3Pスイッチ2つを2本の導線でつなぐ"><p class="cap">解答冊子の図と同じ形。黒い線は、解答らんにもとからかいてある。</p></div>
+<div class="kt"><ol class="kn">
+<li>電池の左から出た導線を、下へのばしてスイッチまで引く。</li>
+<li>3Pスイッチをかく。1本の側の端子から、上の線につなぐ向きと下の線につなぐ向きを、<b>実線と点線</b>でかく。</li>
+</ol>
+<ul class="pt"><li>2つの3Pスイッチの間には、導線が<b>上と下の2本</b>ある。</li>
+<li>2つのスイッチが<b>同じ線</b>（上と上、下と下）につながると、ひと回りの道ができてつく。</li>
+<li>ちがう線につながると、道が切れて消える。</li></ul></div></div>
+<div class="kz"><img src="https://komaguchi-wq.github.io/science-daily-check-v2-images-04/kaisetsu/daily-check/H63-01/kz_z6_h22b.jpg" alt="2つの3Pスイッチの向き4通りと、つく・消えるの関係"><p class="cap">どちらの階のスイッチを切りかえても、つく・消えるが入れかわる。</p></div>
+<h3 class="sel">かき方の順</h3>
+<ol class="st">
+<li>解答らんには、右の3Pスイッチと、そこから左へのびる<b>2本の導線</b>がかいてある。2本の導線の左はしに、新しいスイッチの端子（○）を1つずつかく。</li>
+<li>その左に、1本の側の端子（○）をかく。そこから2つの端子へ向かう線を2本かき、片方を実線、もう片方を点線にする。</li>
+<li>1本の側の端子と、電池から出ている導線のはしを、導線でつなぐ。</li>
+<li>指でたどって確かめる。電池 → 豆電球 → 右のスイッチ → 上か下の導線 → 左のスイッチ → 電池。</li>
+</ol>
+<h3>いっしょにおさえる知識：スイッチ2つのつなぎ方</h3>
+<table><tr><th style="width:30%">つなぎ方</th><th style="width:35%">つく条件</th><th style="width:35%">使われ方</th></tr>
+<tr><td>ふつうのスイッチ2つを直列</td><td><b>両方</b>入れたときだけ</td><td>安全のため、2つとも入れないと動かない機械</td></tr>
+<tr><td>ふつうのスイッチ2つを並列</td><td><b>どちらか</b>入れればつく</td><td>消すには両方切る。階段には使えない</td></tr>
+<tr class="hit"><td><b>3Pスイッチ2つ</b></td><td>2つが同じ線につながったとき</td><td>階段・ろうか。どちらからでも、つけたり消したりできる</td></tr></table>
+<div class="memo"><b class="t">ここに注意</b>　2つのスイッチの間の導線は、2本とも使うこと。1本しか使わないと、ふつうのスイッチの直列と同じになる。実線と点線のかき分けも、問題の指示どおりにしよう。</div>
+</section>
+</div>
+<div class="daimon" id="発展3"><h1 class="dtitle">H63-01 発展3（豆電球のつくりと回路図・静電気）</h1>
+<section class="card sg">
+<h2><span class="qid">発展3 (1)</span> 乾電池の＋極はどちら？ <span class="type">記号選択</span></h2>
+<div class="ans">答え：A</div>
+<h3>図でたしかめよう</h3>
+<div class="kz"><img src="https://komaguchi-wq.github.io/science-daily-check-v2-images-04/kaisetsu/daily-check/H63-01/kz_z7_h3_1.jpg" alt="図1の乾電池と豆電球の回路に、＋極・−極と電流の向きをかき足した図"><p class="cap">図1と同じ向き。赤い矢印が電流の向きだよ。</p></div>
+<h3 class="sel">選択肢を1つずつ見ると</h3>
+<table><tr><th style="width:7%"></th><th style="width:33%">選択肢</th><th style="width:60%">なぜ○か・どこがちがうか</th></tr>
+<tr class="hit"><td class="c ok">○</td><td><b>A　上のでっぱり</b></td><td>乾電池は、<b>でっぱりのある方が＋極</b>。</td></tr>
+<tr><td class="c ng">×</td><td>B　下の平らな底</td><td>平らな底は−極。電流がもどってくる側だよ。</td></tr></table>
+<h3>いっしょにおさえる知識：乾電池と電流の向き</h3>
+<ul class="pt"><li>電流は、乾電池の<b>＋極から出て</b>、豆電球を通り、<b>−極へもどる</b>。</li>
+<li>乾電池の向きを逆にすると、電流の向きも逆になる。豆電球の明るさは変わらない。</li>
+<li>モーターは回る向きが逆になる。発光ダイオードは、逆向きだと光らないよ。</li></ul>
+<div class="memo know"><b class="t">覚え方</b>　「でっぱり＝プラス」。回路図の記号では、<b>長い線が＋極</b>だよ（(6)で使う）。</div>
+</section>
+
+<section class="card sg">
+<h2><span class="qid">発展3 (2)</span> 電球の中で光る部分Eの名前 <span class="type">語句</span></h2>
+<div class="ans">答え：フィラメント</div>
+<h3>図でたしかめよう</h3>
+<div class="kz w70"><img src="https://komaguchi-wq.github.io/science-daily-check-v2-images-04/kaisetsu/daily-check/H63-01/kz_z7_h3_2.jpg" alt="豆電球のつくり。ガラス球・フィラメント・導線・口金・絶縁体・へそと、電流の通り道"><p class="cap">豆電球のつくり。赤い矢印は、図1のつなぎ方のときの電流の向き。</p></div>
+<ol class="kn"><li><b>口金</b>から電流が入る（図1では、＋極Aからの導線が口金についている）。</li>
+<li>中の<b>導線</b>を通って、上へ進む。</li>
+<li><b>フィラメント</b>を通る。ここが高温になって光るよ。</li>
+<li>もう1本の導線を通って、<b>へそ</b>から出ていく。</li></ol>
+<h3>いっしょにおさえる知識：豆電球が光るしくみ</h3>
+<ul class="pt"><li>フィラメントは電流が流れにくい。そこへ電流が流れると<b>熱が出て高温になり、光を出す</b>。</li>
+<li>豆電球の中の道は<b>1本道</b>。口金とへその<b>両方</b>に導線をつながないと、電流は流れない。</li>
+<li>口金とへその間は<b>絶縁体</b>で分けてある。ここが無いと、電流がフィラメントを通らずに近道してしまうよ。</li>
+<li>フィラメントが切れると、道がとぎれるので光らない。</li></ul>
+<div class="memo"><b class="t">ここに注意</b>　カタカナ指定だよ。「フィラメント」の小さい「ィ」を落とさないようにしよう。</div>
+</section>
+
+<section class="card sg">
+<h2><span class="qid">発展3 (3)</span> フィラメントに使う金属と、昔の材料 <span class="type">語句</span></h2>
+<div class="ans">答え：ア　タングステン　　イ　竹</div>
+<h3>図でたしかめよう</h3>
+<div class="kz"><img src="https://komaguchi-wq.github.io/science-daily-check-v2-images-04/kaisetsu/daily-check/H63-01/kz_z7_h3_3.jpg" alt="銅・鉄・タングステンのとけ始める温度をくらべた棒グラフ"><p class="cap">金属がとけ始める温度のくらべ（およその値）。</p></div>
+<ul class="pt"><li>光っているフィラメントは、とても高温になる。銅や鉄では、とけてしまうね。</li>
+<li><b>タングステン</b>は、金属の中でとけ始める温度がいちばん高い。だから高温でもとけずに光り続ける。</li></ul>
+<h3>いっしょにおさえる知識：フィラメントの今と昔</h3>
+<table><tr><th style="width:14%"></th><th style="width:28%">材料</th><th style="width:58%">とくちょう</th></tr>
+<tr><td>昔（イ）</td><td><b>竹</b>のひごを蒸し焼きにしたもの</td><td>蒸し焼きにすると<b>炭</b>（炭素）になる。炭は電気を通し、熱に強い。</td></tr>
+<tr><td>今（ア）</td><td><b>タングステン</b>（金属）</td><td>熱に強く、長持ちする。</td></tr></table>
+<ul class="pt"><li><b>蒸し焼き</b>＝空気（酸素）を入れずに熱すること。木や竹を蒸し焼きにすると、燃えつきずに炭が残るよ。</li>
+<li>エジソンが使ったのは、日本の<b>京都の竹</b>。入試でもよく話題になる。</li></ul>
+<div class="memo"><b class="t">ここに注意</b>　電熱線に使う「ニクロム」とまちがえやすい。<b>電球のフィラメント＝タングステン</b>、<b>電熱線＝ニクロム線</b>と分けて覚えよう。</div>
+</section>
+
+<section class="card sg">
+<h2><span class="qid">発展3 (4)</span> 電球を発明した人 <span class="type">語句</span></h2>
+<div class="ans">答え：トーマス・エジソン</div>
+<h3>図でたしかめよう</h3>
+<div class="kz"><img src="https://komaguchi-wq.github.io/science-daily-check-v2-images-04/kaisetsu/daily-check/H63-01/kz_z7_h3_4.jpg" alt="エジソンの発明を年の順にならべた図。蓄音機、白熱電球、竹のフィラメント、映写機"><p class="cap">エジソンのおもな発明。赤が電球にかかわるもの。</p></div>
+<ul class="pt"><li>問題文の手がかりは「<b>蓄音器</b>（蓄音機とも書く）」と「<b>映写機</b>」。この2つと電球を発明したのは、アメリカの<b>エジソン</b>だよ。</li>
+<li>エジソンは、長く光るフィラメントの材料をさがして、たくさんの物をためした。その中でよかったのが竹（(3)のイ）。</li></ul>
+<h3>いっしょにおさえる知識：電気にかかわる人と単位</h3>
+<table><tr><th style="width:26%">人</th><th style="width:74%">したこと</th></tr>
+<tr class="hit"><td><b>エジソン</b></td><td>実用的な白熱電球、蓄音機、映写機など</td></tr>
+<tr><td>ボルタ</td><td>電池を発明した。電圧の単位「ボルト（V）」のもと</td></tr>
+<tr><td>アンペール</td><td>電流と磁石の関係を調べた。電流の単位「アンペア（A）」のもと</td></tr></table>
+<div class="memo know"><b class="t">つながる知識</b>　今は、電球のかわりに<b>発光ダイオード（LED）</b>が広く使われている。熱をあまり出さず、少ない電気で光るからだよ。</div>
+</section>
+
+<section class="card sg">
+<h2><span class="qid">発展3 (5)</span> 電球から取り除く気体と、その理由 <span class="type">記述</span></h2>
+<div class="model">模範解答：（気体）酸素　（理由）フィラメントが燃えるのを防ぐため。</div>
+<h3>図でたしかめよう</h3>
+<div class="kz"><img src="https://komaguchi-wq.github.io/science-daily-check-v2-images-04/kaisetsu/daily-check/H63-01/kz_z7_h3_5.jpg" alt="電球の中に酸素があるとフィラメントが燃えて切れ、空気をぬくかアルゴンを入れると光り続けることをくらべた図"><p class="cap">左＝中に空気があるとき。右＝空気をぬいたり、アルゴンを入れたりしたとき。</p></div>
+<h3 class="sel">入れる言葉</h3>
+<table><tr><th style="width:30%">入れる言葉</th><th style="width:70%">なぜ要るか</th></tr>
+<tr><td><b>酸素</b></td><td>物が燃えるのに必要な気体。空気の中に入っている。</td></tr>
+<tr><td><b>フィラメントが</b></td><td>何が燃えるのかを書く。高温になるのはフィラメントだよ。</td></tr>
+<tr><td><b>燃えるのを防ぐ</b></td><td>酸素があると、高温のフィラメントが酸素と結びついて、燃えて切れてしまう。</td></tr></table>
+<h3>いっしょにおさえる知識：物が燃える3つの条件</h3>
+<ul class="pt"><li>物が燃えるには、<b>燃える物</b>・<b>酸素</b>・<b>燃え始める温度以上の温度</b>の3つが全部いる。</li>
+<li>電球の中は「燃える物（フィラメント）」と「高い温度」がそろっている。だから、残りの<b>酸素</b>を取り除くんだね。</li>
+<li><b>アルゴン</b>は、ほかの物と結びつかない気体。空気の中に、ちっ素・酸素の次に多く（約1％）ふくまれている。</li>
+<li>竹を「蒸し焼き」にするのも同じ考え。酸素が無ければ、燃えつきずに残る（(3)）。</li></ul>
+<div class="memo"><b class="t">ここに注意</b>　理由は「〜ため。」で終わらせよう。「切れないようにするため」だけでは足りない。<b>「燃える」</b>という言葉を入れると、酸素を取り除く理由になるよ。</div>
+</section>
+
+<section class="card sg">
+<h2><span class="qid">発展3 (6)</span> 図1の回路を回路記号でかく <span class="type">作図</span></h2>
+<div class="ans">答え：四角い導線の左の辺に電池の記号（長い線が上）、右の辺に豆電球の記号（丸に×）をかいた回路図</div>
+<h3>図でたしかめよう</h3>
+<div class="kz"><img src="https://komaguchi-wq.github.io/science-daily-check-v2-images-04/kaisetsu/daily-check/H63-01/kz_z7_h3_6.jpg" alt="図1の乾電池と豆電球の回路と、それを回路記号でかいた回路図の対応"><p class="cap">左＝図1。右＝答えの回路図。同じ番号が同じ物だよ。</p></div>
+<ol class="kn"><li>乾電池 → <b>電池の記号</b>（長い線と短い線）。</li>
+<li>豆電球 → <b>豆電球の記号</b>（丸の中に×）。</li>
+<li>導線 → <b>まっすぐな線</b>。かどは直角にする。</li></ol>
+<h3 class="sel">かき方の順</h3>
+<ol class="st"><li>図1と同じ場所に置く。左に電池の記号、右に豆電球の記号をかく。</li>
+<li>電池の記号の向きを決める。図1は＋極Aが上なので、<b>長い線を上</b>にする。</li>
+<li>電池の上と豆電球の上を、導線で結ぶ。下も同じように結んで、<b>ひとまわりの輪</b>にする。</li>
+<li>線がとちゅうで切れていないか、たしかめる。</li></ol>
+<h3>いっしょにおさえる知識：よく使う回路記号</h3>
+<table><tr><th style="width:24%">物</th><th style="width:76%">記号の形</th></tr>
+<tr><td>電池</td><td>長い線と短い線。<b>長い線が＋極</b>、短くて太い線が−極</td></tr>
+<tr><td>豆電球</td><td>丸の中に×</td></tr>
+<tr><td>スイッチ</td><td>線のとちゅうを切って、ななめの線ではね上げた形</td></tr>
+<tr><td>電流計</td><td>丸の中にA</td></tr></table>
+<div class="memo"><b class="t">ここに注意</b>　電池の記号は、長い線と短い線を<b>逆にしない</b>こと。また、記号を四角のかどに置かないようにしよう（辺のとちゅうにかく）。</div>
+</section>
+
+<section class="card sg">
+<h2><span class="qid">発展3 (7)</span> 豆電球が最も明るく光る回路をかく <span class="type">作図</span></h2>
+<div class="ans">答え：乾電池2個を直列（左の＋極と右の−極を結ぶ）、豆電球2個を並列（右の電池の＋極から2つのへそへ、左の電池の−極から2つの口金へ）につないだ図</div>
+<h3>図でたしかめよう</h3>
+<div class="kz"><img src="https://komaguchi-wq.github.io/science-daily-check-v2-images-04/kaisetsu/daily-check/H63-01/kz_z7_h3_7.jpg" alt="乾電池2個を直列、豆電球2個を並列につないだ導線のかき方。解答の図と同じつなぎ方"><p class="cap">答えのつなぎ方。黒＝電池どうし、赤の実線＝＋極からへそへ、青の点線＝−極から口金へ。</p></div>
+<ol class="kn"><li>左の電池の<b>＋極</b>と、右の電池の<b>−極</b>を結ぶ。これで乾電池が<b>直列</b>になる。</li>
+<li>右の電池の＋極から、2つの豆電球の<b>へそ</b>へ、1本ずつ導線をのばす。</li>
+<li>左の電池の−極から、2つの豆電球の<b>口金</b>へ、1本ずつ導線をのばす。これで豆電球が<b>並列</b>になる。</li></ol>
+<h3 class="sel">考え方の順</h3>
+<ol class="st"><li>乾電池は<b>直列</b>にすると、電流を流すはたらきが2倍になる。並列では1個のときと同じ。</li>
+<li>豆電球は<b>並列</b>にすると、1個1個に電池のはたらきがそのままかかる。直列では半分ずつになる。</li>
+<li>だから「乾電池＝直列、豆電球＝並列」がいちばん明るい。</li>
+<li>ソケットが無いので、豆電球は<b>口金とへその両方</b>に導線をつなぐ。線が交わらないよう、外側を大回りさせよう。</li></ol>
+<h3>いっしょにおさえる知識：乾電池2個・豆電球2個の4通り</h3>
+<div class="kz"><img src="https://komaguchi-wq.github.io/science-daily-check-v2-images-04/kaisetsu/daily-check/H63-01/kz_z7_h3_7b.jpg" alt="乾電池2個と豆電球2個のつなぎ方4通りの回路図と、豆電球1個に流れる電流のくらべ"><p class="cap">乾電池1個に豆電球1個をつないだときの電流を1としたときの、豆電球1個に流れる電流。</p></div>
+<ul class="pt"><li>豆電球は、流れる電流が大きいほど明るい。いちばん明るいのは左はしだよ。</li>
+<li>ただし左はしは、乾電池から出る電流も大きい（2＋2＝4）。乾電池は<b>いちばん早くなくなる</b>。</li>
+<li>いちばん長持ちするのは右はし（乾電池＝並列、豆電球＝直列）。</li></ul>
+<div class="memo"><b class="t">ここに注意</b>　1つの豆電球の導線を2本とも口金（または2本ともへそ）につなぐと、光らない。また、乾電池の＋極と−極を導線だけで結ぶと<b>ショート</b>して危険だよ。かいたあと、指で電流の道をなぞってたしかめよう。</div>
+</section>
+
+<section class="card sg">
+<h2><span class="qid">発展3 (8)</span> こすったガラス棒を紙切れに近づけると <span class="type">記述</span></h2>
+<div class="model">模範解答：ガラス棒に紙切れがくっつく。</div>
+<h3>図でたしかめよう</h3>
+<div class="kz"><img src="https://komaguchi-wq.github.io/science-daily-check-v2-images-04/kaisetsu/daily-check/H63-01/kz_z7_h3_8.jpg" alt="絹でこすって＋の電気を帯びたガラス棒に、台の上の紙切れが引きつけられてくっつく図"><p class="cap">左＝図2と同じ向き。右＝紙切れが引きつけられるわけ。</p></div>
+<h3 class="sel">入れる言葉</h3>
+<table><tr><th style="width:30%">入れる言葉</th><th style="width:70%">なぜ要るか</th></tr>
+<tr><td><b>ガラス棒に</b></td><td>どこへ動くかを書く。静電気を帯びているのはガラス棒だよ。</td></tr>
+<tr><td><b>紙切れが</b></td><td>動くのは軽い紙切れのほう。</td></tr>
+<tr><td><b>くっつく（引きつけられる）</b></td><td>静電気を帯びた物は、軽い物を引きつける。</td></tr></table>
+<h3>いっしょにおさえる知識：静電気</h3>
+<ul class="pt"><li>電気を通しにくい2種類の物を<b>こすり合わせる</b>と、一方が＋、もう一方が−の電気を帯びる。これが<b>静電気</b>。</li>
+<li>絹とガラス棒では、<b>ガラス棒が＋</b>、絹が−になる。</li>
+<li><b>同じ種類</b>の電気（＋と＋、−と−）は<b>しりぞけ合い</b>、<b>ちがう種類</b>（＋と−）は<b>引きつけ合う</b>。磁石のN極・S極とにているね。</li>
+<li>電気を帯びていない紙切れも、近づけると引きつけられる（図の右）。</li></ul>
+<div class="memo"><b class="t">ここに注意</b>　「紙切れが動く」だけでは、どちらへ動くのか分からない。「<b>ガラス棒に</b>くっつく」と、向きまで書こう。</div>
+</section>
+
+<section class="card sg">
+<h2><span class="qid">発展3 (9)</span> こすったストローを水に近づけると <span class="type">記述</span></h2>
+<div class="model">模範解答：水はストローに引きつけられる。</div>
+<h3>図でたしかめよう</h3>
+<div class="kz"><img src="https://komaguchi-wq.github.io/science-daily-check-v2-images-04/kaisetsu/daily-check/H63-01/kz_z7_h3_9.jpg" alt="蛇口から落ちる水が、毛皮でこすって−の電気を帯びたストローのほうへ曲がる図"><p class="cap">図3と同じ向き。ストローを左から近づけると、水は左（ストローの側）へ寄る。</p></div>
+<h3 class="sel">入れる言葉</h3>
+<table><tr><th style="width:30%">入れる言葉</th><th style="width:70%">なぜ要るか</th></tr>
+<tr><td><b>水は</b></td><td>問いは「水はどのようになりますか」。水を主語にして答える。</td></tr>
+<tr><td><b>ストローに</b></td><td>どちらへ曲がるかを書く。</td></tr>
+<tr><td><b>引きつけられる</b></td><td>(8)の紙切れと同じ。静電気を帯びた物は、近くの物を引きつける。</td></tr></table>
+<h3>いっしょにおさえる知識：(8)と(9)は同じしくみ</h3>
+<table><tr><th style="width:12%"></th><th style="width:30%">こすり合わせた物</th><th style="width:28%">電気を帯びた物</th><th style="width:30%">引きつけられた物</th></tr>
+<tr><td>(8)</td><td>絹 と ガラス棒</td><td>ガラス棒（＋）</td><td>紙切れ</td></tr>
+<tr class="hit"><td>(9)</td><td>毛皮 と ストロー</td><td><b>ストロー</b>（−）</td><td><b>水</b></td></tr></table>
+<ul class="pt"><li>帯びている電気が＋でも−でも、水や紙切れは<b>引きつけられる</b>。にげていくことはないよ。</li>
+<li>水を細く少しずつ落とすと、曲がるようすが分かりやすい。</li>
+<li>静電気は、空気がかわいた<b>冬</b>に起こりやすい。しめった日は、電気が空気中の水分へにげてしまう。</li></ul>
+<div class="memo"><b class="t">ここに注意</b>　「水が曲がる」だけでは向きが分からない。「<b>ストローに</b>引きつけられる」「ストローのほうへ曲がる」と書こう。</div>
+</section>
+
+<section class="card sg">
+<h2><span class="qid">発展3 (10)</span> 静電気が原因のものをすべて選ぶ <span class="type">記号選択</span></h2>
+<div class="ans">答え：①・③・④</div>
+<h3>図でたしかめよう</h3>
+<div class="kz"><img src="https://komaguchi-wq.github.io/science-daily-check-v2-images-04/kaisetsu/daily-check/H63-01/kz_z7_h3_10.jpg" alt="①から⑥を、静電気が原因のものと、発電機や電池の電流によるものに分けた図"><p class="cap">「こすれてたまった電気」か「流れ続ける電流」かで分ける。</p></div>
+<h3 class="sel">選択肢を1つずつ見ると</h3>
+<table><tr><th style="width:7%"></th><th style="width:38%">選択肢</th><th style="width:55%">なぜ○か・どこがちがうか</th></tr>
+<tr class="hit"><td class="c ok">○</td><td><b>①　セーターを脱ぐとパチパチと火花</b></td><td>絹のシャツとウールのセーターが<b>こすれて</b>静電気がたまる。それが一気に流れて火花と音が出る。</td></tr>
+<tr><td class="c ng">×</td><td>②　自転車を走らせるとライトがつく</td><td>車輪の回転で<b>発電機</b>を回してつくった電気。走っている間、流れ続ける。</td></tr>
+<tr class="hit"><td class="c ok">○</td><td><b>③　車のドアにさわるとバチッ</b></td><td>体にたまっていた静電気が、電気を通す<b>金属</b>のドアへ一気に流れる。</td></tr>
+<tr class="hit"><td class="c ok">○</td><td><b>④　雷が避雷針に落ちる</b></td><td>雲の中で水や氷のつぶが<b>こすれ合って</b>静電気がたまる。それが一気に流れるのが雷。</td></tr>
+<tr><td class="c ng">×</td><td>⑤　夜になって街灯がつく</td><td><b>発電所</b>でつくった電気が、電線を通ってとどいている。</td></tr>
+<tr><td class="c ng">×</td><td>⑥　乾電池と豆電球をつなぐと光る</td><td><b>乾電池</b>が流す電流。静電気ではない。</td></tr></table>
+<h3>いっしょにおさえる知識：静電気と電流のちがい</h3>
+<table><tr><th style="width:20%"></th><th style="width:40%">静電気</th><th style="width:40%">電池や発電機の電流</th></tr>
+<tr><td>できるわけ</td><td>物と物が<b>こすれる</b></td><td>電池・発電機が電気を送り出す</td></tr>
+<tr><td>流れ方</td><td>物にたまり、<b>一瞬で</b>流れて終わる</td><td>回路を<b>流れ続ける</b></td></tr>
+<tr><td>例</td><td>雷、ドアのバチッ、下じきで髪の毛が立つ</td><td>豆電球、モーター、家の電気</td></tr></table>
+<ul class="pt"><li>静電気は、服やプラスチックなど<b>電気を通しにくい物</b>がこすれてたまる。服がこすれると、着ている人の体にもたまるよ。</li>
+<li>たまった静電気は、金属など<b>電気を通す物にふれたとき</b>に一気に流れる。</li>
+<li><b>避雷針</b>は、建物のいちばん高い所に立てた金属の棒。雷の電気を地面へにがして、建物を守る。</li></ul>
+<div class="memo"><b class="t">ここに注意</b>　「すべて選ぶ」問題。④の雷を選び忘れやすいよ。雷は「大きな静電気」と覚えよう。また②は「こすれて」ではなく「発電機を回して」できた電気だね。</div>
+</section>
+</div>
