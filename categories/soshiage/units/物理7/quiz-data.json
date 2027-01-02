@@ -1,0 +1,223 @@
+{
+ "id": "物理7",
+ "title": "音",
+ "category": "soshiage",
+ "pages": [],
+ "imageBase": "https://komaguchi-wq.github.io/science-daily-check-v2-images-03/soshiage/物理7/",
+ "xyz": {
+  "label": "総仕上げ問題",
+  "questionPages": [
+   "q_01.jpg",
+   "q_02.jpg",
+   "q_03.jpg",
+   "q_04.jpg",
+   "q_05.jpg",
+   "q_06.jpg",
+   "q_07.jpg",
+   "q_08.jpg",
+   "q_09.jpg",
+   "q_10.jpg"
+  ],
+  "answerPages": [
+   "a_01.jpg",
+   "solved_2026-12-31_01.jpg",
+   "solved_2026-12-31_02.jpg",
+   "solved_2026-12-31_03.jpg",
+   "solved_2026-12-31_04.jpg",
+   "solved_2026-12-31_05.jpg",
+   "solved_2026-12-31_06.jpg",
+   "solved_2026-12-31_07.jpg",
+   "solved_2026-12-31_08.jpg",
+   "solved_2026-12-31_09.jpg",
+   "solved_2026-12-31_10.jpg",
+   "solved_2026-12-31_11.jpg",
+   "solved_2026-12-31_12.jpg",
+   "solved_2026-12-31_13.jpg",
+   "solved_2026-12-31_14.jpg",
+   "solved_2026-12-31_15.jpg",
+   "solved_2026-12-31_16.jpg",
+   "solved_2026-12-31_17.jpg",
+   "solved_2026-12-31_18.jpg",
+   "solved_2026-12-31_19.jpg"
+  ],
+  "daimons": [
+   {
+    "id": "問",
+    "label": "1ページ",
+    "qpage": 0,
+    "questions": [
+     {
+      "id": "1",
+      "label": "1",
+      "src": [
+       "理科⑥|xyz-4枚目（光・音）-2(1)"
+      ],
+      "srcName": "理科⑥ 4枚目（光・音）-2(1)"
+     },
+     {
+      "id": "2",
+      "label": "2",
+      "src": [
+       "理科⑥|xyz-4枚目（光・音）-2(2)"
+      ],
+      "srcName": "理科⑥ 4枚目（光・音）-2(2)"
+     }
+    ]
+   },
+   {
+    "id": "問",
+    "label": "2ページ",
+    "qpage": 1,
+    "questions": [
+     {
+      "id": "3",
+      "label": "3",
+      "src": [
+       "JF-05|xyz-Ⅱ-2問5"
+      ],
+      "srcName": "JF-05 Ⅱ-2問5"
+     }
+    ]
+   },
+   {
+    "id": "問",
+    "label": "3ページ",
+    "qpage": 2,
+    "questions": [
+     {
+      "id": "4",
+      "label": "4",
+      "src": [
+       "WS-27|xyz-Z3-(2)"
+      ],
+      "srcName": "WS-27 Z3-(2)"
+     },
+     {
+      "id": "5",
+      "label": "5",
+      "src": [
+       "WS-27|xyz-Z3-(3)"
+      ],
+      "srcName": "WS-27 Z3-(3)"
+     }
+    ]
+   },
+   {
+    "id": "問",
+    "label": "4ページ",
+    "qpage": 3,
+    "questions": [
+     {
+      "id": "6",
+      "label": "6",
+      "src": [
+       "WS-27|xyz-Z3-(5)"
+      ],
+      "srcName": "WS-27 Z3-(5)",
+      "leadPage": 2
+     }
+    ]
+   },
+   {
+    "id": "問",
+    "label": "5ページ",
+    "qpage": 4,
+    "questions": [
+     {
+      "id": "7",
+      "label": "7",
+      "src": [
+       "kk|hiroo:2025-1:rika|1 問3"
+      ],
+      "srcName": "広尾学園 2025 大問1 問3"
+     }
+    ]
+   },
+   {
+    "id": "問",
+    "label": "6ページ",
+    "qpage": 5,
+    "questions": [
+     {
+      "id": "8",
+      "label": "8",
+      "src": [
+       "kk|hiroo:2025-1:rika|1 問5"
+      ],
+      "srcName": "広尾学園 2025 大問1 問5"
+     }
+    ]
+   },
+   {
+    "id": "問",
+    "label": "7ページ",
+    "qpage": 6,
+    "questions": [
+     {
+      "id": "9",
+      "label": "9",
+      "src": [
+       "WS-27|xyz-X4-(3)"
+      ],
+      "srcName": "WS-27 X4-(3)"
+     }
+    ]
+   },
+   {
+    "id": "問",
+    "label": "9ページ",
+    "qpage": 8,
+    "questions": [
+     {
+      "id": "10",
+      "label": "10",
+      "src": [
+       "WS-27|xyz-X5-(1)"
+      ],
+      "srcName": "WS-27 X5-(1)"
+     },
+     {
+      "id": "11",
+      "label": "11",
+      "src": [
+       "WS-27|xyz-X5-(4)"
+      ],
+      "srcName": "WS-27 X5-(4)"
+     },
+     {
+      "id": "12",
+      "label": "12",
+      "src": [
+       "サンデーチェック-06|xyz-ABC復習-(5)"
+      ],
+      "srcName": "サンデーチェック-06 ABC復習-(5)"
+     }
+    ]
+   },
+   {
+    "id": "問",
+    "label": "10ページ",
+    "qpage": 9,
+    "questions": [
+     {
+      "id": "13",
+      "label": "13",
+      "src": [
+       "サンデーチェック-06|xyz-ABC復習-(7)"
+      ],
+      "srcName": "サンデーチェック-06 ABC復習-(7)"
+     },
+     {
+      "id": "14",
+      "label": "14",
+      "src": [
+       "JF-06|xyz-Ⅲ-2問4"
+      ],
+      "srcName": "JF-06 Ⅲ-2問4"
+     }
+    ]
+   }
+  ],
+  "kaisetsu": "kaisetsu.html"
+ }
+}
